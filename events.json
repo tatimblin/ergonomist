@@ -2369,5 +2369,149 @@
 		"team": "Operations",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/0b0b63c8-79b6-4901-9861-4a7f98370d30",
 		"openDays": 11
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5391062008",
+		"title": "AI Outcomes Manager, Financial Services",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5391062008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+				"Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC"
+			]
+		}
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5476579008",
+		"title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"Remote-Friendly (Travel Required) | San Francisco, CA"
+			]
+		}
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5310731008",
+		"title": "Staff+ Software Engineer, Capacity Engineering",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "10c7fcdc-1f07-41e3-8e37-4d930898a648",
+		"title": "Growth Product Marketing Manager",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/10c7fcdc-1f07-41e3-8e37-4d930898a648",
+		"changes": {
+			"location": [
+				"San Francisco | New York City",
+				"San Francisco"
+			]
+		}
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "c442eab0-b8b4-40f6-b0f2-0fc91aea294a",
+		"title": "Product Engineer, Cyber",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a",
+		"changes": {
+			"location": [
+				"San Francisco | London, UK",
+				"San Francisco"
+			]
+		}
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "5f1b5dc5-8b89-4df0-8b34-e381ea976a68",
+		"title": "Investor Ecosystem Marketer",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/5f1b5dc5-8b89-4df0-8b34-e381ea976a68"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "30f81604-869b-44f3-bc3a-93b38d5dcf55",
+		"title": "Strategy & Operations Partner, Business Recruiting",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/30f81604-869b-44f3-bc3a-93b38d5dcf55"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
+		"title": "Software Engineer, Businesses on ChatGPT",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "1be72f46-cbf0-4039-9b62-615b6238cdac",
+		"title": "Deal Strategist, AMER",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/1be72f46-cbf0-4039-9b62-615b6238cdac"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "6e09394f-9915-43e2-a67a-bc4060aa0178",
+		"title": "Structured Finance, Sr Manager",
+		"team": "Strategic Finance",
+		"url": "https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178"
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "3ae71c21-60dd-42b2-a913-58df05988976",
+		"title": "Vendor Security Technical Program Manager",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/3ae71c21-60dd-42b2-a913-58df05988976",
+		"openDays": 11
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "97493ce9-9491-4384-9be9-8069625cd766",
+		"title": "Learning & Instruction Lead, Academy",
+		"team": "Global Affairs",
+		"url": "https://jobs.ashbyhq.com/openai/97493ce9-9491-4384-9be9-8069625cd766",
+		"openDays": 6
+	},
+	{
+		"at": "2026-11-30T21:00:16.536Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c857b732-3556-4b65-8ae9-f64b92091729",
+		"title": "Engineering Manager, Preparedness",
+		"team": "Core Product & Platform",
+		"url": "https://jobs.ashbyhq.com/openai/c857b732-3556-4b65-8ae9-f64b92091729",
+		"openDays": 11
 	}
 ]
