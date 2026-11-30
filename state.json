@@ -511,6 +511,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5074997008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5076754008": {
+			"company": "anthropic",
+			"id": "5076754008",
+			"title": "Director, Revenue Accounting",
+			"team": "Finance",
+			"location": "San Francisco, CA | Seattle, WA",
+			"pay": "$230K – $300K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008",
+			"firstSeen": "2026-11-30T17:00:12.510Z"
+		},
 		"anthropic/5077996008": {
 			"company": "anthropic",
 			"id": "5077996008",
@@ -5054,16 +5064,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/1a979fd4-1bce-484e-a416-aed2810677a6",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/1ae64ddb-505f-4ad2-a731-3a857e94edee": {
-			"company": "openai",
-			"id": "1ae64ddb-505f-4ad2-a731-3a857e94edee",
-			"title": "Growth Marketing, Creative and Ad Operations",
-			"team": "Applied AI",
-			"location": "San Francisco | New York City | Seattle",
-			"pay": "$189K – $265K",
-			"url": "https://jobs.ashbyhq.com/openai/1ae64ddb-505f-4ad2-a731-3a857e94edee",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/1af2996f-046c-466f-bf35-4b13da116af4": {
 			"company": "openai",
 			"id": "1af2996f-046c-466f-bf35-4b13da116af4",
@@ -5842,16 +5842,6 @@
 			"location": "San Francisco",
 			"pay": "$245K – $310K",
 			"url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/38388825-65f9-46c5-b5f4-c783d1fb17d4": {
-			"company": "openai",
-			"id": "38388825-65f9-46c5-b5f4-c783d1fb17d4",
-			"title": "Product Marketing Lead, API Models & Research",
-			"team": "Marketing",
-			"location": "San Francisco",
-			"pay": "$374K – $415K",
-			"url": "https://jobs.ashbyhq.com/openai/38388825-65f9-46c5-b5f4-c783d1fb17d4",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d": {
@@ -6644,16 +6634,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/5ebf3a52-0023-484c-a0fd-75f6ec7483ca",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/5ed99d32-eed1-4679-b7b4-037de073e57c": {
-			"company": "openai",
-			"id": "5ed99d32-eed1-4679-b7b4-037de073e57c",
-			"title": "Software Engineer, Product Infrastructure - Agent Runtime",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$266K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/5ed99d32-eed1-4679-b7b4-037de073e57c",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/5edd5a13-2fc9-427c-ad88-2b67c97a0afe": {
 			"company": "openai",
 			"id": "5edd5a13-2fc9-427c-ad88-2b67c97a0afe",
@@ -6852,16 +6832,6 @@
 			"location": "San Francisco",
 			"pay": "$239K – $328K",
 			"url": "https://jobs.ashbyhq.com/openai/65913e57-80e0-4a1a-bbc3-265ae8a1a41b",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/65dd3a22-32f8-4559-875a-bbb923664c87": {
-			"company": "openai",
-			"id": "65dd3a22-32f8-4559-875a-bbb923664c87",
-			"title": "Product Growth",
-			"team": "Applied AI",
-			"location": "San Francisco | New York City",
-			"pay": "$239K – $325K",
-			"url": "https://jobs.ashbyhq.com/openai/65dd3a22-32f8-4559-875a-bbb923664c87",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/66d9ba78-02a5-4b79-983e-57349914ce83": {
@@ -8724,16 +8694,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/badafdf8-116b-4849-b848-2f20a3ff2732",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/bb759305-03a3-442c-a694-ae9ef478b1fd": {
-			"company": "openai",
-			"id": "bb759305-03a3-442c-a694-ae9ef478b1fd",
-			"title": "Asset Compliance Program Lead, Hardware",
-			"team": "Finance",
-			"location": "San Francisco",
-			"pay": "$216K – $240K",
-			"url": "https://jobs.ashbyhq.com/openai/bb759305-03a3-442c-a694-ae9ef478b1fd",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/bbad4315-1f13-4b2f-b595-cf1287274f2f": {
 			"company": "openai",
 			"id": "bbad4315-1f13-4b2f-b595-cf1287274f2f",
@@ -10064,16 +10024,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc": {
-			"company": "openai",
-			"id": "f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc",
-			"title": "Treasury, Trade Finance & Cash Flow Forecasting",
-			"team": "Finance",
-			"location": "San Francisco | New York City | Seattle",
-			"pay": "$216K – $240K",
-			"url": "https://jobs.ashbyhq.com/openai/f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc",
-			"firstSeen": "2026-11-20T23:21:46.484Z"
-		},
 		"openai/f2d8ed04-3c2f-4298-832b-dda7e1644c1b": {
 			"company": "openai",
 			"id": "f2d8ed04-3c2f-4298-832b-dda7e1644c1b",
@@ -10387,15 +10337,6 @@
 			"team": "Research",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/0a71cb88-068b-4ac6-9912-e498c49b1343",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"thinkingmachines/0b0b63c8-79b6-4901-9861-4a7f98370d30": {
-			"company": "thinkingmachines",
-			"id": "0b0b63c8-79b6-4901-9861-4a7f98370d30",
-			"title": "Technical Sourcer",
-			"team": "Operations",
-			"location": "San Francisco",
-			"url": "https://jobs.ashbyhq.com/ThinkingMachines/0b0b63c8-79b6-4901-9861-4a7f98370d30",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"thinkingmachines/1161c2d5-17a1-41cb-a2c8-5558d5e42acb": {
