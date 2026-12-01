@@ -948,6 +948,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5203545008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5205495008": {
+			"company": "anthropic",
+			"id": "5205495008",
+			"title": "Incident Response Manager - Product & Engineering",
+			"team": "Technical Program Management",
+			"location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
+			"pay": "$290K – $365K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5205495008",
+			"firstSeen": "2026-12-01T01:00:13.463Z"
+		},
 		"anthropic/5205541008": {
 			"company": "anthropic",
 			"id": "5205541008",
@@ -1486,16 +1496,6 @@
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$240K – $325K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5358098008": {
-			"company": "anthropic",
-			"id": "5358098008",
-			"title": "Finance & Strategy, Compute",
-			"team": "Finance",
-			"location": "San Francisco, CA",
-			"pay": "$240K – $325K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5358098008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5358110008": {
@@ -2987,6 +2987,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443871008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5443897008": {
+			"company": "anthropic",
+			"id": "5443897008",
+			"title": "Onboarding Operations Coordinator",
+			"team": "People",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$140K – $175K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
+			"firstSeen": "2026-12-01T01:00:13.463Z"
+		},
 		"anthropic/5444002008": {
 			"company": "anthropic",
 			"id": "5444002008",
@@ -4465,6 +4475,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008",
 			"firstSeen": "2026-11-23T17:00:13.524Z"
 		},
+		"anthropic/5492812008": {
+			"company": "anthropic",
+			"id": "5492812008",
+			"title": "Engineering Manager, Engineering Trust",
+			"team": "Software Engineering - Infrastructure",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008",
+			"firstSeen": "2026-12-01T01:00:13.463Z"
+		},
 		"anthropic/5494120008": {
 			"company": "anthropic",
 			"id": "5494120008",
@@ -5290,7 +5310,7 @@
 			"title": "Software Engineer, Build Systems / CI",
 			"team": "Applied AI",
 			"location": "San Francisco | New York City | Seattle",
-			"pay": "$185K – $490K",
+			"pay": "$230K – $490K",
 			"url": "https://jobs.ashbyhq.com/openai/202eb061-23d7-4a58-80c8-bc3b41e56d39",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -5524,16 +5544,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/2986efa0-6d1c-4a1f-a629-13ad86559e24",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/2ace6bbe-a7ac-4930-bcdc-14c618179b1f": {
-			"company": "openai",
-			"id": "2ace6bbe-a7ac-4930-bcdc-14c618179b1f",
-			"title": "Product Designer, Accessibility",
-			"team": "Product Design",
-			"location": "San Francisco",
-			"pay": "$245K – $310K",
-			"url": "https://jobs.ashbyhq.com/openai/2ace6bbe-a7ac-4930-bcdc-14c618179b1f",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/2b5587bf-9df9-4606-920b-a988e392a2d2": {
 			"company": "openai",
 			"id": "2b5587bf-9df9-4606-920b-a988e392a2d2",
@@ -5620,7 +5630,7 @@
 			"title": "Software Engineer, Developer Productivity",
 			"team": "Applied AI",
 			"location": "San Francisco | New York City | Seattle | Mountain View",
-			"pay": "$210K – $490K",
+			"pay": "$230K – $490K",
 			"url": "https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -6814,16 +6824,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/6384df1b-c2e0-4265-ad9b-d4a7bca706d6": {
-			"company": "openai",
-			"id": "6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
-			"title": "Executive in Residence, Cyber",
-			"team": "Go To Market",
-			"location": "San Francisco",
-			"pay": "$333K – $370K",
-			"url": "https://jobs.ashbyhq.com/openai/6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/6428a0f8-4c4c-40b0-afd5-d73af172699f": {
 			"company": "openai",
 			"id": "6428a0f8-4c4c-40b0-afd5-d73af172699f",
@@ -7037,7 +7037,7 @@
 		"openai/6e9ac42a-c42a-46e0-98fe-ba00c9cb5455": {
 			"company": "openai",
 			"id": "6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
-			"title": "B2B Ecosystem Lead, Partner Growth",
+			"title": "B2B Partnerships Lead, Partner Growth",
 			"team": "Product Partnerships",
 			"location": "New York City | San Francisco",
 			"pay": "$333K – $445K",
@@ -7222,16 +7222,6 @@
 			"location": "San Francisco | New York City",
 			"pay": "$240K – $266K",
 			"url": "https://jobs.ashbyhq.com/openai/744844e1-f426-463c-b615-91823f0cd867",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/7472e486-0aa6-4f9d-86da-2105a42b2dce": {
-			"company": "openai",
-			"id": "7472e486-0aa6-4f9d-86da-2105a42b2dce",
-			"title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
-			"team": "Forward Deployed Engineering",
-			"location": "San Francisco",
-			"pay": "$185K – $300K",
-			"url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/74842880-e750-4664-9e2e-83b4c96c5a03": {
@@ -7592,16 +7582,6 @@
 			"location": "San Francisco",
 			"pay": "$230K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/88164d12-c8ed-4b62-ae26-dcb6f1cc8482",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/88654e7f-4e23-4e75-8e54-18c10d09b093": {
-			"company": "openai",
-			"id": "88654e7f-4e23-4e75-8e54-18c10d09b093",
-			"title": "Full Stack Software Engineer, Cybersecurity Products",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$266K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/88654e7f-4e23-4e75-8e54-18c10d09b093",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/88db99b3-9689-43d1-9223-215be81a0c02": {
@@ -8084,6 +8064,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/991948b7-0305-4125-bb9a-625f5bc24189",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88": {
+			"company": "openai",
+			"id": "99d92063-fe22-45ba-a5a1-1cca05b9ab88",
+			"title": "Researcher, Safety Training Evals",
+			"team": "Research",
+			"location": "San Francisco",
+			"pay": "$380K – $500K",
+			"url": "https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88",
+			"firstSeen": "2026-12-01T01:00:13.463Z"
+		},
 		"openai/99f823a1-66ec-44bd-ba30-d3645aa49d74": {
 			"company": "openai",
 			"id": "99f823a1-66ec-44bd-ba30-d3645aa49d74",
@@ -8522,16 +8512,6 @@
 			"location": "San Francisco",
 			"pay": "$207K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/ad958934-fd89-4033-8b13-1a4871d8073c",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3": {
-			"company": "openai",
-			"id": "aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3",
-			"title": "GRC Program Manager, Audit & Controls",
-			"team": "Security",
-			"location": "San Francisco",
-			"pay": "$216K – $252K",
-			"url": "https://jobs.ashbyhq.com/openai/aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/afebc24f-c6b8-4c66-a344-b1661fc77570": {
@@ -9630,7 +9610,7 @@
 			"title": "Software Engineer, Delivery / CD",
 			"team": "Applied AI",
 			"location": "San Francisco | New York City | Seattle",
-			"pay": "$210K – $490K",
+			"pay": "$230K – $490K",
 			"url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -9963,16 +9943,6 @@
 			"pay": "$252K – $280K",
 			"url": "https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
-		},
-		"openai/eefeb527-4e36-432e-a787-88e4672e29e1": {
-			"company": "openai",
-			"id": "eefeb527-4e36-432e-a787-88e4672e29e1",
-			"title": "Software Engineer, Codex Cyber",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$266K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/eefeb527-4e36-432e-a787-88e4672e29e1",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/ef828b89-41ed-4cde-96a9-94ffe5770d4c": {
 			"company": "openai",

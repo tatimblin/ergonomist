@@ -2513,5 +2513,171 @@
 		"team": "Core Product & Platform",
 		"url": "https://jobs.ashbyhq.com/openai/c857b732-3556-4b65-8ae9-f64b92091729",
 		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5492812008",
+		"title": "Engineering Manager, Engineering Trust",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008"
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5205495008",
+		"title": "Incident Response Manager - Product & Engineering",
+		"team": "Technical Program Management",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5205495008"
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5443897008",
+		"title": "Onboarding Operations Coordinator",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008"
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5358098008",
+		"title": "Finance & Strategy, Compute",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5358098008",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "2cba0d45-7a4f-4f38-ac73-3f8633bf0349",
+		"title": "Software Engineer, Developer Productivity",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349",
+		"changes": {
+			"pay": [
+				"$210K – $490K",
+				"$230K – $490K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "202eb061-23d7-4a58-80c8-bc3b41e56d39",
+		"title": "Software Engineer, Build Systems / CI",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/202eb061-23d7-4a58-80c8-bc3b41e56d39",
+		"changes": {
+			"pay": [
+				"$185K – $490K",
+				"$230K – $490K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+		"title": "Software Engineer, Delivery / CD",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+		"changes": {
+			"pay": [
+				"$210K – $490K",
+				"$230K – $490K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
+		"title": "B2B Partnerships Lead, Partner Growth",
+		"team": "Product Partnerships",
+		"url": "https://jobs.ashbyhq.com/openai/6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
+		"changes": {
+			"title": [
+				"B2B Ecosystem Lead, Partner Growth",
+				"B2B Partnerships Lead, Partner Growth"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "99d92063-fe22-45ba-a5a1-1cca05b9ab88",
+		"title": "Researcher, Safety Training Evals",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88"
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2ace6bbe-a7ac-4930-bcdc-14c618179b1f",
+		"title": "Product Designer, Accessibility",
+		"team": "Product Design",
+		"url": "https://jobs.ashbyhq.com/openai/2ace6bbe-a7ac-4930-bcdc-14c618179b1f",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
+		"title": "Executive in Residence, Cyber",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "7472e486-0aa6-4f9d-86da-2105a42b2dce",
+		"title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "88654e7f-4e23-4e75-8e54-18c10d09b093",
+		"title": "Full Stack Software Engineer, Cybersecurity Products",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/88654e7f-4e23-4e75-8e54-18c10d09b093",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3",
+		"title": "GRC Program Manager, Audit & Controls",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/aeac2b78-1f4a-4dfe-b88f-25fc8adf5bb3",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T01:00:13.463Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "eefeb527-4e36-432e-a787-88e4672e29e1",
+		"title": "Software Engineer, Codex Cyber",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/eefeb527-4e36-432e-a787-88e4672e29e1",
+		"openDays": 11
 	}
 ]
