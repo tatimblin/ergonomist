@@ -2679,5 +2679,91 @@
 		"team": "Applied AI",
 		"url": "https://jobs.ashbyhq.com/openai/eefeb527-4e36-432e-a787-88e4672e29e1",
 		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5497045008",
+		"title": "Analyst Relations Lead, Enterprise Marketing",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008"
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5275765008",
+		"title": "Commercial Counsel, SPARC",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5275765008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY | Seattle, WA",
+				"San Francisco, CA | New York City, NY"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "0b9e565a-ae5f-40fc-8350-b59f71f76df1",
+		"title": "Software Engineer, Host Assurance",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/0b9e565a-ae5f-40fc-8350-b59f71f76df1",
+		"changes": {
+			"location": [
+				"San Francisco | Seattle | US - Remote",
+				"San Francisco"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "bb1f0e3f-71fa-4697-ae52-93dfc4713de6",
+		"title": "Threat Operations Specialist",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6"
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "691b5603-a76c-4c74-8abc-9a02aeb7707e",
+		"title": "Violence Risk & Prevention Specialist",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/691b5603-a76c-4c74-8abc-9a02aeb7707e"
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "3c8466fa-116d-4b1b-b088-38e6b12aa80e",
+		"title": "Head of Global Workplace Operations",
+		"team": "Workplace",
+		"url": "https://jobs.ashbyhq.com/openai/3c8466fa-116d-4b1b-b088-38e6b12aa80e"
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2b5587bf-9df9-4606-920b-a988e392a2d2",
+		"title": "Art Director, Business Marketing",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/2b5587bf-9df9-4606-920b-a988e392a2d2",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T07:55:43.564Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "7b70517d-8c96-4c4a-8e4a-37859cf68747",
+		"title": "Strategy and Operations Lead, Creative Partnerships",
+		"team": "Partnerships",
+		"url": "https://jobs.ashbyhq.com/openai/7b70517d-8c96-4c4a-8e4a-37859cf68747",
+		"openDays": 12
 	}
 ]
