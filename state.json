@@ -2990,7 +2990,7 @@
 		"anthropic/5443897008": {
 			"company": "anthropic",
 			"id": "5443897008",
-			"title": "Onboarding Operations Coordinator",
+			"title": "New Hire Onboarding Operations Coordinator",
 			"team": "People",
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$140K – $175K",
@@ -3086,6 +3086,16 @@
 			"pay": "$300K – $400K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5445989008": {
+			"company": "anthropic",
+			"id": "5445989008",
+			"title": "Senior Analyst, Travel & Expense",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$190K – $230K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008",
+			"firstSeen": "2026-12-01T17:00:17.737Z"
 		},
 		"anthropic/5446029008": {
 			"company": "anthropic",
@@ -4514,6 +4524,26 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
 			"firstSeen": "2026-12-01T07:55:43.564Z"
 		},
+		"anthropic/5497271008": {
+			"company": "anthropic",
+			"id": "5497271008",
+			"title": "Customer Marketing Manager, Enterprise Tech",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$255K – $320K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008",
+			"firstSeen": "2026-12-01T17:00:17.737Z"
+		},
+		"anthropic/5497273008": {
+			"company": "anthropic",
+			"id": "5497273008",
+			"title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
+			"pay": "$270K – $310K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008",
+			"firstSeen": "2026-12-01T17:00:17.737Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -5804,6 +5834,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/3359a138-2a17-4f9f-be79-f17268f5c8c1",
 			"firstSeen": "2026-11-25T01:00:16.966Z"
 		},
+		"openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb": {
+			"company": "openai",
+			"id": "336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+			"title": "Head of Enablement Leads, Mega Accounts",
+			"team": "Go To Market",
+			"location": "San Francisco",
+			"pay": "$320K – $375K",
+			"url": "https://jobs.ashbyhq.com/openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+			"firstSeen": "2026-12-01T17:00:17.737Z"
+		},
 		"openai/33acf0e2-5c11-46d7-9dc9-417f5537139b": {
 			"company": "openai",
 			"id": "33acf0e2-5c11-46d7-9dc9-417f5537139b",
@@ -5954,16 +5994,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/3a64da1c-bf29-4e52-baa3-a8f35f16ff74",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/3ac187b2-dd75-4acd-b285-51ae6e603dbd": {
-			"company": "openai",
-			"id": "3ac187b2-dd75-4acd-b285-51ae6e603dbd",
-			"title": "Data Scientist, Real Estate & Workplace",
-			"team": "Data Science",
-			"location": "San Francisco | Mountain View",
-			"pay": "$266K – $385K",
-			"url": "https://jobs.ashbyhq.com/openai/3ac187b2-dd75-4acd-b285-51ae6e603dbd",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/3ae2f8d2-b687-493e-a963-e175fdbd17b9": {
 			"company": "openai",
 			"id": "3ae2f8d2-b687-493e-a963-e175fdbd17b9",
@@ -6103,6 +6133,16 @@
 			"pay": "$207K – $230K",
 			"url": "https://jobs.ashbyhq.com/openai/4311ea62-f628-4689-bec5-de886bb1f191",
 			"firstSeen": "2026-11-19T23:03:39.087Z"
+		},
+		"openai/4341f6dd-925a-43da-8c19-5195ef8b990c": {
+			"company": "openai",
+			"id": "4341f6dd-925a-43da-8c19-5195ef8b990c",
+			"title": "Head of Enablement Leads, AMER",
+			"team": "Go To Market",
+			"location": "San Francisco",
+			"pay": "$320K – $375K",
+			"url": "https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c",
+			"firstSeen": "2026-12-01T17:00:17.737Z"
 		},
 		"openai/43d75302-2eef-46b6-b991-611e705f9fb1": {
 			"company": "openai",
@@ -7874,16 +7914,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/924f6258-65b1-4292-8799-a7c55ea3b618": {
-			"company": "openai",
-			"id": "924f6258-65b1-4292-8799-a7c55ea3b618",
-			"title": "Director of Events Management",
-			"team": "Marketing",
-			"location": "San Francisco",
-			"pay": "$272K – $302K",
-			"url": "https://jobs.ashbyhq.com/openai/924f6258-65b1-4292-8799-a7c55ea3b618",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/932c9cc1-c542-4f67-8d0d-443de87b8213": {
 			"company": "openai",
 			"id": "932c9cc1-c542-4f67-8d0d-443de87b8213",
@@ -8832,16 +8862,6 @@
 			"location": "San Francisco",
 			"pay": "$257K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/c0c70d7e-c450-4ca4-842a-dbc5e643c048",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/c0e1f65b-4731-48b3-ac60-93a269266494": {
-			"company": "openai",
-			"id": "c0e1f65b-4731-48b3-ac60-93a269266494",
-			"title": "Business Systems Transformation Lead, Procure-to-Pay",
-			"team": "Finance",
-			"location": "San Francisco",
-			"pay": "$240K – $266K",
-			"url": "https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/c1241d53-0948-4f27-82fb-18192830dbf1": {

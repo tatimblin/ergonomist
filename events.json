@@ -2765,5 +2765,95 @@
 		"team": "Partnerships",
 		"url": "https://jobs.ashbyhq.com/openai/7b70517d-8c96-4c4a-8e4a-37859cf68747",
 		"openDays": 12
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5497271008",
+		"title": "Customer Marketing Manager, Enterprise Tech",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008"
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5443897008",
+		"title": "New Hire Onboarding Operations Coordinator",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
+		"changes": {
+			"title": [
+				"Onboarding Operations Coordinator",
+				"New Hire Onboarding Operations Coordinator"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5445989008",
+		"title": "Senior Analyst, Travel & Expense",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008"
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5497273008",
+		"title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008"
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+		"title": "Head of Enablement Leads, Mega Accounts",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb"
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "4341f6dd-925a-43da-8c19-5195ef8b990c",
+		"title": "Head of Enablement Leads, AMER",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c"
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "3ac187b2-dd75-4acd-b285-51ae6e603dbd",
+		"title": "Data Scientist, Real Estate & Workplace",
+		"team": "Data Science",
+		"url": "https://jobs.ashbyhq.com/openai/3ac187b2-dd75-4acd-b285-51ae6e603dbd",
+		"openDays": 12
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "924f6258-65b1-4292-8799-a7c55ea3b618",
+		"title": "Director of Events Management",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/924f6258-65b1-4292-8799-a7c55ea3b618",
+		"openDays": 12
+	},
+	{
+		"at": "2026-12-01T17:00:17.737Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c0e1f65b-4731-48b3-ac60-93a269266494",
+		"title": "Business Systems Transformation Lead, Procure-to-Pay",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494",
+		"openDays": 12
 	}
 ]

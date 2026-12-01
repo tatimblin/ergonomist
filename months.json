@@ -1,1 +1,244 @@
-[]
+[
+	{
+		"month": "2026-11",
+		"line": "Labs hire for market roles",
+		"detail": "",
+		"counts": {
+			"opened": 105,
+			"closed": 97,
+			"changed": 56
+		},
+		"byTeam": {
+			"anthropic/Safeguards (Trust & Safety)": {
+				"opened": 2,
+				"closed": 7,
+				"changed": 1
+			},
+			"anthropic/Compute": {
+				"opened": 1,
+				"closed": 1,
+				"changed": 1
+			},
+			"anthropic/Legal": {
+				"opened": 2,
+				"closed": 2,
+				"changed": 2
+			},
+			"anthropic/Security": {
+				"opened": 2,
+				"closed": 7,
+				"changed": 1
+			},
+			"anthropic/Sales": {
+				"opened": 6,
+				"closed": 4,
+				"changed": 1
+			},
+			"anthropic/Finance": {
+				"opened": 3,
+				"closed": 7,
+				"changed": 0
+			},
+			"anthropic/Applied AI": {
+				"opened": 1,
+				"closed": 1,
+				"changed": 1
+			},
+			"openai/Consumer Devices": {
+				"opened": 0,
+				"closed": 0,
+				"changed": 1
+			},
+			"openai/Go To Market": {
+				"opened": 19,
+				"closed": 7,
+				"changed": 9
+			},
+			"openai/Marketing": {
+				"opened": 8,
+				"closed": 7,
+				"changed": 2
+			},
+			"openai/Research": {
+				"opened": 10,
+				"closed": 7,
+				"changed": 1
+			},
+			"openai/Product Design": {
+				"opened": 1,
+				"closed": 2,
+				"changed": 1
+			},
+			"openai/People": {
+				"opened": 4,
+				"closed": 0,
+				"changed": 2
+			},
+			"openai/Applied AI": {
+				"opened": 5,
+				"closed": 6,
+				"changed": 6
+			},
+			"openai/User Operations": {
+				"opened": 2,
+				"closed": 0,
+				"changed": 0
+			},
+			"openai/Product Management": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"openai/Scaling": {
+				"opened": 2,
+				"closed": 6,
+				"changed": 1
+			},
+			"openai/XYZ - Exec": {
+				"opened": 1,
+				"closed": 2,
+				"changed": 7
+			},
+			"anthropic/Software Engineering - Infrastructure": {
+				"opened": 5,
+				"closed": 2,
+				"changed": 3
+			},
+			"anthropic/Marketing & Brand": {
+				"opened": 4,
+				"closed": 2,
+				"changed": 0
+			},
+			"openai/Product Partnerships": {
+				"opened": 1,
+				"closed": 1,
+				"changed": 2
+			},
+			"anthropic/AI Research & Engineering": {
+				"opened": 4,
+				"closed": 1,
+				"changed": 0
+			},
+			"openai/Data Science": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 1
+			},
+			"anthropic/Technical Education": {
+				"opened": 0,
+				"closed": 0,
+				"changed": 1
+			},
+			"openai/Robotics": {
+				"opened": 2,
+				"closed": 0,
+				"changed": 1
+			},
+			"openai/Finance": {
+				"opened": 3,
+				"closed": 5,
+				"changed": 2
+			},
+			"openai/Legal": {
+				"opened": 3,
+				"closed": 5,
+				"changed": 0
+			},
+			"openai/Strategic Finance": {
+				"opened": 2,
+				"closed": 0,
+				"changed": 3
+			},
+			"openai/Partnerships": {
+				"opened": 1,
+				"closed": 3,
+				"changed": 1
+			},
+			"thinkingmachines/Design": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 1
+			},
+			"anthropic/Engineering & Design - Product": {
+				"opened": 3,
+				"closed": 0,
+				"changed": 0
+			},
+			"anthropic/Public Policy": {
+				"opened": 0,
+				"closed": 2,
+				"changed": 0
+			},
+			"openai/IT": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"openai/Security": {
+				"opened": 0,
+				"closed": 2,
+				"changed": 2
+			},
+			"openai/Global Affairs": {
+				"opened": 1,
+				"closed": 1,
+				"changed": 0
+			},
+			"thinkingmachines/Research": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 0
+			},
+			"thinkingmachines/Security & IT": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 1
+			},
+			"thinkingmachines/Research Infrastructure (ML Infrastructure and Training Stack)": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 0
+			},
+			"thinkingmachines/Core Engineering": {
+				"opened": 0,
+				"closed": 0,
+				"changed": 1
+			},
+			"anthropic/Product Management, Support, & Operations": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"thinkingmachines/Operations": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"openai/Core Product & Platform": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"anthropic/Technical Program Management": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 0
+			},
+			"anthropic/People": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 0
+			},
+			"openai/Forward Deployed Engineering": {
+				"opened": 0,
+				"closed": 1,
+				"changed": 0
+			},
+			"openai/Workplace": {
+				"opened": 1,
+				"closed": 0,
+				"changed": 0
+			}
+		}
+	}
+]
