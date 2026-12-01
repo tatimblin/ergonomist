@@ -2855,5 +2855,83 @@
 		"team": "Finance",
 		"url": "https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494",
 		"openDays": 12
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5398438008",
+		"title": "Customer Success Manager, Beneficial Deployments",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5398438008",
+		"changes": {
+			"title": [
+				"Activation Manager, Beneficial Deployments",
+				"Customer Success Manager, Beneficial Deployments"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5495262008",
+		"title": "Staff Forward Deployed Engineer, Life Sciences",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008"
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5446607008",
+		"title": "Success Programs Manager, Scaled Digital Success",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446607008"
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5480893008",
+		"title": "Strategic Account Executive, HCLS",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480893008",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"title": "Senior Special Programs Security Manager (CSSO/CPSO)",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"changes": {
+			"location": [
+				"Washington, DC | San Francisco",
+				"San Francisco"
+			]
+		}
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "6ebd3534-d65b-4d90-ba96-6a54de31409d",
+		"title": "Program Manager, Local Community Impact",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/6ebd3534-d65b-4d90-ba96-6a54de31409d",
+		"openDays": 12
+	},
+	{
+		"at": "2026-12-01T18:07:57.896Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "9f346787-6193-4045-937f-4354d39c2a74",
+		"title": "People Operations",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/9f346787-6193-4045-937f-4354d39c2a74",
+		"openDays": 12
 	}
 ]
