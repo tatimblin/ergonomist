@@ -3323,5 +3323,176 @@
 		"title": "Recruiting Coordinator",
 		"team": "Operations",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822"
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5068570008",
+		"title": "AI Outcomes Manager, Industries",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5068570008"
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5082455008",
+		"title": "AI Outcomes Manager, Strategic Tech",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5082455008",
+		"changes": {
+			"location": [
+				"New York City, NY; San Francisco, CA; Seattle, WA",
+				"Austin, TX; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5465639008",
+		"title": "AI Outcomes Manager, Strategic Tech (Spanish-speaking)",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5465639008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+				"Austin, TX; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC"
+			]
+		}
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5494132008",
+		"title": "Commercial Counsel, Product Partnerships",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5494132008"
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498537008",
+		"title": "Lifecycle Marketing, Claude.ai Retention & Monetization",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008"
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5421541008",
+		"title": "Manager, Customer Success – Cyber",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421541008",
+		"changes": {
+			"location": [
+				"Boston, MA; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+				"Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC"
+			]
+		}
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5491573008",
+		"title": "Program Manager, Cloud Partners",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491573008",
+		"changes": {
+			"pay": [
+				"$255K – $320K",
+				"$255K – $255K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5153924008",
+		"title": "Product Manager, Multi-Cloud Growth - Google",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008",
+		"openDays": 13
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5445366008",
+		"title": "Manager, Product Program Management",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445366008",
+		"openDays": 13
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "1dddc3d3-00d5-4b19-a321-a8d00720f543",
+		"title": "Community Programs Manager, Champion Network",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/1dddc3d3-00d5-4b19-a321-a8d00720f543",
+		"changes": {
+			"pay": [
+				"$240K – $240K",
+				"$200K – $240K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "6af8c527-2ac7-4a17-8f4b-e8450eae2a85",
+		"title": "Manager, Applied AI Engineering (SMB & Mid-Market)",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85"
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+		"title": "Head of Enablement Leads, Mega Accounts",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "5cc72bc7-e6a0-40e0-9f60-23474cd9acdb",
+		"title": "Technical Program Manager, Capacity Analytics & Tooling",
+		"team": "Technical Program Management",
+		"url": "https://jobs.ashbyhq.com/openai/5cc72bc7-e6a0-40e0-9f60-23474cd9acdb",
+		"openDays": 13
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "811d3085-41fb-4e6d-8003-617fbde96818",
+		"title": "Global Events Strategy & Operations Lead",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/811d3085-41fb-4e6d-8003-617fbde96818",
+		"openDays": 9
+	},
+	{
+		"at": "2026-12-02T14:38:37.016Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "b28b990c-54e4-4be4-a33a-d5518dc3e117",
+		"title": "Manager, Applied AI Engineering (Codex)",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/b28b990c-54e4-4be4-a33a-d5518dc3e117",
+		"openDays": 13
 	}
 ]
