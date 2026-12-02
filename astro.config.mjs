@@ -13,4 +13,7 @@ export default defineConfig({
 	// and a headline's body, and its social embeds (src/theme/markdown.ts).
 	// No syntax highlighting: it writes inline styles, which the HTML check forbids.
 	markdown: { processor: satteri({ mdastPlugins: [storyBodies, socialEmbeds] }), syntaxHighlight: false },
+	// The whole stylesheet is ~1.5 KB gzipped, cheaper inline than as a
+	// render-blocking request (the default only inlines sheets under 4 KB).
+	build: { inlineStylesheets: "always" },
 });
