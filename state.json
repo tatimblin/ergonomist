@@ -1208,16 +1208,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5290468008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5293104008": {
-			"company": "anthropic",
-			"id": "5293104008",
-			"title": "Industry Principal, Insurance",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$450K – $550K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5293104008",
-			"firstSeen": "2026-11-23T17:00:13.524Z"
-		},
 		"anthropic/5297059008": {
 			"company": "anthropic",
 			"id": "5297059008",
@@ -1887,6 +1877,16 @@
 			"pay": "$245K – $285K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5392184008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5392335008": {
+			"company": "anthropic",
+			"id": "5392335008",
+			"title": "Staff+ Software Engineer, Claude for Platforms",
+			"team": "Engineering & Design - Product",
+			"location": "San Francisco, CA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5392335008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
 		},
 		"anthropic/5392856008": {
 			"company": "anthropic",
@@ -2668,16 +2668,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5434795008": {
-			"company": "anthropic",
-			"id": "5434795008",
-			"title": "Commercial Counsel, Hardware",
-			"team": "Legal",
-			"location": "San Francisco, CA",
-			"pay": "$335K – $385K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5434795008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5435471008": {
 			"company": "anthropic",
 			"id": "5435471008",
@@ -2923,7 +2913,7 @@
 			"id": "5443897008",
 			"title": "New Hire Onboarding Operations Coordinator",
 			"team": "People",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "San Francisco, CA",
 			"pay": "$140K – $175K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
 			"firstSeen": "2026-12-01T01:00:13.463Z"
@@ -3897,6 +3887,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
 		},
+		"anthropic/5471962008": {
+			"company": "anthropic",
+			"id": "5471962008",
+			"title": "Recruiter, Communications",
+			"team": "People",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$240K – $295K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5471962008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
 		"anthropic/5472201008": {
 			"company": "anthropic",
 			"id": "5472201008",
@@ -3994,16 +3994,6 @@
 			"location": "Remote-Friendly (Travel Required) | San Francisco, CA",
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5476704008": {
-			"company": "anthropic",
-			"id": "5476704008",
-			"title": "Recruiter, Communications",
-			"team": "People",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$240K – $295K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5476704008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5477150008": {
@@ -4495,6 +4485,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497793008",
 			"firstSeen": "2026-12-02T01:00:14.638Z"
 		},
+		"anthropic/5497865008": {
+			"company": "anthropic",
+			"id": "5497865008",
+			"title": "EHS Lead, Hardware Research Labs",
+			"team": "Security",
+			"location": "San Francisco, CA",
+			"pay": "$230K – $280K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
 		"anthropic/5498210008": {
 			"company": "anthropic",
 			"id": "5498210008",
@@ -4521,9 +4521,59 @@
 			"title": "Lifecycle Marketing, Claude.ai Retention & Monetization",
 			"team": "Marketing & Brand",
 			"location": "San Francisco, CA",
-			"pay": "$255K – $320K",
+			"pay": "$200K – $255K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008",
 			"firstSeen": "2026-12-02T14:38:37.016Z"
+		},
+		"anthropic/5498549008": {
+			"company": "anthropic",
+			"id": "5498549008",
+			"title": "Strategic Account Executive, Telecommunications",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$380K – $450K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498549008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
+		"anthropic/5498552008": {
+			"company": "anthropic",
+			"id": "5498552008",
+			"title": "Strategic Account Executive, Media & Entertainment",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$380K – $450K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498552008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
+		"anthropic/5499333008": {
+			"company": "anthropic",
+			"id": "5499333008",
+			"title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
+			"team": "Software Engineering - Infrastructure",
+			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
+			"pay": "$320K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
+		"anthropic/5499334008": {
+			"company": "anthropic",
+			"id": "5499334008",
+			"title": "Staff+ Software Engineer, Internal Tooling Platform",
+			"team": "Software Engineering - Infrastructure",
+			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
+			"pay": "$405K – $625K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
+		"anthropic/5499346008": {
+			"company": "anthropic",
+			"id": "5499346008",
+			"title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
+			"team": "Software Engineering - Infrastructure",
+			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
+			"pay": "$320K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -4534,6 +4584,16 @@
 			"pay": "$185K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4": {
+			"company": "openai",
+			"id": "00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+			"title": "Product Manager, Ads Format",
+			"team": "Applied AI",
+			"location": "San Francisco | Mountain View",
+			"pay": "$401K – $510K",
+			"url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
 		},
 		"openai/01091aed-427d-4e10-8cdb-fb500cf55bb9": {
 			"company": "openai",
@@ -4919,7 +4979,7 @@
 			"company": "openai",
 			"id": "10c7fcdc-1f07-41e3-8e37-4d930898a648",
 			"title": "Growth Product Marketing Manager",
-			"team": "Applied AI",
+			"team": "Marketing",
 			"location": "San Francisco",
 			"pay": "$239K – $265K",
 			"url": "https://jobs.ashbyhq.com/openai/10c7fcdc-1f07-41e3-8e37-4d930898a648",
@@ -6195,6 +6255,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d": {
+			"company": "openai",
+			"id": "4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+			"title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+			"team": "Corporate Security",
+			"location": "San Francisco | New York City | Seattle",
+			"pay": "$216K – $240K",
+			"url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
 		"openai/4bcc25ef-cf03-47db-896c-0fd9122afab1": {
 			"company": "openai",
 			"id": "4bcc25ef-cf03-47db-896c-0fd9122afab1",
@@ -6803,16 +6873,6 @@
 			"location": "San Francisco",
 			"pay": "$295K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/6428a0f8-4c4c-40b0-afd5-d73af172699f": {
-			"company": "openai",
-			"id": "6428a0f8-4c4c-40b0-afd5-d73af172699f",
-			"title": "Consumer Device Safety & Risk Operations Specialist, User Safety & Risk Operations",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$252K – $280K",
-			"url": "https://jobs.ashbyhq.com/openai/6428a0f8-4c4c-40b0-afd5-d73af172699f",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/654f8dde-2ccb-4349-aeb7-40f454f28cce": {
@@ -7941,7 +8001,7 @@
 			"title": "Strategy & Operations Programs, Support",
 			"team": "User Operations",
 			"location": "San Francisco",
-			"pay": "$216K – $310K",
+			"pay": "$216K – $240K",
 			"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -8563,16 +8623,6 @@
 			"location": "San Francisco",
 			"pay": "$227K – $252K",
 			"url": "https://jobs.ashbyhq.com/openai/b65e5399-5bbc-4d1f-9148-9c122428dd94",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/b65f9125-2c3a-4507-bb20-6213952b5f2c": {
-			"company": "openai",
-			"id": "b65f9125-2c3a-4507-bb20-6213952b5f2c",
-			"title": "Senior Program Manager, Consumer Device Safety Operations",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$252K – $280K",
-			"url": "https://jobs.ashbyhq.com/openai/b65f9125-2c3a-4507-bb20-6213952b5f2c",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/b6736e0a-db0b-428f-ad14-448353a92243": {
@@ -9785,6 +9835,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/e9bea775-7eb6-438a-ab96-27d5f941e69d",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703": {
+			"company": "openai",
+			"id": "e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+			"title": "Software Engineer, Workload Validation",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$850K – $1100K",
+			"url": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
 		"openai/ead83ff6-7a58-43dd-b7da-b85e7ddd679c": {
 			"company": "openai",
 			"id": "ead83ff6-7a58-43dd-b7da-b85e7ddd679c",
@@ -10333,7 +10393,7 @@
 			"company": "thinkingmachines",
 			"id": "14bef671-162c-4513-bfcf-e679e41e10a8",
 			"title": "Infrastructure Engineer, Security",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/14bef671-162c-4513-bfcf-e679e41e10a8",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10342,7 +10402,7 @@
 			"company": "thinkingmachines",
 			"id": "162cac0f-7861-413f-8ffb-2df1823be067",
 			"title": "Governance, Risk and Compliance Lead",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/162cac0f-7861-413f-8ffb-2df1823be067",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10558,7 +10618,7 @@
 			"company": "thinkingmachines",
 			"id": "7c8b01f8-8542-4cb4-9701-5578960cda3b",
 			"title": "Application Security Engineer",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10631,7 +10691,7 @@
 			"company": "thinkingmachines",
 			"id": "9cff7438-49a8-4801-b19e-22b40067769b",
 			"title": "Security Engineer, Detection & Response",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/9cff7438-49a8-4801-b19e-22b40067769b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10739,7 +10799,7 @@
 			"company": "thinkingmachines",
 			"id": "d6098644-7904-4423-9330-a1b7f5767fbc",
 			"title": "Software Engineer, Privacy & Data Governance",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/d6098644-7904-4423-9330-a1b7f5767fbc",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10802,7 +10862,7 @@
 			"company": "thinkingmachines",
 			"id": "fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
 			"title": "Software Engineer, Safety Platform",
-			"team": "Security & IT",
+			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
 			"firstSeen": "2026-11-25T21:00:14.894Z"
