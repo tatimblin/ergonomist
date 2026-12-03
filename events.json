@@ -4409,5 +4409,65 @@
 		"title": "Product & Research Counsel",
 		"team": "Legal",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede"
+	},
+	{
+		"at": "2026-12-03T21:00:15.274Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5457716008",
+		"title": "Staff Software Engineer, Finance Engineering",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5457716008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | Seattle, WA",
+				"New York City, NY; San Francisco, CA; Seattle, WA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-03T21:00:15.274Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "53479b67-0159-4012-88b9-b91d2fdad505",
+		"title": "Recruiting Coordinator",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505",
+		"changes": {
+			"location": [
+				"San Francisco",
+				"San Francisco | Seattle"
+			]
+		}
+	},
+	{
+		"at": "2026-12-03T21:00:15.274Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "1dc05fc7-ceb7-4827-a905-9d1beb77a4a0",
+		"title": "Camera Software Engineer, Consumer Devices",
+		"team": "Consumer Devices",
+		"url": "https://jobs.ashbyhq.com/openai/1dc05fc7-ceb7-4827-a905-9d1beb77a4a0",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-03T21:00:15.274Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "72bbf10a-5300-4aa6-8bf9-38cb2a60811a",
+		"title": "Senior Technical Recruiter",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/72bbf10a-5300-4aa6-8bf9-38cb2a60811a",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-03T21:00:15.274Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "bb214940-46ad-4441-9d8d-d8df894a6c49",
+		"title": "Creative Strategy and Operations Manager",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
+		"openDays": 0
 	}
 ]
