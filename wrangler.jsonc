@@ -7,6 +7,8 @@
 	// Served at its own subdomain; Cloudflare makes the DNS record and the
 	// certificate on deploy. workers.dev still answers, with canonical links here.
 	"routes": [{ "pattern": "ergonomist.tristantimblin.dev", "custom_domain": true }],
+	// With a route, workers.dev is off unless asked for; old links and feed readers use it.
+	"workers_dev": true,
 	"assets": {
 		"directory": "./dist",
 		// /mission/ is dist/mission/index.html; /mission 307s to it.
