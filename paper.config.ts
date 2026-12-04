@@ -9,7 +9,7 @@ export default {
 	tagline: "Serving the Mission since 2026",
 	price: "25¢",
 	// The deployed origin: canonical links and the feed are built against it.
-	site: "https://ergonomist.tatimblin.workers.dev",
+	site: "https://ergonomist.tristantimblin.dev",
 	// Vol. I, No. 1. The masthead's issue number is the weeks since.
 	founded: "2026-11-15",
 	// Keep search engines out (a noindex on every page) while this is a

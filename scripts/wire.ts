@@ -34,7 +34,7 @@ import { fromHtml } from "hast-util-from-html";
 import { visit } from "unist-util-visit";
 
 const DIR = "src/data/wire";
-const AGENT = "Mozilla/5.0 (compatible; ErgonomistNewswire/1.0; +https://ergonomist.tatimblin.workers.dev/)";
+const AGENT = "Mozilla/5.0 (compatible; ErgonomistNewswire/1.0; +https://ergonomist.tristantimblin.dev/)";
 /** A story's text is cut here: enough for a Buzz roundup, not a feature. */
 const MAX_BODY = 6000;
 /** Without --since, how far back a first run reaches. */

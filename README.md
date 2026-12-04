@@ -246,7 +246,7 @@ bun run dev
 bun run build
 bun run check    # astro check
 bun run test     # the checks, over an existing dist/
-bun run deploy   # build, then publish dist/ to https://ergonomist.tatimblin.workers.dev
+bun run deploy   # build, then publish dist/ to https://ergonomist.tristantimblin.dev
 ```
 
 Set `TRISTANTIMBLIN_FEED` to read Columns from another feed URL (e.g. a local build of tristantimblin.dev). Set `INCLUDE_DRAFTS=1` to build the drafts too, as the dev server does.
