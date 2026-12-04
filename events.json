@@ -4604,5 +4604,32 @@
 		"team": "Operations",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/c190a799-fa73-4f38-b44a-85871968c094",
 		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T02:33:58.954Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498583008",
+		"title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008"
+	},
+	{
+		"at": "2026-12-04T02:33:58.954Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498585008",
+		"title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008"
+	},
+	{
+		"at": "2026-12-04T02:33:58.954Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "5d258f2f-6031-477d-b49c-aabd9e4ca443",
+		"title": "Hardware Design Engineer, AI for Chip Design",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443"
 	}
 ]
