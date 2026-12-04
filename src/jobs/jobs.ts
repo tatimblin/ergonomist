@@ -13,6 +13,8 @@
  * src/pages/jobs/ prints it.
  */
 
+import { teamOf } from "./teams";
+
 export const TIME_ZONE = "America/Los_Angeles";
 /** A role drops off the page after this many days with no change. */
 export const QUIET_DAYS = 30;
@@ -63,7 +65,7 @@ export type MonthSummary = {
 	line: string;
 	detail: string;
 	counts: Counts;
-	/** Opened, closed and changed by company and team: "openai/Go To Market". */
+	/** Opened, closed and changed by company and team: "openai/Sales & Partnerships" (a lab's own team name, before December 2026). */
 	byTeam: Record<string, Counts>;
 };
 
@@ -261,10 +263,28 @@ export function countsOf(events: JobEvent[]): Counts {
 	return c;
 }
 
+/** An event's team as the paper files it (src/jobs/teams.ts), not as its lab names it. */
+export const deskOf = (e: { company: string; team: string }) => teamOf(e.company, e.team);
+
+/** Counts keyed by a lab's own team names, refiled under the paper's; months summed up before the map kept those. */
+export function regroup(teams: Record<string, Counts>): Record<string, Counts> {
+	const out: Record<string, Counts> = {};
+	for (const [k, c] of Object.entries(teams)) {
+		const [company, team] = k.split(/\/(.*)/s);
+		const key = `${company}/${teamOf(company, team)}`;
+		out[key] ??= { opened: 0, closed: 0, changed: 0 };
+		out[key].opened += c.opened;
+		out[key].closed += c.closed;
+		out[key].changed += c.changed;
+	}
+	return out;
+}
+
+/** Counts by company and the paper's team: "openai/Sales & Partnerships". */
 export function byTeam(events: JobEvent[]): Record<string, Counts> {
 	const out: Record<string, Counts> = {};
 	for (const e of events) {
-		const k = `${e.company}/${e.team}`;
+		const k = `${e.company}/${deskOf(e)}`;
 		out[k] ??= { opened: 0, closed: 0, changed: 0 };
 		out[k][e.type]++;
 	}
@@ -362,7 +382,7 @@ export function viewOf(data: JobsData, now: string, team?: string): View {
 	const today = localDate(now);
 	const recent = data.events
 		.filter((e) => daysBetween(localDate(e.at), today) < QUIET_DAYS)
-		.filter((e) => !team || teamSlug(e.team) === team)
+		.filter((e) => !team || teamSlug(deskOf(e)) === team)
 		.sort((a, b) => b.at.localeCompare(a.at));
 	const line = (key: string, events: JobEvent[], unit: "day" | "week") => {
 		const teams = byTeam(events);
@@ -388,6 +408,7 @@ export function viewOf(data: JobsData, now: string, team?: string): View {
 
 	const months = [...data.months]
 		.sort((a, b) => b.month.localeCompare(a.month))
+		.map((m) => ({ ...m, byTeam: regroup(m.byTeam) }))
 		.map((m) => {
 			if (!team) return m;
 			const teams = Object.fromEntries(Object.entries(m.byTeam).filter(([k]) => teamSlug(k.split(/\/(.*)/s)[1]) === team));
@@ -405,7 +426,7 @@ export function viewOf(data: JobsData, now: string, team?: string): View {
 		month: countsOf(recent.filter((e) => e.company === c.id && monthOf(localDate(e.at)) === thisMonth)),
 	}));
 
-	const teams = [...new Set(data.events.filter((e) => daysBetween(localDate(e.at), today) < QUIET_DAYS).map((e) => e.team))].sort();
+	const teams = [...new Set(data.events.filter((e) => daysBetween(localDate(e.at), today) < QUIET_DAYS).map(deskOf))].sort();
 
 	return {
 		today: {

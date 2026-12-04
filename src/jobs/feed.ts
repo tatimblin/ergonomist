@@ -1,14 +1,14 @@
 import rss from "@astrojs/rss";
 import paper from "../../paper.config";
 import events from "../data/jobs/events.json";
-import { companyList, companyName, describeChange, localDate, daysBetween, QUIET_DAYS, teamSlug, type JobEvent } from "./jobs";
+import { companyList, companyName, deskOf, describeChange, localDate, daysBetween, QUIET_DAYS, teamSlug, type JobEvent } from "./jobs";
 
 /** The Jobs desk's feed: every change in the last QUIET_DAYS, newest first; with `team`, that team's. */
 export function jobsFeed(team?: { slug: string; name: string }) {
 	const today = localDate(new Date().toISOString());
 	const items = (events as JobEvent[])
 		.filter((e) => daysBetween(localDate(e.at), today) < QUIET_DAYS)
-		.filter((e) => !team || teamSlug(e.team) === team.slug)
+		.filter((e) => !team || teamSlug(deskOf(e)) === team.slug)
 		.sort((a, b) => b.at.localeCompare(a.at))
 		.map((e) => {
 			const verb = e.type === "opened" ? "New" : e.type === "closed" ? "Closed" : "Changed";
@@ -23,7 +23,7 @@ export function jobsFeed(team?: { slug: string; name: string }) {
 				link: e.url,
 				pubDate: new Date(e.at),
 				description,
-				categories: [e.team, companyName(e.company)],
+				categories: [deskOf(e), companyName(e.company)],
 				customData: `<guid isPermaLink="false">${e.company}/${e.id}/${e.type}/${e.at}</guid>`,
 			};
 		});
