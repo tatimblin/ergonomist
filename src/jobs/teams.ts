@@ -6,7 +6,7 @@
  * own name, so a change to this map applies to the past too.
  *
  * A team not in the map is filed under "Other", and `bun run jobs` names it,
- * so it can be added here.
+ * so it can be added here. A role a lab gives no team is already "Other".
  */
 
 export const TEAMS = [
@@ -97,11 +97,13 @@ const MAP: Record<string, Team> = {
 	"Strategy & Operations": "People & Operations",
 	"Executive Operations": "People & Operations",
 	"XYZ - Exec": "People & Operations",
+
+	Other: "Other",
 };
 
-/** The paper's team for a lab's: teamOf("openai", "Go To Market") → "Sales & Partnerships". */
-export const teamOf = (company: string, team: string): Team =>
+/**
+ * The paper's team for a role's: { company: "openai", team: "Go To Market" }
+ * → "Sales & Partnerships". One of the paper's own names stays as it is.
+ */
+export const teamOf = ({ company, team }: { company: string; team: string }): Team =>
 	MAP[`${company}/${team}`] ?? MAP[team] ?? ((TEAMS as readonly string[]).includes(team) ? (team as Team) : "Other");
-
-/** Whether the map knows a lab's team; the capture names the ones it doesn't. */
-export const isMapped = (company: string, team: string) => `${company}/${team}` in MAP || team in MAP;

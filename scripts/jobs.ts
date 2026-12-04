@@ -40,7 +40,7 @@ import {
 	type MonthSummary,
 	type State,
 } from "../src/jobs/jobs";
-import { isMapped } from "../src/jobs/teams";
+import { teamOf } from "../src/jobs/teams";
 
 const DIR = "src/data/jobs";
 const dry = process.argv.includes("--dry");
@@ -84,7 +84,7 @@ for (const company of COMPANIES) {
 data.events.push(...fresh);
 
 // Teams the paper's map doesn't know yet are filed under "Other"; name them so they can be added.
-const unmapped = [...new Set(Object.values(data.state.roles).filter((r) => !isMapped(r.company, r.team)).map((r) => `${companyName(r.company)}: ${r.team}`))];
+const unmapped = [...new Set(Object.values(data.state.roles).filter((r) => teamOf(r) === "Other").map((r) => `${companyName(r.company)}: ${r.team}`))];
 if (unmapped.length) console.warn(`Teams filed under "Other" (add them to src/jobs/teams.ts): ${unmapped.join("; ")}`);
 
 // Keep KEEP_DAYS of changes.
