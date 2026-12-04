@@ -4469,5 +4469,140 @@
 		"team": "Marketing",
 		"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
 		"openDays": 0
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5494235008",
+		"title": "Partner Sales Manager, Beneficial Deployments",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5494235008"
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5419210008",
+		"title": "Head of Strategic Startups",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5419210008",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5441893008",
+		"title": "Manager, Compute Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5441893008",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5446657008",
+		"title": "Applied AI Architect,  Beneficial Deployments (Life Sciences Community & Enablement)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446657008",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "d9b730a4-ee24-4d18-bb46-d8111591c6d2",
+		"title": "Engineering Manager, ChatGPT Space",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/d9b730a4-ee24-4d18-bb46-d8111591c6d2",
+		"changes": {
+			"team": [
+				"Applied AI",
+				"XYZ - Exec"
+			]
+		}
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "98f65aa5-0f19-4942-9296-63382883dc55",
+		"title": "Site Selection Lead",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55"
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "cce31320-258d-4a2f-96f7-6782208d5db6",
+		"title": "Competitive Intelligence Lead",
+		"team": "Strategy & Operations",
+		"url": "https://jobs.ashbyhq.com/openai/cce31320-258d-4a2f-96f7-6782208d5db6",
+		"changes": {
+			"pay": [
+				"$293K – $325K",
+				"$239K – $265K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "fbf1b934-dd62-4fbc-b36e-aadf697572b8",
+		"title": "Program Manager, Technology Capital Builds",
+		"team": "IT",
+		"url": "https://jobs.ashbyhq.com/openai/fbf1b934-dd62-4fbc-b36e-aadf697572b8"
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "bb214940-46ad-4441-9d8d-d8df894a6c49",
+		"title": "Creative Strategy and Operations Manager",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49"
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "bf1a20b9-f034-4c48-ae0b-f27139654ce0",
+		"title": "Executive Sourcer",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0"
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "e8ab15cc-f1f9-43cd-8658-e51d925af98c",
+		"title": "Market Research Lead, ChatGPT",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/e8ab15cc-f1f9-43cd-8658-e51d925af98c",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "b47907dc-a08e-4a58-9b46-5d86417cfa57",
+		"title": "Business Recruiter",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/b47907dc-a08e-4a58-9b46-5d86417cfa57",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-04T01:00:24.811Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "c190a799-fa73-4f38-b44a-85871968c094",
+		"title": "GTM Recruiter",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/c190a799-fa73-4f38-b44a-85871968c094",
+		"openDays": 14
 	}
 ]
