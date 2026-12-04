@@ -4631,5 +4631,72 @@
 		"title": "Hardware Design Engineer, AI for Chip Design",
 		"team": "Scaling",
 		"url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443"
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498882008",
+		"title": "IP Counsel, Copyright",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498882008"
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5257689008",
+		"title": "Platform Hardware Security",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008"
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5285246008",
+		"title": "Research Engineer, Computer Use",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008"
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5489567008",
+		"title": "Research Engineer / Research Scientist, Finetuning",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
+		"changes": {
+			"title": [
+				"Research Engineer, Finetuning",
+				"Research Engineer / Research Scientist, Finetuning"
+			]
+		}
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5482207008",
+		"title": "Head of PMO, Workplace",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5482207008",
+		"openDays": 15
+	},
+	{
+		"at": "2026-12-04T10:49:38.510Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "0f887fe6-39f4-44f6-8ee5-230c3002f0d7",
+		"title": "Software Engineer, Private Computing",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/0f887fe6-39f4-44f6-8ee5-230c3002f0d7",
+		"changes": {
+			"team": [
+				"Consumer Devices",
+				"Applied AI"
+			]
+		}
 	}
 ]
