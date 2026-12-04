@@ -11,6 +11,8 @@
  *   last time, is skipped this time rather than read as mass closures.
  * - Changes are kept KEEP_DAYS; a month that has ended is summed up into
  *   months.json, which keeps it for good.
+ * - Each lab's team names are filed under the paper's few (src/jobs/teams.ts);
+ *   a capture names any team the map doesn't know yet.
  * - With CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_AI_TOKEN and JOBS_MODEL set, a
  *   Workers AI model writes each period's one-line theme from its counts (a
  *   structured-output call). Without them, the line comes from the counts
@@ -38,6 +40,7 @@ import {
 	type MonthSummary,
 	type State,
 } from "../src/jobs/jobs";
+import { teamOf } from "../src/jobs/teams";
 
 const DIR = "src/data/jobs";
 const dry = process.argv.includes("--dry");
@@ -79,6 +82,10 @@ for (const company of COMPANIES) {
 	console.log(`${company.name}: ${captured.length} San Francisco roles; ${counts.opened} opened, ${counts.changed} changed, ${counts.closed} closed${previous ? "" : " (first capture: recorded, not news)"}`);
 }
 data.events.push(...fresh);
+
+// Teams the paper's map doesn't know yet are filed under "Other"; name them so they can be added.
+const unmapped = [...new Set(Object.values(data.state.roles).filter((r) => teamOf(r) === "Other").map((r) => `${companyName(r.company)}: ${r.team}`))];
+if (unmapped.length) console.warn(`Teams filed under "Other" (add them to src/jobs/teams.ts): ${unmapped.join("; ")}`);
 
 // Keep KEEP_DAYS of changes.
 const cutoff = Date.parse(now) - KEEP_DAYS * 86_400_000;
