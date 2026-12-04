@@ -1791,7 +1791,7 @@
 		"anthropic/5390960008": {
 			"company": "anthropic",
 			"id": "5390960008",
-			"title": "Sales Leader Enablement",
+			"title": "Sales Manager Enablement Lead",
 			"team": "Sales",
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$310K – $360K",
@@ -4255,6 +4255,16 @@
 			"pay": "$320K – $320K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008",
 			"firstSeen": "2026-11-23T17:00:13.524Z"
+		},
+		"anthropic/5492007008": {
+			"company": "anthropic",
+			"id": "5492007008",
+			"title": "Manager, Account Executive - Strategic  AI Native Businesses",
+			"team": "Sales",
+			"location": "San Francisco, CA",
+			"pay": "$450K – $550K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008",
+			"firstSeen": "2026-12-04T17:00:12.907Z"
 		},
 		"anthropic/5492812008": {
 			"company": "anthropic",
@@ -10173,16 +10183,6 @@
 			"location": "San Francisco | New York City | Seattle",
 			"pay": "$239K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/effa8b95-3b2d-4f57-8fcd-b3c9b3c142ba",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/f01b7084-a68d-4e30-ace9-6b5e6d90c517": {
-			"company": "openai",
-			"id": "f01b7084-a68d-4e30-ace9-6b5e6d90c517",
-			"title": "Technical Threat Investigator, Threat Intel Engineering",
-			"team": "Security",
-			"location": "San Francisco | New York City | US - Remote",
-			"pay": "$347K – $510K",
-			"url": "https://jobs.ashbyhq.com/openai/f01b7084-a68d-4e30-ace9-6b5e6d90c517",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/f0529a1d-fb6a-4229-a590-8caff1785bb3": {

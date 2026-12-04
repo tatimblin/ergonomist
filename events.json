@@ -4698,5 +4698,39 @@
 				"Applied AI"
 			]
 		}
+	},
+	{
+		"at": "2026-12-04T17:00:12.907Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5492007008",
+		"title": "Manager, Account Executive - Strategic  AI Native Businesses",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008"
+	},
+	{
+		"at": "2026-12-04T17:00:12.907Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5390960008",
+		"title": "Sales Manager Enablement Lead",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5390960008",
+		"changes": {
+			"title": [
+				"Sales Leader Enablement",
+				"Sales Manager Enablement Lead"
+			]
+		}
+	},
+	{
+		"at": "2026-12-04T17:00:12.907Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "f01b7084-a68d-4e30-ace9-6b5e6d90c517",
+		"title": "Technical Threat Investigator, Threat Intel Engineering",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/f01b7084-a68d-4e30-ace9-6b5e6d90c517",
+		"openDays": 15
 	}
 ]
