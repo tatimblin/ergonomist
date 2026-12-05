@@ -5144,5 +5144,15 @@
 		"title": "Product Recruiter",
 		"team": "Operations",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431"
+	},
+	{
+		"at": "2026-12-05T01:00:14.227Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5434369008",
+		"title": "Product Manager, Enterprise Privacy",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
+		"openDays": 15
 	}
 ]
