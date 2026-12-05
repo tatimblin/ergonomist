@@ -4910,5 +4910,239 @@
 		"team": "Product Partnerships",
 		"url": "https://jobs.ashbyhq.com/openai/f42d2e1e-8c2d-47cf-bd29-4b459c06ae1a",
 		"openDays": 15
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5499848008",
+		"title": "Commercial Counsel, Procurement",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5500970008",
+		"title": "Frontend Chip Design Engineer",
+		"team": "Hardware",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501829008",
+		"title": "Manager, Strategic Account Executive, Energy & Resources",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501804008",
+		"title": "Manager, Strategic Account Executive, Industrials",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501828008",
+		"title": "Manager, Strategic Account Executive, Manufacturing",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501827008",
+		"title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501536008",
+		"title": "Offensive Hardware Security Engineer, Platform Security",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5499871008",
+		"title": "Product Policy Manager, Technical Policy",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501564008",
+		"title": "Red Team Engineer, Safeguards",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5501749008",
+		"title": "Security Software Engineer, Claude Code",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+		"changes": {
+			"pay": [
+				"",
+				"$320K – $485K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498570008",
+		"title": "Strategic Account Executive, Gaming",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498570008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501692008",
+		"title": "Strategy & Operations, Public Benefit",
+		"team": "Public Benefit",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501692008"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5316565008",
+		"title": "Offensive Hardware Security Engineer, Platform Security",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008",
+		"openDays": 2
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5443897008",
+		"title": "New Hire Onboarding Operations Coordinator",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
+		"openDays": 4
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5464485008",
+		"title": "Partner Specializations Lead",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5464485008",
+		"openDays": 15
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "cc51d660-e03a-498f-bd45-44525ba3dffa",
+		"title": "Software Engineer, Safety Data Flywheel",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "9f7371c4-e306-4a45-a400-aa2843fabd85",
+		"title": "Network Infrastructure Engineer, Global Network Infra (WAN)",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/9f7371c4-e306-4a45-a400-aa2843fabd85",
+		"changes": {
+			"pay": [
+				"$266K – $445K",
+				"$199K – $344K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+		"title": "Engineering Manager, AI for Law",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+		"title": "Product Manager, ChatGPT Sites",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+		"title": "Data Scientist, Experimentation Partnerships",
+		"team": "Data Science",
+		"url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b"
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "62032f94-87e8-45b8-968c-db9b8893e907",
+		"title": "Integrated Marketing Manager",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/62032f94-87e8-45b8-968c-db9b8893e907",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "8a98771d-c657-42cc-9542-6acae8fa9839",
+		"title": "AI Deployment Manager (Japanese-Speaking)",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/8a98771d-c657-42cc-9542-6acae8fa9839",
+		"openDays": 15
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "e25b1543-679a-4577-ad37-6205c529d759",
+		"title": "AI Deployment Manager (Korean Speaking)",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/e25b1543-679a-4577-ad37-6205c529d759",
+		"openDays": 15
+	},
+	{
+		"at": "2026-12-05T00:12:36.738Z",
+		"type": "opened",
+		"company": "thinkingmachines",
+		"id": "3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
+		"title": "Product Recruiter",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431"
 	}
 ]
