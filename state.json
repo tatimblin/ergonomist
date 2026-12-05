@@ -3343,7 +3343,7 @@
 			"id": "5458794008",
 			"title": "Staff+ Software Engineer, Platform Safety",
 			"team": "Engineering & Design - Product",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
 			"pay": "$405K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -4485,6 +4485,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
 			"firstSeen": "2026-12-04T02:33:58.954Z"
 		},
+		"anthropic/5498587008": {
+			"company": "anthropic",
+			"id": "5498587008",
+			"title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
+		},
 		"anthropic/5498624008": {
 			"company": "anthropic",
 			"id": "5498624008",
@@ -4605,6 +4615,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008",
 			"firstSeen": "2026-12-03T19:04:50.846Z"
 		},
+		"anthropic/5500928008": {
+			"company": "anthropic",
+			"id": "5500928008",
+			"title": "Global Partner Community & Engagement Lead",
+			"team": "Sales",
+			"location": "New York City, NY; San Francisco, CA",
+			"pay": "$365K – $425K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
+		},
 		"anthropic/5500970008": {
 			"company": "anthropic",
 			"id": "5500970008",
@@ -4704,6 +4724,46 @@
 			"pay": "$300K – $385K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008",
 			"firstSeen": "2026-12-04T21:00:15.500Z"
+		},
+		"anthropic/5502425008": {
+			"company": "anthropic",
+			"id": "5502425008",
+			"title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$320K – $320K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
+		},
+		"anthropic/5503211008": {
+			"company": "anthropic",
+			"id": "5503211008",
+			"title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
+		},
+		"anthropic/5503213008": {
+			"company": "anthropic",
+			"id": "5503213008",
+			"title": "Safeguards Enforcement Analyst, Elections",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
+		},
+		"anthropic/5503243008": {
+			"company": "anthropic",
+			"id": "5503243008",
+			"title": "Administrative Business Partner, Reinforcement Learning",
+			"team": "People",
+			"location": "San Francisco, CA",
+			"pay": "$240K – $240K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008",
+			"firstSeen": "2026-12-05T09:49:39.223Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",

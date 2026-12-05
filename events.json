@@ -5154,5 +5154,74 @@
 		"team": "Product Management, Support, & Operations",
 		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
 		"openDays": 15
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503243008",
+		"title": "Administrative Business Partner, Reinforcement Learning",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5500928008",
+		"title": "Global Partner Community & Engagement Lead",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5502425008",
+		"title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5498587008",
+		"title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503213008",
+		"title": "Safeguards Enforcement Analyst, Elections",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503211008",
+		"title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008"
+	},
+	{
+		"at": "2026-12-05T09:49:39.223Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5458794008",
+		"title": "Staff+ Software Engineer, Platform Safety",
+		"team": "Engineering & Design - Product",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"New York City, NY; San Francisco, CA; Seattle, WA"
+			]
+		}
 	}
 ]
