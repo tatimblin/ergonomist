@@ -5223,5 +5223,120 @@
 				"New York City, NY; San Francisco, CA; Seattle, WA"
 			]
 		}
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503250008",
+		"title": "Community Marketing Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008"
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5500928008",
+		"title": "Global Partner Community & Engagement Lead",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
+		"changes": {
+			"location": [
+				"New York City, NY; San Francisco, CA",
+				"New York City, NY; San Francisco, CA; Seattle, WA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5474559008",
+		"title": "Legal Specialist, Law Enforcement",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5474559008",
+		"changes": {
+			"pay": [
+				"",
+				"$180K – $220K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503155008",
+		"title": "Procurement Operations Business Partner, Compute Infrastructure",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503155008"
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503755008",
+		"title": "Product Engineer, Finetuning",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5358096008",
+		"title": "Product Finance & Strategy, Claude Platform, Forecasting & Rhythms",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5358096008"
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5499347008",
+		"title": "Staff+ Software Engineer, ML Infrastructure",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008"
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5357961008",
+		"title": "Manager, Infrastructure Capex Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5357961008",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5412944008",
+		"title": "Research Manager, Biological Safety",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5412944008",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "31df540f-4062-46e8-918f-b747a90c7052",
+		"title": "Compensation Operations Analyst",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/31df540f-4062-46e8-918f-b747a90c7052",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-07T17:00:17.117Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
+		"title": "Project Manager, Design and Construction - R&D/Lab Buildouts",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
+		"openDays": 18
 	}
 ]

@@ -7,10 +7,6 @@
 		"hash": "szuqv5",
 		"line": "Labs hiring sales staff"
 	},
-	"day:2026-11-30": {
-		"hash": "tjh40r",
-		"line": "Labs hiring for various roles"
-	},
 	"day:2026-12-01": {
 		"hash": "fk4990",
 		"line": "Labs hire for sales and engineering roles"
@@ -26,5 +22,13 @@
 	"day:2026-12-04": {
 		"hash": "1sv2q2k",
 		"line": "Labs hire for sales and security roles"
+	},
+	"day:2026-12-05": {
+		"hash": "e9c5x6",
+		"line": "Anthropic hires for Trust and Safety"
+	},
+	"week:2026-11-30": {
+		"hash": "tjh40r",
+		"line": "Labs hire for engineering roles"
 	}
 }
