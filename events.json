@@ -5338,5 +5338,169 @@
 		"team": "Finance",
 		"url": "https://jobs.ashbyhq.com/openai/7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
 		"openDays": 18
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5205541008",
+		"title": "Director, Technical Revenue Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5205541008",
+		"changes": {
+			"location": [
+				"San Francisco, CA",
+				"San Francisco, CA; Seattle, WA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5302966008",
+		"title": "Forward Deployed Engineer",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5274117008",
+		"title": "Legal Program Manager, Compute & Infrastructure",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5274117008",
+		"changes": {
+			"pay": [
+				"$220K – $285K",
+				"$225K – $285K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5502405008",
+		"title": "Platform Security Engineering — Robotics Security Researcher",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5504201008",
+		"title": "Supplier Industrialization Engineer",
+		"team": "Compute",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5310731008",
+		"title": "Staff+ Software Engineer, Capacity Engineering",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008",
+		"openDays": 7
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5490979008",
+		"title": "Staff+ Software Engineer, Capacity Engineering",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5490979008",
+		"openDays": 17
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5499333008",
+		"title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008",
+		"openDays": 5
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5499340008",
+		"title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008",
+		"openDays": 5
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5499346008",
+		"title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008",
+		"openDays": 5
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5499347008",
+		"title": "Staff+ Software Engineer, ML Infrastructure",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
+		"openDays": 0
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "201224fb-6d5f-4e3a-b183-25931d5c776d",
+		"title": "Senior Manager, Financial Reporting",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/201224fb-6d5f-4e3a-b183-25931d5c776d"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "495e46c2-a621-46a8-b343-392c8e64bbf4",
+		"title": "Manufacturing Optical Engineer",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "484da208-177b-4625-a490-01beb68bf63a",
+		"title": "Strategic Finance Lead, GTM",
+		"team": "Strategic Finance",
+		"url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a"
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "07fddd60-30a7-45fb-8564-f0ad1cd75716",
+		"title": "Global Head of Applied AI Engineering, SMB / Mid-Market",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/07fddd60-30a7-45fb-8564-f0ad1cd75716",
+		"openDays": 13
+	},
+	{
+		"at": "2026-12-07T21:00:16.547Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "30f81604-869b-44f3-bc3a-93b38d5dcf55",
+		"title": "Strategy & Operations Partner, Business Recruiting",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/30f81604-869b-44f3-bc3a-93b38d5dcf55",
+		"openDays": 7
 	}
 ]
