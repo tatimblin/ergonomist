@@ -5841,5 +5841,15 @@
 		"team": "Legal",
 		"url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
 		"openDays": 13
+	},
+	{
+		"at": "2026-12-08T12:23:58.732Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5471539008",
+		"title": "Accounting Analytics & BI Engineer",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
+		"openDays": 14
 	}
 ]
