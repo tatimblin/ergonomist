@@ -5880,5 +5880,288 @@
 		"team": "Scaling",
 		"url": "https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb",
 		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5500928008",
+		"title": "Global Partner Community & Engagement Lead",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
+		"changes": {
+			"pay": [
+				"$365K – $425K",
+				"$310K – $365K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5505078008",
+		"title": "Head of Training and Curriculum",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5504262008",
+		"title": "Partner Enablement Manager GSI",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
+		"changes": {
+			"pay": [
+				"",
+				"$270K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5152817008",
+		"title": "Product Designer",
+		"team": "Engineering & Design - Product",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5413576008",
+		"title": "Product Manager, Safeguards (Account Integrity & Abuse)",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5413576008"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5505465008",
+		"title": "Staff+ Software Engineer, Multi-Agent Systems",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5504612008",
+		"title": "Technical Solutions Specialist, Data Operations",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5107890008",
+		"title": "Data Center Controls Engineer",
+		"team": "Compute",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5107890008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5428014008",
+		"title": "Product Designer, Safeguards",
+		"team": "Engineering & Design - Product",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5428124008",
+		"title": "Product Designer, Design Systems",
+		"team": "Engineering & Design - Product",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5428124008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5440636008",
+		"title": "Data Center Engineer, Reliability & Infrastructure Management – Compute Supply",
+		"team": "Compute",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5440636008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5441896008",
+		"title": "Discovery Technical Operations Specialist",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5441896008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5497865008",
+		"title": "EHS Lead, Hardware Research Labs",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008",
+		"openDays": 6
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5502405008",
+		"title": "Platform Security Engineering — Robotics Security Researcher",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5503145008",
+		"title": "Audio Producer",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503145008",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5503159008",
+		"title": "Filmmaker, Editorial Creative",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5503229008",
+		"title": "Audio Technical Director and Producer",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503229008",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
+		"title": "Account Director, Digital Native Large Enterprise",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/673ca4f5-b5dc-448f-be3c-4f888a6d13ed",
+		"changes": {
+			"pay": [
+				"$176K – $350K",
+				"$200K – $225K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1",
+		"title": "Staff Software Engineer, Identity",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1",
+		"changes": {
+			"title": [
+				"Senior Staff Software Engineer, Identity",
+				"Staff Software Engineer, Identity"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
+		"title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "95e2b31d-8b07-4b66-8e17-8204743447f2",
+		"title": "GTM Strategy & Operations, Professional Services",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2"
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "1790fe9e-2ac3-45df-894e-f731d243395f",
+		"title": "Enablement Lead",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f",
+		"changes": {
+			"title": [
+				"AI Deployment Manager",
+				"Enablement Lead"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "a984559b-a1b7-49d3-9610-8f9b84fac656",
+		"title": "Applied Scientist, Life Sciences",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656",
+		"changes": {
+			"pay": [
+				"$230K – $350K",
+				"$163K – $347K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "eecf56df-1a74-4497-a8cd-ea3890d4155a",
+		"title": "Program Manager, Critical Harm Operations",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a",
+		"changes": {
+			"pay": [
+				"$252K – $280K",
+				"$189K – $280K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T21:00:22.587Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+		"title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
+		"changes": {
+			"location": [
+				"San Francisco | New York City | Washington, DC",
+				"San Francisco | New York City"
+			]
+		}
 	}
 ]
