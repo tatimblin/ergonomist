@@ -3657,16 +3657,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468548008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5468875008": {
-			"company": "anthropic",
-			"id": "5468875008",
-			"title": "Data Center Strategic Sourcing Lead - Construction",
-			"team": "Compute",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$320K – $405K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468875008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5468901008": {
 			"company": "anthropic",
 			"id": "5468901008",
@@ -4675,6 +4665,16 @@
 			"pay": "$300K – $385K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008",
 			"firstSeen": "2026-12-04T21:00:15.500Z"
+		},
+		"anthropic/5502282008": {
+			"company": "anthropic",
+			"id": "5502282008",
+			"title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$190K – $235K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502282008",
+			"firstSeen": "2026-12-08T17:00:19.070Z"
 		},
 		"anthropic/5502405008": {
 			"company": "anthropic",
@@ -6693,16 +6693,6 @@
 			"location": "San Francisco",
 			"pay": "$287K – $485K",
 			"url": "https://jobs.ashbyhq.com/openai/4f2d9849-ad00-48d5-a22f-0cb943723999",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb": {
-			"company": "openai",
-			"id": "4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb",
-			"title": "Performance Modeling Engineer ~2",
-			"team": "Scaling",
-			"location": "San Francisco | Seattle",
-			"pay": "$347K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/50053f7b-c154-45af-b497-3298c826a15f": {

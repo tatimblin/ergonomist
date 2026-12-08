@@ -5851,5 +5851,34 @@
 		"team": "Finance",
 		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
 		"openDays": 14
+	},
+	{
+		"at": "2026-12-08T17:00:19.070Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5502282008",
+		"title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502282008"
+	},
+	{
+		"at": "2026-12-08T17:00:19.070Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5468875008",
+		"title": "Data Center Strategic Sourcing Lead - Construction",
+		"team": "Compute",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468875008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T17:00:19.070Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb",
+		"title": "Performance Modeling Engineer ~2",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb",
+		"openDays": 19
 	}
 ]
