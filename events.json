@@ -5502,5 +5502,222 @@
 		"team": "People",
 		"url": "https://jobs.ashbyhq.com/openai/30f81604-869b-44f3-bc3a-93b38d5dcf55",
 		"openDays": 7
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5455618008",
+		"title": "Applied AI Architect, Public Sector (State & Local Government)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
+		"changes": {
+			"location": [
+				"New York City, NY; San Francisco, CA; Washington, DC",
+				"Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503145008",
+		"title": "Audio Producer",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503145008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503229008",
+		"title": "Audio Technical Director and Producer",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503229008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501579008",
+		"title": "Compute & Infrastructure Counsel, Networks & Datacenter Operations",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501579008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5504497008",
+		"title": "Engineering Manager, Commerce Platform",
+		"team": "Engineering & Design - Product",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504497008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503159008",
+		"title": "Filmmaker, Editorial Creative",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5501622008",
+		"title": "Legal Operations Specialist",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501622008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5504262008",
+		"title": "Partner Enablement Manager GSI",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5504571008",
+		"title": "Product Manager, Platform Intelligence",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503602008",
+		"title": "Research Engineer, Visual Safety",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5389305008",
+		"title": "Software Engineer, Education",
+		"team": "Technical Education",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5389305008",
+		"changes": {
+			"title": [
+				"Senior Product Engineer, Education",
+				"Software Engineer, Education"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5428898008",
+		"title": "Product Manager, Safe Access",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5428898008",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5474559008",
+		"title": "Legal Specialist, Law Enforcement",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5474559008",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "dba4155b-700d-43da-b838-57e7d551f8c0",
+		"title": "GTM Strategy & Operations – Specialist Ops Manager",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "2eb52315-a00b-4322-a3c8-dc722f08f8ad",
+		"title": "Engineering Leader, Agent Kernel",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "417f06ec-a0fb-4041-a9f4-5f312155ef4c",
+		"title": "Executive Engagement Manager, Office of the CRO",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "34fdab9b-0b07-44ae-a924-b700afdcde1d",
+		"title": "Support Delivery Lead",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d"
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2b9fa1aa-d844-4aa5-a762-6ac9bbb27d33",
+		"title": "Growth - Digital Marketing (Enterprise)",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/2b9fa1aa-d844-4aa5-a762-6ac9bbb27d33",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2ffdcfea-7a7c-46a1-a3d7-e9a2c598258b",
+		"title": "Events Manager, Brand & Communications",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/2ffdcfea-7a7c-46a1-a3d7-e9a2c598258b",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "5f1b5dc5-8b89-4df0-8b34-e381ea976a68",
+		"title": "Investor Ecosystem Marketer",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/5f1b5dc5-8b89-4df0-8b34-e381ea976a68",
+		"openDays": 7
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "744844e1-f426-463c-b615-91823f0cd867",
+		"title": "Events Manager, Business",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/744844e1-f426-463c-b615-91823f0cd867",
+		"openDays": 18
+	},
+	{
+		"at": "2026-12-08T01:00:16.295Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "bb214940-46ad-4441-9d8d-d8df894a6c49",
+		"title": "Creative Strategy and Operations Manager",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
+		"openDays": 4
 	}
 ]
