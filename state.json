@@ -3108,16 +3108,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5453569008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5454142008": {
-			"company": "anthropic",
-			"id": "5454142008",
-			"title": "Manager, Sales Development, Enterprise",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$285K – $350K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454142008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5454442008": {
 			"company": "anthropic",
 			"id": "5454442008",
@@ -3197,6 +3187,16 @@
 			"pay": "$275K – $315K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5455627008": {
+			"company": "anthropic",
+			"id": "5455627008",
+			"title": "Applied AI Architect, Public Sector (Federal Civilan)",
+			"team": "Applied AI",
+			"location": "New York City, NY; San Francisco, CA; Washington, DC",
+			"pay": "$275K – $315K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
+			"firstSeen": "2026-12-08T05:48:11.057Z"
 		},
 		"anthropic/5456016008": {
 			"company": "anthropic",
@@ -3377,6 +3377,16 @@
 			"pay": "$230K – $300K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5459290008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5460211008": {
+			"company": "anthropic",
+			"id": "5460211008",
+			"title": "Applied AI Architect, Public Sector (GovTech)",
+			"team": "Applied AI",
+			"location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$275K – $315K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
+			"firstSeen": "2026-12-08T05:48:11.057Z"
 		},
 		"anthropic/5460216008": {
 			"company": "anthropic",
@@ -4696,6 +4706,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
 			"firstSeen": "2026-12-05T09:49:39.223Z"
 		},
+		"anthropic/5503134008": {
+			"company": "anthropic",
+			"id": "5503134008",
+			"title": "Sales & Use Tax Lead, Infrastructure",
+			"team": "Finance",
+			"location": "Remote-Friendly (Travel Required), United States; San Francisco, CA",
+			"pay": "$235K – $310K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008",
+			"firstSeen": "2026-12-08T05:48:11.057Z"
+		},
 		"anthropic/5503145008": {
 			"company": "anthropic",
 			"id": "5503145008",
@@ -4898,7 +4918,7 @@
 		"openai/02b170ae-de32-46f5-8ef1-844b268681fe": {
 			"company": "openai",
 			"id": "02b170ae-de32-46f5-8ef1-844b268681fe",
-			"title": "Staff Backend Engineer, Financial Engineering",
+			"title": "Staff Backend Software Engineer, Financial Engineering",
 			"team": "Applied AI",
 			"location": "San Francisco",
 			"pay": "$266K – $445K",
@@ -5220,7 +5240,7 @@
 			"id": "10980026-e468-4516-958c-7c697793d1d4",
 			"title": "Software Engineer, Identity Platform",
 			"team": "Applied AI",
-			"location": "San Francisco",
+			"location": "San Francisco | Mountain View",
 			"pay": "$266K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -7628,7 +7648,7 @@
 		"openai/76c2a136-4e93-4e1a-bbdf-de4268498838": {
 			"company": "openai",
 			"id": "76c2a136-4e93-4e1a-bbdf-de4268498838",
-			"title": "Mobile / Full Stack Staff & Software Engineer, Consumer Monetization",
+			"title": "Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
 			"team": "Applied AI",
 			"location": "San Francisco",
 			"pay": "$266K – $445K",
@@ -8908,7 +8928,7 @@
 		"openai/b3fcdad3-abcb-4612-8fd9-a69e17210f0f": {
 			"company": "openai",
 			"id": "b3fcdad3-abcb-4612-8fd9-a69e17210f0f",
-			"title": "Staff & Software Engineer, Payments & Billing, Consumer Monetization",
+			"title": "Staff Software Engineer, Payments & Billing, Consumer Monetization",
 			"team": "Applied AI",
 			"location": "San Francisco",
 			"pay": "$266K – $445K",
@@ -9728,7 +9748,7 @@
 		"openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355": {
 			"company": "openai",
 			"id": "d4cd5172-d4bc-4f9e-956e-c6bcaef1c355",
-			"title": "Full Stack Staff & Software Engineer, Consumer Monetization",
+			"title": "Full-Stack Staff Software Engineer, Consumer Monetization",
 			"team": "Applied AI",
 			"location": "San Francisco",
 			"pay": "$266K – $445K",
@@ -10634,16 +10654,6 @@
 			"pay": "$287K – $318K",
 			"url": "https://jobs.ashbyhq.com/openai/fa5114ae-c6ff-4bbd-9e21-5dcfafd032f7",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/faaf4418-8fea-4781-95b7-8cfc40f8c818": {
-			"company": "openai",
-			"id": "faaf4418-8fea-4781-95b7-8cfc40f8c818",
-			"title": "Associate General Counsel, Security & National Security",
-			"team": "Legal",
-			"location": "San Francisco",
-			"pay": "$381K – $423K",
-			"url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
-			"firstSeen": "2026-11-24T21:00:12.706Z"
 		},
 		"openai/fabfc6c5-57b5-49ba-aae9-e7dd5d7030ca": {
 			"company": "openai",

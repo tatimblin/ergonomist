@@ -5719,5 +5719,127 @@
 		"team": "Marketing",
 		"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
 		"openDays": 4
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5455627008",
+		"title": "Applied AI Architect, Public Sector (Federal Civilan)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008"
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5460211008",
+		"title": "Applied AI Architect, Public Sector (GovTech)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008"
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503134008",
+		"title": "Sales & Use Tax Lead, Infrastructure",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5454142008",
+		"title": "Manager, Sales Development, Enterprise",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454142008",
+		"openDays": 19
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "d4cd5172-d4bc-4f9e-956e-c6bcaef1c355",
+		"title": "Full-Stack Staff Software Engineer, Consumer Monetization",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/d4cd5172-d4bc-4f9e-956e-c6bcaef1c355",
+		"changes": {
+			"title": [
+				"Full Stack Staff & Software Engineer, Consumer Monetization",
+				"Full-Stack Staff Software Engineer, Consumer Monetization"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "b3fcdad3-abcb-4612-8fd9-a69e17210f0f",
+		"title": "Staff Software Engineer, Payments & Billing, Consumer Monetization",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/b3fcdad3-abcb-4612-8fd9-a69e17210f0f",
+		"changes": {
+			"title": [
+				"Staff & Software Engineer, Payments & Billing, Consumer Monetization",
+				"Staff Software Engineer, Payments & Billing, Consumer Monetization"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "76c2a136-4e93-4e1a-bbdf-de4268498838",
+		"title": "Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838",
+		"changes": {
+			"title": [
+				"Mobile / Full Stack Staff & Software Engineer, Consumer Monetization",
+				"Mobile Full-Stack Staff Software Engineer, Consumer Monetization"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "02b170ae-de32-46f5-8ef1-844b268681fe",
+		"title": "Staff Backend Software Engineer, Financial Engineering",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/02b170ae-de32-46f5-8ef1-844b268681fe",
+		"changes": {
+			"title": [
+				"Staff Backend Engineer, Financial Engineering",
+				"Staff Backend Software Engineer, Financial Engineering"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "10980026-e468-4516-958c-7c697793d1d4",
+		"title": "Software Engineer, Identity Platform",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4",
+		"changes": {
+			"location": [
+				"San Francisco",
+				"San Francisco | Mountain View"
+			]
+		}
+	},
+	{
+		"at": "2026-12-08T05:48:11.057Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "faaf4418-8fea-4781-95b7-8cfc40f8c818",
+		"title": "Associate General Counsel, Security & National Security",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
+		"openDays": 13
 	}
 ]
