@@ -6511,5 +6511,47 @@
 		"title": "Research Recruiter",
 		"team": "Research",
 		"url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324"
+	},
+	{
+		"at": "2026-12-09T17:00:18.160Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506332008",
+		"title": "Treasury, Commodities Risk Management",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506332008"
+	},
+	{
+		"at": "2026-12-09T17:00:18.160Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5497077008",
+		"title": "Treasury, FX Risk Management",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497077008",
+		"changes": {
+			"pay": [
+				"$300K – $385K",
+				"$310K – $385K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T17:00:18.160Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379"
+	},
+	{
+		"at": "2026-12-09T17:00:18.160Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
+		"title": "GTM Strategy & Operations, Commercial",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9"
 	}
 ]
