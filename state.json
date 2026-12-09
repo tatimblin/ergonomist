@@ -131,16 +131,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/4669581008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/4887959008": {
-			"company": "anthropic",
-			"id": "4887959008",
-			"title": "Senior Software Security Engineer",
-			"team": "Security",
-			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-			"pay": "$320K – $405K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/4887959008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/4899511008": {
 			"company": "anthropic",
 			"id": "4899511008",
@@ -244,7 +234,7 @@
 		"anthropic/4973067008": {
 			"company": "anthropic",
 			"id": "4973067008",
-			"title": "Pre-training Data Infrastructure Engineer",
+			"title": "Data Infra Engineer, Pretraining",
 			"team": "AI Research & Engineering",
 			"location": "San Francisco, CA",
 			"pay": "$500K – $850K",
@@ -998,6 +988,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5237923008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5238460008": {
+			"company": "anthropic",
+			"id": "5238460008",
+			"title": "Data Operations Manager, Human Data",
+			"team": "AI Research & Engineering",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$270K – $365K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5238460008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
 		"anthropic/5239733008": {
 			"company": "anthropic",
 			"id": "5239733008",
@@ -1166,26 +1166,6 @@
 			"location": "San Francisco, CA",
 			"pay": "$95K – $120K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5285248008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5286348008": {
-			"company": "anthropic",
-			"id": "5286348008",
-			"title": "Silicon Engineer",
-			"team": "Hardware",
-			"location": "San Francisco, CA",
-			"pay": "$320K – $485K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5286348008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5286362008": {
-			"company": "anthropic",
-			"id": "5286362008",
-			"title": "Hardware Systems Architect",
-			"team": "Hardware",
-			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-			"pay": "$320K – $485K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5286362008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5288742008": {
@@ -2198,16 +2178,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5413314008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5413374008": {
-			"company": "anthropic",
-			"id": "5413374008",
-			"title": "Salesforce Developer",
-			"team": "Engineering & Design - Product",
-			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-			"pay": "$270K – $315K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5413374008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5413418008": {
 			"company": "anthropic",
 			"id": "5413418008",
@@ -2356,16 +2326,6 @@
 			"location": "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
 			"pay": "$265K – $320K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421541008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5421566008": {
-			"company": "anthropic",
-			"id": "5421566008",
-			"title": "Technical Architect",
-			"team": "Sales",
-			"location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-			"pay": "$250K – $365K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5422684008": {
@@ -2798,16 +2758,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443871008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5443875008": {
-			"company": "anthropic",
-			"id": "5443875008",
-			"title": "Finance & Strategy Compute, Infrastructure",
-			"team": "Finance",
-			"location": "San Francisco, CA",
-			"pay": "$240K – $325K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5443875008",
-			"firstSeen": "2026-12-02T17:00:24.477Z"
-		},
 		"anthropic/5444002008": {
 			"company": "anthropic",
 			"id": "5444002008",
@@ -2947,6 +2897,16 @@
 			"pay": "$305K – $460K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5448733008": {
+			"company": "anthropic",
+			"id": "5448733008",
+			"title": "GTM Support & Automation Analyst",
+			"team": "Engineering & Design - Product",
+			"location": "San Francisco, CA | New York City, NY; Seattle, WA",
+			"pay": "$270K – $315K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5448733008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
 		},
 		"anthropic/5449091008": {
 			"company": "anthropic",
@@ -3238,16 +3198,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5456939008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5457137008": {
-			"company": "anthropic",
-			"id": "5457137008",
-			"title": "Audit, Security GRC",
-			"team": "Security",
-			"location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-			"pay": "$255K – $270K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5457137008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5457708008": {
 			"company": "anthropic",
 			"id": "5457708008",
@@ -3306,16 +3256,6 @@
 			"location": "San Francisco, CA",
 			"pay": "$325K – $425K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5459016008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5459098008": {
-			"company": "anthropic",
-			"id": "5459098008",
-			"title": "Research Engineer, Chip Design RL",
-			"team": "AI Research & Engineering",
-			"location": "San Francisco, CA",
-			"pay": "$500K – $850K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5459098008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5459191008": {
@@ -3660,7 +3600,7 @@
 		"anthropic/5468947008": {
 			"company": "anthropic",
 			"id": "5468947008",
-			"title": "Research Engineer / Scientist, Pre-training",
+			"title": "Research Engineer / Scientist, Pretraining",
 			"team": "AI Research & Engineering",
 			"location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
 			"pay": "$500K – $850K",
@@ -4026,6 +3966,16 @@
 			"pay": "$320K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008",
 			"firstSeen": "2026-11-23T17:00:13.524Z"
+		},
+		"anthropic/5487213008": {
+			"company": "anthropic",
+			"id": "5487213008",
+			"title": "Public Sector Partner Program Lead",
+			"team": "Sales",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$300K – $365K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5487213008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
 		},
 		"anthropic/5489564008": {
 			"company": "anthropic",
@@ -4666,6 +4616,26 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503155008",
 			"firstSeen": "2026-12-07T17:00:17.117Z"
 		},
+		"anthropic/5503193008": {
+			"company": "anthropic",
+			"id": "5503193008",
+			"title": "Web Designer, Editorial",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$260K – $305K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503193008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
+		"anthropic/5503196008": {
+			"company": "anthropic",
+			"id": "5503196008",
+			"title": "Web Designer",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$260K – $305K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503196008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
 		"anthropic/5503211008": {
 			"company": "anthropic",
 			"id": "5503211008",
@@ -4736,6 +4706,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008",
 			"firstSeen": "2026-12-07T21:00:16.547Z"
 		},
+		"anthropic/5504226008": {
+			"company": "anthropic",
+			"id": "5504226008",
+			"title": "Director, Technical Accounting - Investments",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$235K – $310K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504226008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
 		"anthropic/5504262008": {
 			"company": "anthropic",
 			"id": "5504262008",
@@ -4796,6 +4776,56 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
 			"firstSeen": "2026-12-08T21:00:22.587Z"
 		},
+		"anthropic/5505736008": {
+			"company": "anthropic",
+			"id": "5505736008",
+			"title": "Staff+ Software Engineer, Safeguards Model Releases",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
+		"anthropic/5505796008": {
+			"company": "anthropic",
+			"id": "5505796008",
+			"title": "Hardware Systems Engineer, Thermal",
+			"team": "Hardware",
+			"location": "San Francisco, CA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
+		"anthropic/5505954008": {
+			"company": "anthropic",
+			"id": "5505954008",
+			"title": "Hardware Systems Engineer, Signal Integrity",
+			"team": "Hardware",
+			"location": "San Francisco, CA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
+		"anthropic/5505985008": {
+			"company": "anthropic",
+			"id": "5505985008",
+			"title": "Research Counsel, Bio & Life Sciences",
+			"team": "Legal",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$265K – $335K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505985008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
+		"anthropic/5506000008": {
+			"company": "anthropic",
+			"id": "5506000008",
+			"title": "Research Engineer / Scientist,  Pretraining Alignment",
+			"team": "AI Research & Engineering",
+			"location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+			"pay": "$500K – $850K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+			"firstSeen": "2026-12-09T01:00:14.054Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -4821,7 +4851,7 @@
 			"id": "01091aed-427d-4e10-8cdb-fb500cf55bb9",
 			"title": "Applied AI Engineer, Enterprise",
 			"team": "Go To Market",
-			"location": "San Francisco | New York City | US - Remote",
+			"location": "San Francisco | New York City | Mountain View | US - Remote",
 			"pay": "$251K – $278K",
 			"url": "https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -4954,16 +4984,6 @@
 			"location": "San Francisco",
 			"pay": "$230K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/0728d036-6057-4194-942f-34254610c18f": {
-			"company": "openai",
-			"id": "0728d036-6057-4194-942f-34254610c18f",
-			"title": "Technical Program Manager, Actuators",
-			"team": "Robotics",
-			"location": "San Francisco",
-			"pay": "$207K – $285K",
-			"url": "https://jobs.ashbyhq.com/openai/0728d036-6057-4194-942f-34254610c18f",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3": {
@@ -5824,16 +5844,6 @@
 			"location": "San Francisco",
 			"pay": "$380K – $420K",
 			"url": "https://jobs.ashbyhq.com/openai/28c96920-a412-47c0-88f8-342790d779ff",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/2928f960-8f97-4bb6-aafd-3ffbe70d5ea8": {
-			"company": "openai",
-			"id": "2928f960-8f97-4bb6-aafd-3ffbe70d5ea8",
-			"title": "Lead HRBP, GTM",
-			"team": "People",
-			"location": "San Francisco | New York City",
-			"pay": "$273K – $320K",
-			"url": "https://jobs.ashbyhq.com/openai/2928f960-8f97-4bb6-aafd-3ffbe70d5ea8",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/2986efa0-6d1c-4a1f-a629-13ad86559e24": {
@@ -6976,16 +6986,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/5e5e7ff9-f733-418d-9188-75c988142a17",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/5ebd5f66-75db-4a96-8d39-babc14f1c582": {
-			"company": "openai",
-			"id": "5ebd5f66-75db-4a96-8d39-babc14f1c582",
-			"title": "Full Stack Software Engineer, Codex",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$255K – $405K",
-			"url": "https://jobs.ashbyhq.com/openai/5ebd5f66-75db-4a96-8d39-babc14f1c582",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/5ebf3a52-0023-484c-a0fd-75f6ec7483ca": {
 			"company": "openai",
 			"id": "5ebf3a52-0023-484c-a0fd-75f6ec7483ca",
@@ -7764,16 +7764,6 @@
 			"location": "San Francisco | Mountain View",
 			"pay": "$347K – $405K",
 			"url": "https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/809d22a7-bb04-446f-a409-da323a6c327e": {
-			"company": "openai",
-			"id": "809d22a7-bb04-446f-a409-da323a6c327e",
-			"title": "Lead Safety Engineer, Robotics",
-			"team": "Robotics",
-			"location": "San Francisco",
-			"pay": "$381K – $423K",
-			"url": "https://jobs.ashbyhq.com/openai/809d22a7-bb04-446f-a409-da323a6c327e",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/80c40695-5cd7-4206-96b6-873158a8e696": {
