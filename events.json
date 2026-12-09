@@ -6478,5 +6478,38 @@
 		"title": "Partner Director, Capgemini AMER",
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4"
+	},
+	{
+		"at": "2026-12-09T13:41:57.744Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5468266008",
+		"title": "Content Strategy Lead, Executive Programs",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468266008",
+		"changes": {
+			"pay": [
+				"$320K – $400K",
+				"$325K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T13:41:57.744Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5505693008",
+		"title": "Finance & Strategy, GTM AMER Sales",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008"
+	},
+	{
+		"at": "2026-12-09T13:41:57.744Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+		"title": "Research Recruiter",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324"
 	}
 ]

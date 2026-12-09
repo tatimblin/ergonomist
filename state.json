@@ -3553,7 +3553,7 @@
 			"title": "Content Strategy Lead, Executive Programs",
 			"team": "Marketing & Brand",
 			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$320K – $400K",
+			"pay": "$325K – $400K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468266008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -4785,6 +4785,16 @@
 			"pay": "$405K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
 			"firstSeen": "2026-12-08T21:00:22.587Z"
+		},
+		"anthropic/5505693008": {
+			"company": "anthropic",
+			"id": "5505693008",
+			"title": "Finance & Strategy, GTM AMER Sales",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$245K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
+			"firstSeen": "2026-12-09T13:41:57.744Z"
 		},
 		"anthropic/5505736008": {
 			"company": "anthropic",
@@ -9935,6 +9945,16 @@
 			"pay": "$57 – $70",
 			"url": "https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324": {
+			"company": "openai",
+			"id": "dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+			"title": "Research Recruiter",
+			"team": "Research",
+			"location": "San Francisco",
+			"pay": "$240K – $240K",
+			"url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+			"firstSeen": "2026-12-09T13:41:57.744Z"
 		},
 		"openai/dceb6d3d-65a7-4676-8d24-f0cf45776ef0": {
 			"company": "openai",
