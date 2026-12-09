@@ -1863,7 +1863,7 @@
 			"id": "5392856008",
 			"title": "DevOps / AgentOps Engineer, GTM Systems",
 			"team": "Engineering & Design - Product",
-			"location": "San Francisco, CA",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
 			"pay": "$270K – $315K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -2307,6 +2307,16 @@
 			"pay": "$320K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5420994008": {
+			"company": "anthropic",
+			"id": "5420994008",
+			"title": "Integrations Engineer, GTM Systems",
+			"team": "Engineering & Design - Product",
+			"location": "San Francisco, CA | New York City, NY; Seattle, WA",
+			"pay": "$320K – $405K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008",
+			"firstSeen": "2026-12-09T02:54:55.064Z"
 		},
 		"anthropic/5421263008": {
 			"company": "anthropic",
@@ -4906,6 +4916,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/0322d6d8-6588-4209-a304-83e768063a25",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/033f4305-b6ba-4827-9463-46f736ebfb66": {
+			"company": "openai",
+			"id": "033f4305-b6ba-4827-9463-46f736ebfb66",
+			"title": "Strategy & Operations, Program Manager",
+			"team": "Strategy & Operations",
+			"location": "San Francisco",
+			"pay": "$302K – $335K",
+			"url": "https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66",
+			"firstSeen": "2026-12-09T02:54:55.064Z"
+		},
 		"openai/0369bd4b-bfb1-4c36-90cb-4e3a24365150": {
 			"company": "openai",
 			"id": "0369bd4b-bfb1-4c36-90cb-4e3a24365150",
@@ -5155,6 +5175,16 @@
 			"pay": "$293K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/0f589a54-2a20-48ee-90ac-e89cd39606f4": {
+			"company": "openai",
+			"id": "0f589a54-2a20-48ee-90ac-e89cd39606f4",
+			"title": "Partner Director, Capgemini AMER",
+			"team": "Go To Market",
+			"location": "San Francisco | New York City",
+			"pay": "$378K – $420K",
+			"url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4",
+			"firstSeen": "2026-12-09T02:54:55.064Z"
 		},
 		"openai/0f58ac8e-6dd2-400d-9c34-29c62b7804b5": {
 			"company": "openai",
@@ -10345,6 +10375,16 @@
 			"pay": "$189K – $280K",
 			"url": "https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
+		},
+		"openai/ef488192-5cf6-4935-a7cf-9fda0c246638": {
+			"company": "openai",
+			"id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
+			"title": "Abuse Investigator (Threat to Life)",
+			"team": "Intelligence & Investigations",
+			"location": "New York City | San Francisco",
+			"pay": "$198K – $320K",
+			"url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
+			"firstSeen": "2026-12-09T02:54:55.064Z"
 		},
 		"openai/efae0a22-24d6-4562-834c-1110c5e7677b": {
 			"company": "openai",
