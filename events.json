@@ -6553,5 +6553,899 @@
 		"title": "GTM Strategy & Operations, Commercial",
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5456619008",
+		"title": "3P Revenue Accounting & Reporting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5456619008",
+		"changes": {
+			"pay": [
+				"$190K – $230K",
+				"$190K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5459290008",
+		"title": "Audit Operations Lead",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5459290008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5491575008",
+		"title": "Campaign Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491575008",
+		"changes": {
+			"pay": [
+				"$255K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506813008",
+		"title": "Chip Physical Design Engineer",
+		"team": "Hardware",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5490950008",
+		"title": "Commercial Counsel, GTM Strategic Alliances",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5490950008",
+		"changes": {
+			"pay": [
+				"$335K – $385K",
+				"$335K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5398328008",
+		"title": "Commercialization Program Manager",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5398328008",
+		"changes": {
+			"pay": [
+				"$190K – $300K",
+				"$260K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5432000008",
+		"title": "Commercial Legal Specialist, Technical AI Implementation",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432000008",
+		"changes": {
+			"pay": [
+				"$170K – $220K",
+				"$180K – $225K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5503250008",
+		"title": "Community Marketing Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
+		"changes": {
+			"pay": [
+				"$200K – $255K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5497268008",
+		"title": "Content Marketing Manager, Enterprise",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008",
+		"changes": {
+			"pay": [
+				"$255K – $255K",
+				"$200K – $260K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5467233008",
+		"title": "Contracts Manager, GTM",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5467233008",
+		"changes": {
+			"pay": [
+				"$135K – $170K",
+				"$140K – $180K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5489564008",
+		"title": "Corporate Network Engineer",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008",
+		"changes": {
+			"pay": [
+				"$325K – $360K",
+				"$325K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5441867008",
+		"title": "Director, Infrastructure Lease Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5441867008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5430222008",
+		"title": "Director, IT SOX",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5430222008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5076754008",
+		"title": "Director, Revenue Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5444583008",
+		"title": "Director, SOX Infrastructure",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5444583008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5501861008",
+		"title": "Director, Tax Policy and Special Projects",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008",
+		"changes": {
+			"pay": [
+				"$300K – $385K",
+				"$310K – $385K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5205541008",
+		"title": "Director, Technical Revenue Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5205541008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5505956008",
+		"title": "Engineering Manager, Multi-Agent Systems",
+		"team": "Software Engineering - Infrastructure",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5358090008",
+		"title": "Finance & Strategy, Deal Strategy",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+		"changes": {
+			"pay": [
+				"$240K – $325K",
+				"$245K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5390952008",
+		"title": "GTM Strategy & Operations, Frontier",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5390952008",
+		"changes": {
+			"pay": [
+				"$190K – $270K",
+				"$210K – $270K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5491578008",
+		"title": "Head of Campaign Operations",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008",
+		"changes": {
+			"pay": [
+				"$320K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5461190008",
+		"title": "Head of Enablement Experience & Innovation",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5461190008",
+		"changes": {
+			"pay": [
+				"$310K – $360K",
+				"$310K – $365K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5416020008",
+		"title": "Head of Regulated Industries, Customer Success",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5416020008",
+		"changes": {
+			"pay": [
+				"$320K – $350K",
+				"$320K – $380K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5463197008",
+		"title": "International Equity Accounting and Reporting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5463197008",
+		"changes": {
+			"pay": [
+				"$230K – $300K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5498882008",
+		"title": "IP Counsel, Copyright",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498882008",
+		"changes": {
+			"pay": [
+				"$335K – $385K",
+				"$335K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5453569008",
+		"title": "IP Counsel, Life Sciences Patents",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5453569008",
+		"changes": {
+			"pay": [
+				"$335K – $385K",
+				"$335K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5423737008",
+		"title": "IT Operations Engineer, Asset Management",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5423737008",
+		"changes": {
+			"pay": [
+				"$180K – $230K",
+				"$181K – $245K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5386949008",
+		"title": "IT Support Engineer",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5386949008",
+		"changes": {
+			"pay": [
+				"$180K – $230K",
+				"$181K – $245K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5370555008",
+		"title": "IT Support Engineer, Executive Support",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5370555008",
+		"changes": {
+			"pay": [
+				"$180K – $265K",
+				"$245K – $290K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5456018008",
+		"title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008",
+		"changes": {
+			"pay": [
+				"$325K – $360K",
+				"$325K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5450479008",
+		"title": "IT Systems Engineer, M&A",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5450479008",
+		"changes": {
+			"pay": [
+				"$325K – $360K",
+				"$325K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5274117008",
+		"title": "Legal Program Manager, Compute & Infrastructure",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5274117008",
+		"changes": {
+			"pay": [
+				"$225K – $285K",
+				"$180K – $225K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5498537008",
+		"title": "Lifecycle Marketing, Claude.ai Retention & Monetization",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008",
+		"changes": {
+			"pay": [
+				"$200K – $255K",
+				"$200K – $260K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5391782008",
+		"title": "Manager, Corporate Network Engineering",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5391782008",
+		"changes": {
+			"pay": [
+				"$285K – $325K",
+				"$325K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5434145008",
+		"title": "Marketing Analytics Lead, Enterprise Marketing",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5434145008",
+		"changes": {
+			"pay": [
+				"$255K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5467561008",
+		"title": "Marketing Lead, Claude Frontier Academy",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5467561008",
+		"changes": {
+			"pay": [
+				"$320K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5444778008",
+		"title": "Marketing Manager, Tech Partnership",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5444778008",
+		"changes": {
+			"pay": [
+				"$255K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5456939008",
+		"title": "Partner Enablement Lead, Beneficial Deployments",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5456939008",
+		"changes": {
+			"pay": [
+				"$265K – $320K",
+				"$320K – $380K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5431583008",
+		"title": "Podcast Media Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5431583008",
+		"changes": {
+			"pay": [
+				"$200K – $255K",
+				"$200K – $260K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5430695008",
+		"title": "Privacy Counsel",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5430695008",
+		"changes": {
+			"pay": [
+				"$265K – $335K",
+				"$335K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5357933008",
+		"title": "Procurement Operations Business Partner, R&D Operations",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5357933008",
+		"changes": {
+			"pay": [
+				"$190K – $230K",
+				"$190K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5425680008",
+		"title": "Procurement Operations Business Partner - Workplace, Security and People",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5425680008",
+		"changes": {
+			"pay": [
+				"$190K – $230K",
+				"$190K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5502425008",
+		"title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+		"changes": {
+			"pay": [
+				"$320K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5470528008",
+		"title": "Product Marketing Manager, Knowledge Work - Enterprise",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5470528008",
+		"changes": {
+			"pay": [
+				"$255K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5424078008",
+		"title": "Product Marketing Manager, Platform",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5424078008",
+		"changes": {
+			"pay": [
+				"$320K – $320K",
+				"$260K – $325K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5491573008",
+		"title": "Program Manager, Cloud Partners",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491573008",
+		"changes": {
+			"pay": [
+				"$255K – $255K",
+				"$200K – $260K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5505985008",
+		"title": "Research Counsel, Bio & Life Sciences",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5505985008",
+		"changes": {
+			"pay": [
+				"$265K – $335K",
+				"$265K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5432425008",
+		"title": "Risk & Insurance Specialist",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432425008",
+		"changes": {
+			"pay": [
+				"$180K – $230K",
+				"$180K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5445989008",
+		"title": "Senior Analyst, Travel & Expense",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008",
+		"changes": {
+			"pay": [
+				"$190K – $230K",
+				"$190K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5357951008",
+		"title": "Senior Manager, Infrastructure Lease Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5357951008",
+		"changes": {
+			"pay": [
+				"$190K – $230K",
+				"$190K – $235K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5350448008",
+		"title": "Technical Recruiter",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5350448008",
+		"changes": {
+			"pay": [
+				"$240K – $295K",
+				"$240K – $305K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5432995008",
+		"title": "Strategy & Operations, Office of the CCO",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "76c2a136-4e93-4e1a-bbdf-de4268498838",
+		"title": "Staff Android Software Engineer, Consumer Monetization",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838",
+		"changes": {
+			"title": [
+				"Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
+				"Staff Android Software Engineer, Consumer Monetization"
+			]
+		}
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "5a16b8f1-53a4-462b-af46-49872bf2549e",
+		"title": "Electrical Engineer, Power & Charging Systems",
+		"team": "Robotics",
+		"url": "https://jobs.ashbyhq.com/openai/5a16b8f1-53a4-462b-af46-49872bf2549e"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "e4d3b6d8-3db2-46aa-becf-0ca92f1a8799",
+		"title": "Technical Investigator, Misalignment",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/e4d3b6d8-3db2-46aa-becf-0ca92f1a8799"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+		"title": "Principal Software Engineer, Model Serving Platform (Performance)",
+		"team": "Core Product & Platform",
+		"url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+		"title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8"
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "1e68e5f6-6bda-4d11-89fd-4be731077031",
+		"title": "IT Software Architect, SaaS Enablement and Governance",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/1e68e5f6-6bda-4d11-89fd-4be731077031",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "27f0dba0-bbb0-42e3-ae58-e6bf516924cb",
+		"title": "Client Partner, Ads Solutions - CPG",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/27f0dba0-bbb0-42e3-ae58-e6bf516924cb",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+		"title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+		"team": "Corporate Security",
+		"url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+		"openDays": 7
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "6742bd76-dcc7-4bbd-bdb3-00c315bc0254",
+		"title": "Client Partner, Ads Solutions - Travel",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/6742bd76-dcc7-4bbd-bdb3-00c315bc0254",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "74842880-e750-4664-9e2e-83b4c96c5a03",
+		"title": "Principal Software Engineer, Full Stack — Codex",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/74842880-e750-4664-9e2e-83b4c96c5a03",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c12ea9bc-8590-4913-a213-1977296fb3db",
+		"title": "Communications Lead, Cyber",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/c12ea9bc-8590-4913-a213-1977296fb3db",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "d8b894e3-c399-4303-a708-3cef8ff5c1a2",
+		"title": "Forward Deployed Engineer (FDE), Healthcare - SF",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/d8b894e3-c399-4303-a708-3cef8ff5c1a2",
+		"openDays": 20
+	},
+	{
+		"at": "2026-12-09T21:00:16.062Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "ee047eec-ae79-474b-9f1b-764242bc3c63",
+		"title": "Technical Program Manager, Strategic Initiatives",
+		"team": "Technical Program Management",
+		"url": "https://jobs.ashbyhq.com/openai/ee047eec-ae79-474b-9f1b-764242bc3c63",
+		"openDays": 20
 	}
 ]
