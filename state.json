@@ -1088,16 +1088,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5257689008": {
-			"company": "anthropic",
-			"id": "5257689008",
-			"title": "Platform Hardware Security",
-			"team": "Security",
-			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-			"pay": "$320K – $405K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
-			"firstSeen": "2026-12-04T10:49:38.510Z"
-		},
 		"anthropic/5265365008": {
 			"company": "anthropic",
 			"id": "5265365008",
@@ -1586,16 +1576,6 @@
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$365K – $435K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5380327008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5382744008": {
-			"company": "anthropic",
-			"id": "5382744008",
-			"title": "Infrastructure Capacity Planner, Demand Planning",
-			"team": "Software Engineering - Infrastructure",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$320K – $405K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5382744008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5382750008": {
@@ -2128,16 +2108,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5409055008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5411267008": {
-			"company": "anthropic",
-			"id": "5411267008",
-			"title": "Engineering Manager, Scheduler and Fleet Efficiency",
-			"team": "Software Engineering - Infrastructure",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$405K – $485K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5411267008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5411560008": {
 			"company": "anthropic",
 			"id": "5411560008",
@@ -2254,7 +2224,7 @@
 			"title": "Strategic Deals Lead, Compute & Infrastructure",
 			"team": "Finance",
 			"location": "San Francisco, CA",
-			"pay": "$265K – $325K",
+			"pay": "$300K – $325K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5418014008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -3857,6 +3827,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5479135008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5480623008": {
+			"company": "anthropic",
+			"id": "5480623008",
+			"title": "Corporate Philanthropy Lead, Public Benefit",
+			"team": "Public Benefit",
+			"location": "San Francisco, CA",
+			"pay": "$295K – $345K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
+		},
 		"anthropic/5481096008": {
 			"company": "anthropic",
 			"id": "5481096008",
@@ -4232,7 +4212,7 @@
 			"title": "Workforce Transformation Program Manager",
 			"team": "People",
 			"location": "San Francisco, CA",
-			"pay": "$310K – $380K",
+			"pay": "$320K – $390K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
 			"firstSeen": "2026-12-03T17:00:15.165Z"
 		},
@@ -4282,7 +4262,7 @@
 			"title": "Internal Mobility Partner",
 			"team": "People",
 			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$180K – $235K",
+			"pay": "$185K – $235K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
 			"firstSeen": "2026-12-03T19:04:50.846Z"
 		},
@@ -4676,6 +4656,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
 			"firstSeen": "2026-12-07T17:00:17.117Z"
 		},
+		"anthropic/5503554008": {
+			"company": "anthropic",
+			"id": "5503554008",
+			"title": "Safeguards Enforcement Analyst, Conventional Weapons",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
+		},
 		"anthropic/5503602008": {
 			"company": "anthropic",
 			"id": "5503602008",
@@ -4865,6 +4855,16 @@
 			"pay": "$405K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008",
 			"firstSeen": "2026-12-09T21:00:16.062Z"
+		},
+		"anthropic/5506994008": {
+			"company": "anthropic",
+			"id": "5506994008",
+			"title": "Chip Design Verification Engineer",
+			"team": "Hardware",
+			"location": "San Francisco, CA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -5536,16 +5536,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/1d386acc-5fe0-44ed-b288-a6b1b891c9a8",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/1d7f4747-54a3-4141-a39a-c6e7700e969b": {
-			"company": "openai",
-			"id": "1d7f4747-54a3-4141-a39a-c6e7700e969b",
-			"title": "Engineering Manager, Multimodal (API)",
-			"team": "Core Product & Platform",
-			"location": "San Francisco",
-			"pay": "$401K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/1d7f4747-54a3-4141-a39a-c6e7700e969b",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/1dcee8e6-4543-4d01-bc0e-a230bd54b263": {
 			"company": "openai",
 			"id": "1dcee8e6-4543-4d01-bc0e-a230bd54b263",
@@ -6196,6 +6186,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/35e6355f-52fd-405e-b5b6-98b275666d39",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/37ee9010-079f-4932-9fc9-45cd9372b6dd": {
+			"company": "openai",
+			"id": "37ee9010-079f-4932-9fc9-45cd9372b6dd",
+			"title": "Engineering Manager, Model Experimentation Platform",
+			"team": "Applied AI",
+			"location": "San Francisco",
+			"pay": "$401K – $445K",
+			"url": "https://jobs.ashbyhq.com/openai/37ee9010-079f-4932-9fc9-45cd9372b6dd",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
+		},
 		"openai/3813977e-5940-456d-bf5a-16efcdc3a6dc": {
 			"company": "openai",
 			"id": "3813977e-5940-456d-bf5a-16efcdc3a6dc",
@@ -6205,6 +6205,16 @@
 			"pay": "$245K – $310K",
 			"url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/38518a76-0273-42be-bc70-70e991fde976": {
+			"company": "openai",
+			"id": "38518a76-0273-42be-bc70-70e991fde976",
+			"title": "Account Director, Large Enterprise (AMER - West)",
+			"team": "Go To Market",
+			"location": "San Francisco | Seattle | US - Remote",
+			"pay": "$189K – $200K",
+			"url": "https://jobs.ashbyhq.com/openai/38518a76-0273-42be-bc70-70e991fde976",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
 		},
 		"openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d": {
 			"company": "openai",
@@ -6504,16 +6514,6 @@
 			"location": "San Francisco",
 			"pay": "$287K – $334K",
 			"url": "https://jobs.ashbyhq.com/openai/4885f56d-9f59-4c40-81d8-c33a167cb26c",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/48993416-b5f5-4c3f-b7c8-b8ca7c2395e0": {
-			"company": "openai",
-			"id": "48993416-b5f5-4c3f-b7c8-b8ca7c2395e0",
-			"title": "AI Support Engineer, Government - San Francisco, CA",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$180K – $260K",
-			"url": "https://jobs.ashbyhq.com/openai/48993416-b5f5-4c3f-b7c8-b8ca7c2395e0",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/48bd347f-c799-48ac-aa5b-1b0dfbff90f7": {
@@ -7406,6 +7406,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730",
 			"firstSeen": "2026-12-04T21:00:15.500Z"
 		},
+		"openai/6cf91ff5-a811-435c-bf93-f3d958896599": {
+			"company": "openai",
+			"id": "6cf91ff5-a811-435c-bf93-f3d958896599",
+			"title": "RTL Design Engineer – Interconnect & Network Datapath",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$287K – $485K",
+			"url": "https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599",
+			"firstSeen": "2026-12-10T01:00:13.946Z"
+		},
 		"openai/6e09394f-9915-43e2-a67a-bc4060aa0178": {
 			"company": "openai",
 			"id": "6e09394f-9915-43e2-a67a-bc4060aa0178",
@@ -8004,16 +8014,6 @@
 			"location": "San Francisco | Seattle",
 			"pay": "$216K – $240K",
 			"url": "https://jobs.ashbyhq.com/openai/8b237859-7e49-4e46-8850-575b78f76aee",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/8c95db0d-982e-43cf-95e4-e30cb09e6c9c": {
-			"company": "openai",
-			"id": "8c95db0d-982e-43cf-95e4-e30cb09e6c9c",
-			"title": "Account Director, Large Enterprise",
-			"team": "Go To Market",
-			"location": "San Francisco | New York City | Seattle",
-			"pay": "$189K – $200K",
-			"url": "https://jobs.ashbyhq.com/openai/8c95db0d-982e-43cf-95e4-e30cb09e6c9c",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/8caa3654-aa0e-48f3-a231-5e9dc276253d": {
