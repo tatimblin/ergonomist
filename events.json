@@ -7606,5 +7606,92 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/8c95db0d-982e-43cf-95e4-e30cb09e6c9c",
 		"openDays": 20
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506988008",
+		"title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503183008",
+		"title": "Copywriter, Enterprise",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503183008"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503180008",
+		"title": "Copywriter, Policy",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503180008"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503175008",
+		"title": "Copywriter, Web",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503175008"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5422684008",
+		"title": "Senior + Software Engineer, Search",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008",
+		"changes": {
+			"title": [
+				"Senior/Staff Software Engineer, Search",
+				"Senior + Software Engineer, Search"
+			]
+		}
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5432995008",
+		"title": "Strategy & Operations, Office of the CCO",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "090d599d-20cc-4bf8-a3a7-aa3841f6d2e4",
+		"title": "Investor Relations",
+		"team": "Strategic Finance",
+		"url": "https://jobs.ashbyhq.com/openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "da6cbe58-b388-4ea4-98e7-649b757fb5cd",
+		"title": "Investor Relations, Retail",
+		"team": "Strategic Finance",
+		"url": "https://jobs.ashbyhq.com/openai/da6cbe58-b388-4ea4-98e7-649b757fb5cd"
+	},
+	{
+		"at": "2026-12-10T07:07:39.217Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "366523fa-d193-468d-8126-71c207694559",
+		"title": "Talent Operations Automation Lead",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559"
 	}
 ]

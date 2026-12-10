@@ -2311,7 +2311,7 @@
 		"anthropic/5422684008": {
 			"company": "anthropic",
 			"id": "5422684008",
-			"title": "Senior/Staff Software Engineer, Search",
+			"title": "Senior + Software Engineer, Search",
 			"team": "AI Research & Engineering",
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$320K – $405K",
@@ -2477,6 +2477,16 @@
 			"pay": "$180K – $235K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432425008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5432995008": {
+			"company": "anthropic",
+			"id": "5432995008",
+			"title": "Strategy & Operations, Office of the CCO",
+			"team": "Sales",
+			"location": "San Francisco, CA",
+			"pay": "$190K – $270K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
 		},
 		"anthropic/5433813008": {
 			"company": "anthropic",
@@ -4596,6 +4606,36 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503155008",
 			"firstSeen": "2026-12-07T17:00:17.117Z"
 		},
+		"anthropic/5503175008": {
+			"company": "anthropic",
+			"id": "5503175008",
+			"title": "Copywriter, Web",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA",
+			"pay": "$200K – $200K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503175008",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
+		},
+		"anthropic/5503180008": {
+			"company": "anthropic",
+			"id": "5503180008",
+			"title": "Copywriter, Policy",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA",
+			"pay": "$200K – $260K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503180008",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
+		},
+		"anthropic/5503183008": {
+			"company": "anthropic",
+			"id": "5503183008",
+			"title": "Copywriter, Enterprise",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA",
+			"pay": "$200K – $260K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503183008",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
+		},
 		"anthropic/5503193008": {
 			"company": "anthropic",
 			"id": "5503193008",
@@ -4856,6 +4896,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008",
 			"firstSeen": "2026-12-09T21:00:16.062Z"
 		},
+		"anthropic/5506988008": {
+			"company": "anthropic",
+			"id": "5506988008",
+			"title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+			"team": "Applied AI",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$320K – $405K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
+		},
 		"anthropic/5506994008": {
 			"company": "anthropic",
 			"id": "5506994008",
@@ -5065,6 +5115,16 @@
 			"pay": "$293K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/08e8d03a-df94-46af-8664-cd9aab1af445",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4": {
+			"company": "openai",
+			"id": "090d599d-20cc-4bf8-a3a7-aa3841f6d2e4",
+			"title": "Investor Relations",
+			"team": "Strategic Finance",
+			"location": "San Francisco | New York City",
+			"pay": "$234K – $325K",
+			"url": "https://jobs.ashbyhq.com/openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
 		},
 		"openai/096be63b-69cf-4295-9d29-d2e740058ea4": {
 			"company": "openai",
@@ -6185,6 +6245,16 @@
 			"pay": "$239K – $328K",
 			"url": "https://jobs.ashbyhq.com/openai/35e6355f-52fd-405e-b5b6-98b275666d39",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/366523fa-d193-468d-8126-71c207694559": {
+			"company": "openai",
+			"id": "366523fa-d193-468d-8126-71c207694559",
+			"title": "Talent Operations Automation Lead",
+			"team": "People",
+			"location": "San Francisco",
+			"pay": "$200K – $260K",
+			"url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
 		},
 		"openai/37ee9010-079f-4932-9fc9-45cd9372b6dd": {
 			"company": "openai",
@@ -9885,6 +9955,16 @@
 			"pay": "$401K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/d9b730a4-ee24-4d18-bb46-d8111591c6d2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/da6cbe58-b388-4ea4-98e7-649b757fb5cd": {
+			"company": "openai",
+			"id": "da6cbe58-b388-4ea4-98e7-649b757fb5cd",
+			"title": "Investor Relations, Retail",
+			"team": "Strategic Finance",
+			"location": "San Francisco | New York City",
+			"pay": "$293K – $325K",
+			"url": "https://jobs.ashbyhq.com/openai/da6cbe58-b388-4ea4-98e7-649b757fb5cd",
+			"firstSeen": "2026-12-10T07:07:39.217Z"
 		},
 		"openai/daabc150-f22c-421e-b30d-1a50fb4cede3": {
 			"company": "openai",
