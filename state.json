@@ -91,6 +91,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/4593216008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/4595463008": {
+			"company": "anthropic",
+			"id": "4595463008",
+			"title": "Security Software Engineer, Detection & Response Platform",
+			"team": "Security",
+			"location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC",
+			"pay": "$320K – $405K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/4595463008",
+			"firstSeen": "2026-12-11T01:00:14.719Z"
+		},
 		"anthropic/4613568008": {
 			"company": "anthropic",
 			"id": "4613568008",
@@ -2144,7 +2154,7 @@
 			"title": "Research Counsel",
 			"team": "Legal",
 			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$265K – $335K",
+			"pay": "$265K – $400K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5413418008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -3846,6 +3856,16 @@
 			"pay": "$290K – $365K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5481980008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"anthropic/5482209008": {
+			"company": "anthropic",
+			"id": "5482209008",
+			"title": "Enterprise Communications Specialist",
+			"team": "Communications",
+			"location": "San Francisco, CA",
+			"pay": "$265K – $295K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5482209008",
+			"firstSeen": "2026-12-11T01:00:14.719Z"
 		},
 		"anthropic/5482310008": {
 			"company": "anthropic",
@@ -6066,16 +6086,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad": {
-			"company": "openai",
-			"id": "2eb52315-a00b-4322-a3c8-dc722f08f8ad",
-			"title": "Engineering Leader, Agent Kernel",
-			"team": "XYZ - Exec",
-			"location": "San Francisco",
-			"pay": "$401K – $510K",
-			"url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad",
-			"firstSeen": "2026-12-08T01:00:16.295Z"
-		},
 		"openai/2ee19240-419a-479a-a00e-72436ae2b27a": {
 			"company": "openai",
 			"id": "2ee19240-419a-479a-a00e-72436ae2b27a",
@@ -7635,6 +7645,16 @@
 			"pay": "$211K – $278K",
 			"url": "https://jobs.ashbyhq.com/openai/71e7252f-abb1-4b74-8e69-318413042357",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a": {
+			"company": "openai",
+			"id": "7200090e-a3fe-49f4-8e02-f2df58d46d1a",
+			"title": "B2B Partnerships, Partner Growth",
+			"team": "Product Partnerships",
+			"location": "San Francisco | New York City",
+			"pay": "$221K – $295K",
+			"url": "https://jobs.ashbyhq.com/openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a",
+			"firstSeen": "2026-12-11T01:00:14.719Z"
 		},
 		"openai/7243bdb7-7f75-4dff-a10f-18bd7296f632": {
 			"company": "openai",
