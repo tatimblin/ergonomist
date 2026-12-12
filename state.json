@@ -4926,6 +4926,26 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008",
 			"firstSeen": "2026-12-09T21:00:16.062Z"
 		},
+		"anthropic/5506847008": {
+			"company": "anthropic",
+			"id": "5506847008",
+			"title": "Policy Design Lead, Health",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "New York City, NY; San Francisco, CA; Washington, DC",
+			"pay": "$285K – $330K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008",
+			"firstSeen": "2026-12-12T08:57:24.848Z"
+		},
+		"anthropic/5506867008": {
+			"company": "anthropic",
+			"id": "5506867008",
+			"title": "Safeguards Enforcement Analyst, Geo Operations",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
+			"firstSeen": "2026-12-12T08:57:24.848Z"
+		},
 		"anthropic/5506988008": {
 			"company": "anthropic",
 			"id": "5506988008",
@@ -5005,6 +5025,16 @@
 			"pay": "$270K – $315K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
 			"firstSeen": "2026-12-12T01:00:12.761Z"
+		},
+		"anthropic/5508906008": {
+			"company": "anthropic",
+			"id": "5508906008",
+			"title": "EHS Lead: LifeScience R&D Labs",
+			"team": "Security",
+			"location": "San Francisco, CA",
+			"pay": "$230K – $280K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008",
+			"firstSeen": "2026-12-12T08:57:24.848Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -7504,16 +7534,6 @@
 			"location": "San Francisco",
 			"pay": "$240K – $300K",
 			"url": "https://jobs.ashbyhq.com/openai/681d205f-5b03-4d4d-a024-5ae7815bfde5",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/687d42ab-42dd-4ab7-9675-2468896746e9": {
-			"company": "openai",
-			"id": "687d42ab-42dd-4ab7-9675-2468896746e9",
-			"title": "Lead Counsel, Commercial (Energy - Infrastructure)",
-			"team": "Legal",
-			"location": "San Francisco | US - Remote",
-			"pay": "$330K – $423K",
-			"url": "https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/691b5603-a76c-4c74-8abc-9a02aeb7707e": {
@@ -11325,7 +11345,7 @@
 		"thinkingmachines/7c8b01f8-8542-4cb4-9701-5578960cda3b": {
 			"company": "thinkingmachines",
 			"id": "7c8b01f8-8542-4cb4-9701-5578960cda3b",
-			"title": "Application Security Engineer",
+			"title": "Software Engineer, Security",
 			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",

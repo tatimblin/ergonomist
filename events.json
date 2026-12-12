@@ -8429,5 +8429,57 @@
 		"team": "Applied AI",
 		"url": "https://jobs.ashbyhq.com/openai/dd9c7c04-7181-4c65-9c6a-0e04313e3707",
 		"openDays": 22
+	},
+	{
+		"at": "2026-12-12T08:57:24.848Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5508906008",
+		"title": "EHS Lead: LifeScience R&D Labs",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008"
+	},
+	{
+		"at": "2026-12-12T08:57:24.848Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506847008",
+		"title": "Policy Design Lead, Health",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
+	},
+	{
+		"at": "2026-12-12T08:57:24.848Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506867008",
+		"title": "Safeguards Enforcement Analyst, Geo Operations",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008"
+	},
+	{
+		"at": "2026-12-12T08:57:24.848Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "687d42ab-42dd-4ab7-9675-2468896746e9",
+		"title": "Lead Counsel, Commercial (Energy - Infrastructure)",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9",
+		"openDays": 23
+	},
+	{
+		"at": "2026-12-12T08:57:24.848Z",
+		"type": "changed",
+		"company": "thinkingmachines",
+		"id": "7c8b01f8-8542-4cb4-9701-5578960cda3b",
+		"title": "Software Engineer, Security",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
+		"changes": {
+			"title": [
+				"Application Security Engineer",
+				"Software Engineer, Security"
+			]
+		}
 	}
 ]
