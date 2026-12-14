@@ -8619,5 +8619,169 @@
 		"team": "IT",
 		"url": "https://jobs.ashbyhq.com/openai/d089cc3e-e81e-42b7-be77-23bbc9d02431",
 		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506708008",
+		"title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5077996008",
+		"title": "Mid-Market Account Executive, Tech",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5077996008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"New York City, NY; San Francisco, CA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5462987008",
+		"title": "Senior Program Lead, People Experience & Enablement",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5473110008",
+		"title": "Public Policy, Strategic Advisory",
+		"team": "Public Policy",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5473110008",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
+		"title": "Account Director, SMB",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/21a5e85b-631b-4afb-8bdf-3449ca9a6ddc"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "9e1a3c73-62bc-41b6-a485-7779dc8cc176",
+		"title": "Founding Engineer, Verticals",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+		"title": "Software Engineer, Model Serving Platform (Performance)",
+		"team": "Core Product & Platform",
+		"url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+		"changes": {
+			"title": [
+				"Principal Software Engineer, Model Serving Platform (Performance)",
+				"Software Engineer, Model Serving Platform (Performance)"
+			]
+		}
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+		"title": "Deployment Lead, Cyber",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "29410903-8d6f-45d1-8434-5067ed3213d8",
+		"title": "Deployment Lead, Physical Engineering",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8"
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "145f2801-4c59-4e90-a847-32085d20511c",
+		"title": "Data Science Leader, B2B Marketing & Demand Generation",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/145f2801-4c59-4e90-a847-32085d20511c",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "66d9ba78-02a5-4b79-983e-57349914ce83",
+		"title": "Sales Manager, Global Ads Solutions - Retail & E-Commerce",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/66d9ba78-02a5-4b79-983e-57349914ce83",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "9b1b62f5-1400-4672-910a-fda6f975f642",
+		"title": "Full Stack Software Engineer, Education",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "d4084bb6-f9fa-46df-87ef-da6caed88455",
+		"title": "Support Vendor Manager",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/d4084bb6-f9fa-46df-87ef-da6caed88455",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "f363932f-2820-4056-9786-14cb697f4a93",
+		"title": "Engineering Manager, API Multicloud",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/f363932f-2820-4056-9786-14cb697f4a93",
+		"openDays": 25
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
+		"title": "Product Recruiter",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
+		"openDays": 10
+	},
+	{
+		"at": "2026-12-14T21:00:15.410Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "fa72912b-78b7-40ae-8a54-c2a524675f2c",
+		"title": "Technical Recruiter: Security",
+		"team": "Operations",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c",
+		"openDays": 25
 	}
 ]

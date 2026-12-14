@@ -536,7 +536,7 @@
 			"id": "5077996008",
 			"title": "Mid-Market Account Executive, Tech",
 			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "New York City, NY; San Francisco, CA",
 			"pay": "$290K – $380K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5077996008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -3358,6 +3358,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5462987008": {
+			"company": "anthropic",
+			"id": "5462987008",
+			"title": "Senior Program Lead, People Experience & Enablement",
+			"team": "People",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$375K – $375K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
+		},
 		"anthropic/5463197008": {
 			"company": "anthropic",
 			"id": "5463197008",
@@ -3615,16 +3625,6 @@
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$305K – $385K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472952008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5473110008": {
-			"company": "anthropic",
-			"id": "5473110008",
-			"title": "Public Policy, Strategic Advisory",
-			"team": "Public Policy",
-			"location": "San Francisco, CA; Washington, DC",
-			"pay": "$265K – $295K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5473110008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5473198008": {
@@ -4906,6 +4906,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506332008",
 			"firstSeen": "2026-12-09T17:00:18.160Z"
 		},
+		"anthropic/5506708008": {
+			"company": "anthropic",
+			"id": "5506708008",
+			"title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$270K – $310K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
+		},
 		"anthropic/5506813008": {
 			"company": "anthropic",
 			"id": "5506813008",
@@ -5526,16 +5536,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/144b12f3-5821-4727-a266-b5ed9ff46fd2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/145f2801-4c59-4e90-a847-32085d20511c": {
-			"company": "openai",
-			"id": "145f2801-4c59-4e90-a847-32085d20511c",
-			"title": "Data Science Leader, B2B Marketing & Demand Generation",
-			"team": "XYZ - Exec",
-			"location": "San Francisco",
-			"pay": "$459K – $536K",
-			"url": "https://jobs.ashbyhq.com/openai/145f2801-4c59-4e90-a847-32085d20511c",
-			"firstSeen": "2026-11-19T23:03:39.087Z"
-		},
 		"openai/1566f1cb-dd46-4753-a8e3-7890c55882a3": {
 			"company": "openai",
 			"id": "1566f1cb-dd46-4753-a8e3-7890c55882a3",
@@ -5876,6 +5876,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/21a5e85b-631b-4afb-8bdf-3449ca9a6ddc": {
+			"company": "openai",
+			"id": "21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
+			"title": "Account Director, SMB",
+			"team": "Go To Market",
+			"location": "San Francisco",
+			"pay": "$250K – $250K",
+			"url": "https://jobs.ashbyhq.com/openai/21a5e85b-631b-4afb-8bdf-3449ca9a6ddc",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
+		},
 		"openai/21bfde35-ffec-42d2-a2c6-8a03dad789d5": {
 			"company": "openai",
 			"id": "21bfde35-ffec-42d2-a2c6-8a03dad789d5",
@@ -6055,6 +6065,16 @@
 			"pay": "$380K – $420K",
 			"url": "https://jobs.ashbyhq.com/openai/28c96920-a412-47c0-88f8-342790d779ff",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/29410903-8d6f-45d1-8434-5067ed3213d8": {
+			"company": "openai",
+			"id": "29410903-8d6f-45d1-8434-5067ed3213d8",
+			"title": "Deployment Lead, Physical Engineering",
+			"team": "Forward Deployed Engineering",
+			"location": "San Francisco",
+			"pay": "$207K – $294K",
+			"url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
 		},
 		"openai/2986efa0-6d1c-4a1f-a629-13ad86559e24": {
 			"company": "openai",
@@ -7446,16 +7466,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/65913e57-80e0-4a1a-bbc3-265ae8a1a41b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/66d9ba78-02a5-4b79-983e-57349914ce83": {
-			"company": "openai",
-			"id": "66d9ba78-02a5-4b79-983e-57349914ce83",
-			"title": "Sales Manager, Global Ads Solutions - Retail & E-Commerce",
-			"team": "Go To Market",
-			"location": "San Francisco | New York City",
-			"pay": "$239K – $273K",
-			"url": "https://jobs.ashbyhq.com/openai/66d9ba78-02a5-4b79-983e-57349914ce83",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/66e76c14-bb6e-4e26-a333-744bbe35abbb": {
 			"company": "openai",
 			"id": "66e76c14-bb6e-4e26-a333-744bbe35abbb",
@@ -8676,16 +8686,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/9b11373c-1643-4ea6-bbcd-033d5b8a0d3e",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/9b1b62f5-1400-4672-910a-fda6f975f642": {
-			"company": "openai",
-			"id": "9b1b62f5-1400-4672-910a-fda6f975f642",
-			"title": "Full Stack Software Engineer, Education",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$266K – $385K",
-			"url": "https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/9b2c68f2-5ce8-44f9-a30c-d8016ac66d86": {
 			"company": "openai",
 			"id": "9b2c68f2-5ce8-44f9-a30c-d8016ac66d86",
@@ -8745,6 +8745,16 @@
 			"pay": "$62.98 – $110.58",
 			"url": "https://jobs.ashbyhq.com/openai/9dfe4c27-84c0-4150-9ebe-8d4f12a95404",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176": {
+			"company": "openai",
+			"id": "9e1a3c73-62bc-41b6-a485-7779dc8cc176",
+			"title": "Founding Engineer, Verticals",
+			"team": "Applied AI",
+			"location": "San Francisco",
+			"pay": "$347K – $445K",
+			"url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
 		},
 		"openai/9e39d2ba-2076-4f44-9e07-c8520e9d5cdb": {
 			"company": "openai",
@@ -9109,7 +9119,7 @@
 		"openai/afbb911e-31db-4cfc-959a-87bbe8912f09": {
 			"company": "openai",
 			"id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
-			"title": "Principal Software Engineer, Model Serving Platform (Performance)",
+			"title": "Software Engineer, Model Serving Platform (Performance)",
 			"team": "Core Product & Platform",
 			"location": "San Francisco",
 			"pay": "$401K – $510K",
@@ -9716,6 +9726,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/c9832989-edc1-4f2f-8a79-8fa29f5623e2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b": {
+			"company": "openai",
+			"id": "c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+			"title": "Deployment Lead, Cyber",
+			"team": "Forward Deployed Engineering",
+			"location": "San Francisco",
+			"pay": "$207K – $294K",
+			"url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+			"firstSeen": "2026-12-14T21:00:15.410Z"
+		},
 		"openai/c9e9e3a5-fb93-4162-b876-6266016819c0": {
 			"company": "openai",
 			"id": "c9e9e3a5-fb93-4162-b876-6266016819c0",
@@ -9965,16 +9985,6 @@
 			"pay": "$401K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
 			"firstSeen": "2026-12-05T00:12:36.738Z"
-		},
-		"openai/d4084bb6-f9fa-46df-87ef-da6caed88455": {
-			"company": "openai",
-			"id": "d4084bb6-f9fa-46df-87ef-da6caed88455",
-			"title": "Support Vendor Manager",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$216K – $240K",
-			"url": "https://jobs.ashbyhq.com/openai/d4084bb6-f9fa-46df-87ef-da6caed88455",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/d4780eac-03ad-4dae-861f-99af22b4287e": {
 			"company": "openai",
@@ -10786,16 +10796,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/f2d8ed04-3c2f-4298-832b-dda7e1644c1b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/f363932f-2820-4056-9786-14cb697f4a93": {
-			"company": "openai",
-			"id": "f363932f-2820-4056-9786-14cb697f4a93",
-			"title": "Engineering Manager, API Multicloud",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$325K – $405K",
-			"url": "https://jobs.ashbyhq.com/openai/f363932f-2820-4056-9786-14cb697f4a93",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/f430a2e7-78a8-40bc-8501-b7ff191ecad6": {
 			"company": "openai",
 			"id": "f430a2e7-78a8-40bc-8501-b7ff191ecad6",
@@ -11226,15 +11226,6 @@
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/3d5af57e-a67d-40be-9a81-166474d2f460",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"thinkingmachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431": {
-			"company": "thinkingmachines",
-			"id": "3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
-			"title": "Product Recruiter",
-			"team": "Operations",
-			"location": "San Francisco",
-			"url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
-			"firstSeen": "2026-12-05T00:12:36.738Z"
-		},
 		"thinkingmachines/4087e0f6-4295-419a-ba02-08e95a74ceea": {
 			"company": "thinkingmachines",
 			"id": "4087e0f6-4295-419a-ba02-08e95a74ceea",
@@ -11567,15 +11558,6 @@
 			"team": "Research",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/f9c03f58-c968-492c-b40c-fbc46a38ce05",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"thinkingmachines/fa72912b-78b7-40ae-8a54-c2a524675f2c": {
-			"company": "thinkingmachines",
-			"id": "fa72912b-78b7-40ae-8a54-c2a524675f2c",
-			"title": "Technical Recruiter: Security",
-			"team": "Operations",
-			"location": "San Francisco",
-			"url": "https://jobs.ashbyhq.com/ThinkingMachines/fa72912b-78b7-40ae-8a54-c2a524675f2c",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		}
 	}
