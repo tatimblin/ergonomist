@@ -5096,6 +5096,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
 			"firstSeen": "2026-12-15T13:29:35.352Z"
 		},
+		"anthropic/5511483008": {
+			"company": "anthropic",
+			"id": "5511483008",
+			"title": "Scaled Enablement Program Manager",
+			"team": "Sales",
+			"location": "San Francisco, CA",
+			"pay": "$270K – $310K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
+			"firstSeen": "2026-12-15T21:00:14.123Z"
+		},
 		"anthropic/5511626008": {
 			"company": "anthropic",
 			"id": "5511626008",
@@ -5649,7 +5659,7 @@
 		"openai/191e42f8-cd62-4082-8f72-505c26505e67": {
 			"company": "openai",
 			"id": "191e42f8-cd62-4082-8f72-505c26505e67",
-			"title": "Full Stack Software Engineer, Monetization Platform",
+			"title": "Full Stack Software Engineer, Growth Pricing",
 			"team": "Applied AI",
 			"location": "San Francisco | New York City",
 			"pay": "$266K – $445K",

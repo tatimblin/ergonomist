@@ -9257,5 +9257,29 @@
 		"team": "Consumer Devices",
 		"url": "https://jobs.ashbyhq.com/openai/f0529a1d-fb6a-4229-a590-8caff1785bb3",
 		"openDays": 26
+	},
+	{
+		"at": "2026-12-15T21:00:14.123Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5511483008",
+		"title": "Scaled Enablement Program Manager",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008"
+	},
+	{
+		"at": "2026-12-15T21:00:14.123Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "191e42f8-cd62-4082-8f72-505c26505e67",
+		"title": "Full Stack Software Engineer, Growth Pricing",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67",
+		"changes": {
+			"title": [
+				"Full Stack Software Engineer, Monetization Platform",
+				"Full Stack Software Engineer, Growth Pricing"
+			]
+		}
 	}
 ]
