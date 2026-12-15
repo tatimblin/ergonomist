@@ -2441,7 +2441,7 @@
 		"anthropic/5431583008": {
 			"company": "anthropic",
 			"id": "5431583008",
-			"title": "Podcast Media Manager",
+			"title": "Podcast Buying & Partnerships Manager",
 			"team": "Marketing & Brand",
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$200K – $260K",
@@ -3317,16 +3317,6 @@
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5462987008": {
-			"company": "anthropic",
-			"id": "5462987008",
-			"title": "Senior Program Lead, People Experience & Enablement",
-			"team": "People",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$375K – $375K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
-			"firstSeen": "2026-12-14T21:00:15.410Z"
 		},
 		"anthropic/5463197008": {
 			"company": "anthropic",
@@ -5056,6 +5046,34 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008",
 			"firstSeen": "2026-12-15T01:00:15.168Z"
 		},
+		"anthropic/5510789008": {
+			"company": "anthropic",
+			"id": "5510789008",
+			"title": "Transaction Specialist",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510789008",
+			"firstSeen": "2026-12-15T17:00:14.261Z"
+		},
+		"anthropic/5510792008": {
+			"company": "anthropic",
+			"id": "5510792008",
+			"title": "Scaled Adoption Manager",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008",
+			"firstSeen": "2026-12-15T17:00:14.261Z"
+		},
+		"anthropic/5510796008": {
+			"company": "anthropic",
+			"id": "5510796008",
+			"title": "Finance Systems Analyst, Tax",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$210K – $270K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510796008",
+			"firstSeen": "2026-12-15T17:00:14.261Z"
+		},
 		"anthropic/5510980008": {
 			"company": "anthropic",
 			"id": "5510980008",
@@ -6124,16 +6142,6 @@
 			"location": "San Francisco",
 			"pay": "$225K – $318K",
 			"url": "https://jobs.ashbyhq.com/openai/2b87bb06-ba33-4cab-b950-0df12ca85dcf",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f": {
-			"company": "openai",
-			"id": "2bdd1b8b-2883-40fb-b006-583959ad4c5f",
-			"title": "Data Program Manager, Science",
-			"team": "Research",
-			"location": "San Francisco",
-			"pay": "$162K – $285K",
-			"url": "https://jobs.ashbyhq.com/openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/2c646ef9-6f93-4124-9d51-964d2c5aa783": {
@@ -8166,16 +8174,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/87e5f8c3-3337-480a-9db2-e4cef5db909b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/87e74756-24cf-44c7-b850-cebc6c6022ea": {
-			"company": "openai",
-			"id": "87e74756-24cf-44c7-b850-cebc6c6022ea",
-			"title": "Marketing Coordinator, TBPN",
-			"team": "Marketing",
-			"location": "San Francisco",
-			"pay": "$120K – $133K",
-			"url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
-			"firstSeen": "2026-12-10T21:00:16.461Z"
-		},
 		"openai/88164d12-c8ed-4b62-ae26-dcb6f1cc8482": {
 			"company": "openai",
 			"id": "88164d12-c8ed-4b62-ae26-dcb6f1cc8482",
@@ -8915,6 +8913,16 @@
 			"pay": "$230K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/a20b7fc6-6f01-4618-ba35-37b40083f93e",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/a2321d29-953b-4246-bdf3-f1e4168aa338": {
+			"company": "openai",
+			"id": "a2321d29-953b-4246-bdf3-f1e4168aa338",
+			"title": "GTM Strategy & Operations, Technical Success (AAA)",
+			"team": "Go To Market",
+			"location": "San Francisco | New York City",
+			"pay": "$239K – $265K",
+			"url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338",
+			"firstSeen": "2026-12-15T17:00:14.261Z"
 		},
 		"openai/a23a49a6-0c20-4cb3-8ffd-4881f5914474": {
 			"company": "openai",
@@ -9894,16 +9902,6 @@
 			"location": "San Francisco",
 			"pay": "$380K – $500K",
 			"url": "https://jobs.ashbyhq.com/openai/ceef522f-2ee2-49c7-b3a0-2a227e759a72",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/cf0516c9-5227-4d7c-a8e9-219a4ac52422": {
-			"company": "openai",
-			"id": "cf0516c9-5227-4d7c-a8e9-219a4ac52422",
-			"title": "Head of Performance Marketing",
-			"team": "Marketing",
-			"location": "San Francisco",
-			"pay": "$347K – $385K",
-			"url": "https://jobs.ashbyhq.com/openai/cf0516c9-5227-4d7c-a8e9-219a4ac52422",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/cf1e5c80-f42e-45ab-a937-2a4024b961e1": {

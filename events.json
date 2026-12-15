@@ -8997,5 +8997,96 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/ae41b4e9-17cf-4dc2-a285-4b734dbb99af",
 		"openDays": 14
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5510796008",
+		"title": "Finance Systems Analyst, Tax",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510796008"
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5431583008",
+		"title": "Podcast Buying & Partnerships Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5431583008",
+		"changes": {
+			"title": [
+				"Podcast Media Manager",
+				"Podcast Buying & Partnerships Manager"
+			]
+		}
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5510792008",
+		"title": "Scaled Adoption Manager",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5510789008",
+		"title": "Transaction Specialist",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510789008"
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5462987008",
+		"title": "Senior Program Lead, People Experience & Enablement",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
+		"openDays": 1
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "a2321d29-953b-4246-bdf3-f1e4168aa338",
+		"title": "GTM Strategy & Operations, Technical Success (AAA)",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338"
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2bdd1b8b-2883-40fb-b006-583959ad4c5f",
+		"title": "Data Program Manager, Science",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f",
+		"openDays": 26
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "87e74756-24cf-44c7-b850-cebc6c6022ea",
+		"title": "Marketing Coordinator, TBPN",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
+		"openDays": 5
+	},
+	{
+		"at": "2026-12-15T17:00:14.261Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "cf0516c9-5227-4d7c-a8e9-219a4ac52422",
+		"title": "Head of Performance Marketing",
+		"team": "Marketing",
+		"url": "https://jobs.ashbyhq.com/openai/cf0516c9-5227-4d7c-a8e9-219a4ac52422",
+		"openDays": 26
 	}
 ]
