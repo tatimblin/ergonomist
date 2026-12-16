@@ -9739,5 +9739,68 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61",
 		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T23:35:22.917Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5477150008",
+		"title": "Customer Marketing Lead, Startups Program",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5477150008",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T23:35:22.917Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "3874db80-f3ec-4dd1-8d56-6441e8f7299d",
+		"title": "Product Designer, People Innovation Labs",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d",
+		"changes": {
+			"location": [
+				"San Francisco",
+				"San Francisco | New York City"
+			],
+			"pay": [
+				"$230K – $385K",
+				"$230K – $318K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T23:35:22.917Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "a6ab3111-7092-4da2-a7a6-71e01351bfda",
+		"title": "Software Engineer, API Agents",
+		"team": "Core Product & Platform",
+		"url": "https://jobs.ashbyhq.com/openai/a6ab3111-7092-4da2-a7a6-71e01351bfda",
+		"changes": {
+			"pay": [
+				"$266K – $445K",
+				"$295K – $445K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T23:35:22.917Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "6d8203cd-f7eb-41cb-bd40-b91148e29d56",
+		"title": "Investigations Manager, Misalignment",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56"
+	},
+	{
+		"at": "2026-12-16T23:35:22.917Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "6fd50ace-941b-4559-992f-e53f9b76c9a0",
+		"title": "Security Program Manager",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0",
+		"openDays": 27
 	}
 ]
