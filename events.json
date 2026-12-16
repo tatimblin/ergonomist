@@ -9510,5 +9510,234 @@
 		"team": "Technical Program Management",
 		"url": "https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344",
 		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506181008",
+		"title": "Corporate Finance & Strategy, Applied Research",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5512232008",
+		"title": "Corporate Finance & Strategy, Equity FP&A",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5509049008",
+		"title": "Finance & Strategy Compute, Non-Accelerator",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509049008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5499863008",
+		"title": "Policy Development, Technical AI Governance",
+		"team": "Public Policy",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5506765008",
+		"title": "Product Finance, Enterprise  & Verticals",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506765008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5509597008",
+		"title": "Product Policy Manager, Customer Engagement",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5512426008",
+		"title": "Research Scientist, Life Sciences (Infectious Disease)",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5512137008",
+		"title": "SOX and Internal Audit Lead, IT",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512137008",
+		"changes": {
+			"pay": [
+				"",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5512234008",
+		"title": "SOX and Internal Audit, Order-to-Cash",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5504201008",
+		"title": "Supplier Industrialization Engineer",
+		"team": "Compute",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"Austin, TX; San Francisco, CA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5421566008",
+		"title": "Technical Architect",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5454800008",
+		"title": "AI Outcomes Manager, Enterprise Tech",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5472952008",
+		"title": "Web Design Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472952008",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "9e7c3009-6a91-4927-b242-3d5aa766c722",
+		"title": "Novel Abuse Red Teamer",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722",
+		"changes": {
+			"location": [
+				"San Francisco | Seattle | US - Remote",
+				"San Francisco | Seattle"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "bf1a20b9-f034-4c48-ae0b-f27139654ce0",
+		"title": "Executive Business Sourcer",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0",
+		"changes": {
+			"title": [
+				"Executive Sourcer, G&A",
+				"Executive Business Sourcer"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "760746bd-8d4c-4972-9b59-4beefae05c8c",
+		"title": "Head of Design, Enterprise Verticals",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "1e45143e-df24-470c-b3e7-68b7da5330b0",
+		"title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0"
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"openDays": 7
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d",
+		"title": "Technical Program Manager, Infrastructure Systems & Tooling",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "500c16b5-26ca-46be-9280-abbfff3b5c2b",
+		"title": "Trusted Access Lead, Critical Harm Operations",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/500c16b5-26ca-46be-9280-abbfff3b5c2b",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "616ef2ce-3790-432d-9a6d-32abb2f52ff9",
+		"title": "Platform Operations Program Manager",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/616ef2ce-3790-432d-9a6d-32abb2f52ff9",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T21:00:15.853Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "fcfc366b-354d-4604-9fc3-ede92e531a61",
+		"title": "Partner Director, EY North America",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61",
+		"openDays": 27
 	}
 ]

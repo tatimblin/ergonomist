@@ -2298,6 +2298,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421541008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5421566008": {
+			"company": "anthropic",
+			"id": "5421566008",
+			"title": "Technical Architect",
+			"team": "Sales",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$250K – $365K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
 		"anthropic/5422684008": {
 			"company": "anthropic",
 			"id": "5422684008",
@@ -2968,16 +2978,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5454800008": {
-			"company": "anthropic",
-			"id": "5454800008",
-			"title": "AI Outcomes Manager, Enterprise Tech",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$200K – $265K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5454882008": {
 			"company": "anthropic",
 			"id": "5454882008",
@@ -3535,16 +3535,6 @@
 			"location": "San Francisco, CA | New York City, NY",
 			"pay": "$405K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472201008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5472952008": {
-			"company": "anthropic",
-			"id": "5472952008",
-			"title": "Web Design Manager",
-			"team": "Marketing & Brand",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$305K – $385K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472952008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5473198008": {
@@ -4276,6 +4266,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008",
 			"firstSeen": "2026-12-05T00:12:36.738Z"
 		},
+		"anthropic/5499863008": {
+			"company": "anthropic",
+			"id": "5499863008",
+			"title": "Policy Development, Technical AI Governance",
+			"team": "Public Policy",
+			"location": "New York City, NY; San Francisco, CA",
+			"pay": "$265K – $295K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
 		"anthropic/5499871008": {
 			"company": "anthropic",
 			"id": "5499871008",
@@ -4651,7 +4651,7 @@
 			"id": "5504201008",
 			"title": "Supplier Industrialization Engineer",
 			"team": "Compute",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "Austin, TX; San Francisco, CA",
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008",
 			"firstSeen": "2026-12-07T21:00:16.547Z"
@@ -4836,6 +4836,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
 			"firstSeen": "2026-12-09T01:00:14.054Z"
 		},
+		"anthropic/5506181008": {
+			"company": "anthropic",
+			"id": "5506181008",
+			"title": "Corporate Finance & Strategy, Applied Research",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$245K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
 		"anthropic/5506332008": {
 			"company": "anthropic",
 			"id": "5506332008",
@@ -4855,6 +4865,16 @@
 			"pay": "$270K – $310K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
 			"firstSeen": "2026-12-14T21:00:15.410Z"
+		},
+		"anthropic/5506765008": {
+			"company": "anthropic",
+			"id": "5506765008",
+			"title": "Product Finance, Enterprise  & Verticals",
+			"team": "Finance",
+			"location": "New York City, NY; San Francisco, CA",
+			"pay": "$245K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506765008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
 		"anthropic/5506813008": {
 			"company": "anthropic",
@@ -4976,6 +4996,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008",
 			"firstSeen": "2026-12-12T08:57:24.848Z"
 		},
+		"anthropic/5509049008": {
+			"company": "anthropic",
+			"id": "5509049008",
+			"title": "Finance & Strategy Compute, Non-Accelerator",
+			"team": "Finance",
+			"location": "New York City, NY; San Francisco, CA",
+			"pay": "$300K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509049008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
 		"anthropic/5509053008": {
 			"company": "anthropic",
 			"id": "5509053008",
@@ -4995,6 +5025,16 @@
 			"pay": "$270K – $315K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008",
 			"firstSeen": "2026-12-15T13:29:35.352Z"
+		},
+		"anthropic/5509597008": {
+			"company": "anthropic",
+			"id": "5509597008",
+			"title": "Product Policy Manager, Customer Engagement",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$285K – $330K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
 		"anthropic/5509744008": {
 			"company": "anthropic",
@@ -5132,8 +5172,39 @@
 			"title": "SOX and Internal Audit Lead, IT",
 			"team": "Finance",
 			"location": "San Francisco, CA",
+			"pay": "$235K – $310K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512137008",
 			"firstSeen": "2026-12-16T01:00:11.640Z"
+		},
+		"anthropic/5512232008": {
+			"company": "anthropic",
+			"id": "5512232008",
+			"title": "Corporate Finance & Strategy, Equity FP&A",
+			"team": "Finance",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+			"pay": "$245K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
+		"anthropic/5512234008": {
+			"company": "anthropic",
+			"id": "5512234008",
+			"title": "SOX and Internal Audit, Order-to-Cash",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$190K – $235K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
+		"anthropic/5512426008": {
+			"company": "anthropic",
+			"id": "5512426008",
+			"title": "Research Scientist, Life Sciences (Infectious Disease)",
+			"team": "AI Research & Engineering",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$300K – $320K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -5805,6 +5876,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/1dddc3d3-00d5-4b19-a321-a8d00720f543",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/1e45143e-df24-470c-b3e7-68b7da5330b0": {
+			"company": "openai",
+			"id": "1e45143e-df24-470c-b3e7-68b7da5330b0",
+			"title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$226K – $285K",
+			"url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
+		},
 		"openai/1e4e9985-babf-4bd9-8fe8-a2016250780d": {
 			"company": "openai",
 			"id": "1e4e9985-babf-4bd9-8fe8-a2016250780d",
@@ -6244,16 +6325,6 @@
 			"pay": "$207K – $230K",
 			"url": "https://jobs.ashbyhq.com/openai/2d286e1b-1d57-4ef9-a121-4e781c5b3896",
 			"firstSeen": "2026-11-19T23:03:39.087Z"
-		},
-		"openai/2d54a2c3-3fc5-4492-bfe3-724357977379": {
-			"company": "openai",
-			"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
-			"title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
-			"team": "Security",
-			"location": "San Francisco",
-			"pay": "$158K – $225K",
-			"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
-			"firstSeen": "2026-12-09T17:00:18.160Z"
 		},
 		"openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4": {
 			"company": "openai",
@@ -6835,16 +6906,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4",
 			"firstSeen": "2026-12-07T21:00:16.547Z"
 		},
-		"openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d": {
-			"company": "openai",
-			"id": "4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d",
-			"title": "Technical Program Manager, Infrastructure Systems & Tooling",
-			"team": "Scaling",
-			"location": "San Francisco",
-			"pay": "$226K – $285K",
-			"url": "https://jobs.ashbyhq.com/openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/4aa1dcbf-166a-4538-ae4e-08cf39c7ff23": {
 			"company": "openai",
 			"id": "4aa1dcbf-166a-4538-ae4e-08cf39c7ff23",
@@ -6993,16 +7054,6 @@
 			"location": "San Francisco",
 			"pay": "$324K – $360K",
 			"url": "https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/500c16b5-26ca-46be-9280-abbfff3b5c2b": {
-			"company": "openai",
-			"id": "500c16b5-26ca-46be-9280-abbfff3b5c2b",
-			"title": "Trusted Access Lead, Critical Harm Operations",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$252K – $335K",
-			"url": "https://jobs.ashbyhq.com/openai/500c16b5-26ca-46be-9280-abbfff3b5c2b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/503e4d0c-b4cb-44f2-83b1-02ff7af0870a": {
@@ -7475,16 +7526,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/61614ae8-33be-49f5-8608-6ddd017472ac",
 			"firstSeen": "2026-12-15T13:29:35.352Z"
 		},
-		"openai/616ef2ce-3790-432d-9a6d-32abb2f52ff9": {
-			"company": "openai",
-			"id": "616ef2ce-3790-432d-9a6d-32abb2f52ff9",
-			"title": "Platform Operations Program Manager",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$252K – $280K",
-			"url": "https://jobs.ashbyhq.com/openai/616ef2ce-3790-432d-9a6d-32abb2f52ff9",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/6202038a-323b-43ce-ae10-534acba4145c": {
 			"company": "openai",
 			"id": "6202038a-323b-43ce-ae10-534acba4145c",
@@ -7914,6 +7955,16 @@
 			"pay": "$171K – $280K",
 			"url": "https://jobs.ashbyhq.com/openai/74b9aa04-0b9d-459a-9e2d-0e43fae67a79",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/760746bd-8d4c-4972-9b59-4beefae05c8c": {
+			"company": "openai",
+			"id": "760746bd-8d4c-4972-9b59-4beefae05c8c",
+			"title": "Head of Design, Enterprise Verticals",
+			"team": "XYZ - Exec",
+			"location": "San Francisco",
+			"pay": "$381K – $510K",
+			"url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c",
+			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
 		"openai/7613aca3-9dd8-41cd-b114-06ef4de967a9": {
 			"company": "openai",
@@ -8860,7 +8911,7 @@
 			"id": "9e7c3009-6a91-4927-b242-3d5aa766c722",
 			"title": "Novel Abuse Red Teamer",
 			"team": "Intelligence & Investigations",
-			"location": "San Francisco | Seattle | US - Remote",
+			"location": "San Francisco | Seattle",
 			"pay": "$158K – $320K",
 			"url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -9498,7 +9549,7 @@
 		"openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0": {
 			"company": "openai",
 			"id": "bf1a20b9-f034-4c48-ae0b-f27139654ce0",
-			"title": "Executive Sourcer, G&A",
+			"title": "Executive Business Sourcer",
 			"team": "People",
 			"location": "San Francisco | New York City | Seattle | Washington, DC",
 			"pay": "$216K – $240K",
@@ -11053,16 +11104,6 @@
 			"location": "San Francisco",
 			"pay": "$347K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/fcb0ed1a-9329-4e8f-8aab-92bb626d8141",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/fcfc366b-354d-4604-9fc3-ede92e531a61": {
-			"company": "openai",
-			"id": "fcfc366b-354d-4604-9fc3-ede92e531a61",
-			"title": "Partner Director, EY North America",
-			"team": "Go To Market",
-			"location": "New York City | San Francisco",
-			"pay": "$237K – $330K",
-			"url": "https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d": {
