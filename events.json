@@ -9429,5 +9429,86 @@
 		"title": "Child Safety Manager",
 		"team": "Intelligence & Investigations",
 		"url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d"
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5503592008",
+		"title": "Business Value Advisor",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503592008"
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "4948533f-1df6-49f7-af9e-a2da0e02ebca",
+		"title": "Data Scientist, Capacity Analysis & Tooling",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca"
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "841c2eff-bd6b-482f-bc1a-8a0780b26901",
+		"title": "Partnerships Lead, Healthcare",
+		"team": "Partnerships",
+		"url": "https://jobs.ashbyhq.com/openai/841c2eff-bd6b-482f-bc1a-8a0780b26901"
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "ab2b7921-1b08-432b-a04b-f6cdc03803ad",
+		"title": "Value Engineering Lead, West",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad",
+		"changes": {
+			"pay": [
+				"$234K – $260K",
+				"$234K – $335K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "35e650c8-f5a1-470e-82e0-f5366afddfc8",
+		"title": "Client Partner, Ads Solutions - Telco",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/35e650c8-f5a1-470e-82e0-f5366afddfc8"
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
+		"title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
+		"openDays": 8
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "d9b730a4-ee24-4d18-bb46-d8111591c6d2",
+		"title": "Engineering Manager, ChatGPT Space",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/d9b730a4-ee24-4d18-bb46-d8111591c6d2",
+		"openDays": 27
+	},
+	{
+		"at": "2026-12-16T17:00:17.789Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "e49133e6-4030-4295-b393-1725aa410344",
+		"title": "Technical Program Manager, Research Compute Services",
+		"team": "Technical Program Management",
+		"url": "https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344",
+		"openDays": 27
 	}
 ]

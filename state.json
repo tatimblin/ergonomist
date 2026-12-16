@@ -4606,6 +4606,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
 			"firstSeen": "2026-12-10T01:00:13.946Z"
 		},
+		"anthropic/5503592008": {
+			"company": "anthropic",
+			"id": "5503592008",
+			"title": "Business Value Advisor",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$310K – $360K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503592008",
+			"firstSeen": "2026-12-16T17:00:17.789Z"
+		},
 		"anthropic/5503602008": {
 			"company": "anthropic",
 			"id": "5503602008",
@@ -6425,6 +6435,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/35e6355f-52fd-405e-b5b6-98b275666d39",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/35e650c8-f5a1-470e-82e0-f5366afddfc8": {
+			"company": "openai",
+			"id": "35e650c8-f5a1-470e-82e0-f5366afddfc8",
+			"title": "Client Partner, Ads Solutions - Telco",
+			"team": "Go To Market",
+			"location": "San Francisco | New York City",
+			"pay": "$239K – $273K",
+			"url": "https://jobs.ashbyhq.com/openai/35e650c8-f5a1-470e-82e0-f5366afddfc8",
+			"firstSeen": "2026-12-16T17:00:17.789Z"
+		},
 		"openai/366523fa-d193-468d-8126-71c207694559": {
 			"company": "openai",
 			"id": "366523fa-d193-468d-8126-71c207694559",
@@ -6794,6 +6814,16 @@
 			"pay": "$347K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/4923fd3e-acf2-4551-91ad-5a92ca81455b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/4948533f-1df6-49f7-af9e-a2da0e02ebca": {
+			"company": "openai",
+			"id": "4948533f-1df6-49f7-af9e-a2da0e02ebca",
+			"title": "Data Scientist, Capacity Analysis & Tooling",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$266K – $385K",
+			"url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
+			"firstSeen": "2026-12-16T17:00:17.789Z"
 		},
 		"openai/495e46c2-a621-46a8-b343-392c8e64bbf4": {
 			"company": "openai",
@@ -8165,6 +8195,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/83f6d415-9462-4afc-a539-ca8d996e011a",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/841c2eff-bd6b-482f-bc1a-8a0780b26901": {
+			"company": "openai",
+			"id": "841c2eff-bd6b-482f-bc1a-8a0780b26901",
+			"title": "Partnerships Lead, Healthcare",
+			"team": "Partnerships",
+			"location": "San Francisco",
+			"pay": "$401K – $527K",
+			"url": "https://jobs.ashbyhq.com/openai/841c2eff-bd6b-482f-bc1a-8a0780b26901",
+			"firstSeen": "2026-12-16T17:00:17.789Z"
+		},
 		"openai/848c5e55-422c-4797-add4-22e0e6511a47": {
 			"company": "openai",
 			"id": "848c5e55-422c-4797-add4-22e0e6511a47",
@@ -9101,7 +9141,7 @@
 			"title": "Value Engineering Lead, West",
 			"team": "Go To Market",
 			"location": "San Francisco",
-			"pay": "$234K – $260K",
+			"pay": "$234K – $335K",
 			"url": "https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad",
 			"firstSeen": "2026-12-03T19:04:50.846Z"
 		},
@@ -9745,16 +9785,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/c95b87cf-c00d-48b7-a357-aa4f7baa2467",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a": {
-			"company": "openai",
-			"id": "c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
-			"title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
-			"team": "Finance",
-			"location": "San Francisco",
-			"pay": "$162K – $180K",
-			"url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
-			"firstSeen": "2026-12-08T21:00:22.587Z"
-		},
 		"openai/c9832989-edc1-4f2f-8a79-8fa29f5623e2": {
 			"company": "openai",
 			"id": "c9832989-edc1-4f2f-8a79-8fa29f5623e2",
@@ -10185,16 +10215,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/d990222d-ecf1-417f-a248-6e962b5a18e0",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/d9b730a4-ee24-4d18-bb46-d8111591c6d2": {
-			"company": "openai",
-			"id": "d9b730a4-ee24-4d18-bb46-d8111591c6d2",
-			"title": "Engineering Manager, ChatGPT Space",
-			"team": "XYZ - Exec",
-			"location": "San Francisco",
-			"pay": "$401K – $445K",
-			"url": "https://jobs.ashbyhq.com/openai/d9b730a4-ee24-4d18-bb46-d8111591c6d2",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/da6cbe58-b388-4ea4-98e7-649b757fb5cd": {
 			"company": "openai",
 			"id": "da6cbe58-b388-4ea4-98e7-649b757fb5cd",
@@ -10463,16 +10483,6 @@
 			"location": "San Francisco",
 			"pay": "$266K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/e49133e6-4030-4295-b393-1725aa410344": {
-			"company": "openai",
-			"id": "e49133e6-4030-4295-b393-1725aa410344",
-			"title": "Technical Program Manager, Research Compute Services",
-			"team": "Technical Program Management",
-			"location": "San Francisco",
-			"pay": "$207K – $285K",
-			"url": "https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/e4d3b6d8-3db2-46aa-becf-0ca92f1a8799": {
