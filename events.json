@@ -9898,5 +9898,50 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0",
 		"openDays": 9
+	},
+	{
+		"at": "2026-12-17T17:00:24.352Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "760746bd-8d4c-4972-9b59-4beefae05c8c",
+		"title": "Product Design Lead",
+		"team": "XYZ - Exec",
+		"url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c",
+		"changes": {
+			"title": [
+				"Head of Design, Enterprise Verticals",
+				"Product Design Lead"
+			]
+		}
+	},
+	{
+		"at": "2026-12-17T17:00:24.352Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "0681fa01-76c2-47da-9ebd-b4677521e049",
+		"title": "Head of Sourcing Enablement & Delivery",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/0681fa01-76c2-47da-9ebd-b4677521e049",
+		"openDays": 28
+	},
+	{
+		"at": "2026-12-17T17:00:24.352Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
+		"title": "Growth - Digital Marketing (Business)",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
+		"openDays": 28
+	},
+	{
+		"at": "2026-12-17T17:00:24.352Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "5e5e7ff9-f733-418d-9188-75c988142a17",
+		"title": "Payroll Initiatives Lead",
+		"team": "Finance",
+		"url": "https://jobs.ashbyhq.com/openai/5e5e7ff9-f733-418d-9188-75c988142a17",
+		"openDays": 28
 	}
 ]
