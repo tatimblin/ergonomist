@@ -9802,5 +9802,33 @@
 		"team": "Security",
 		"url": "https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0",
 		"openDays": 27
+	},
+	{
+		"at": "2026-12-17T01:00:18.881Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5511966008",
+		"title": "Corporate Counsel, Global Entity Management",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008"
+	},
+	{
+		"at": "2026-12-17T01:00:18.881Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5513054008",
+		"title": "SOX and Internal Audit, Corporate Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
+	},
+	{
+		"at": "2026-12-17T01:00:18.881Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+		"title": "Product Manager, Ads Format",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+		"openDays": 14
 	}
 ]

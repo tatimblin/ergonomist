@@ -5156,6 +5156,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008",
 			"firstSeen": "2026-12-15T20:54:53.374Z"
 		},
+		"anthropic/5511966008": {
+			"company": "anthropic",
+			"id": "5511966008",
+			"title": "Corporate Counsel, Global Entity Management",
+			"team": "Legal",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$335K – $400K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008",
+			"firstSeen": "2026-12-17T01:00:18.881Z"
+		},
 		"anthropic/5512137008": {
 			"company": "anthropic",
 			"id": "5512137008",
@@ -5196,6 +5206,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
 			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
+		"anthropic/5513054008": {
+			"company": "anthropic",
+			"id": "5513054008",
+			"title": "SOX and Internal Audit, Corporate Accounting",
+			"team": "Finance",
+			"location": "San Francisco, CA",
+			"pay": "$190K – $235K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008",
+			"firstSeen": "2026-12-17T01:00:18.881Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -5205,16 +5225,6 @@
 			"pay": "$185K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4": {
-			"company": "openai",
-			"id": "00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-			"title": "Product Manager, Ads Format",
-			"team": "Applied AI",
-			"location": "San Francisco | Mountain View",
-			"pay": "$401K – $510K",
-			"url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-			"firstSeen": "2026-12-02T21:00:18.722Z"
 		},
 		"openai/01091aed-427d-4e10-8cdb-fb500cf55bb9": {
 			"company": "openai",
