@@ -2318,16 +2318,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5424078008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5424111008": {
-			"company": "anthropic",
-			"id": "5424111008",
-			"title": "Recruiting Analytics Data Engineer",
-			"team": "People",
-			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-			"pay": "$285K – $380K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5424404008": {
 			"company": "anthropic",
 			"id": "5424404008",
@@ -3927,6 +3917,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008",
 			"firstSeen": "2026-11-23T17:00:13.524Z"
 		},
+		"anthropic/5491596008": {
+			"company": "anthropic",
+			"id": "5491596008",
+			"title": "Incentive Operations Manager",
+			"team": "Sales",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$210K – $270K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
+			"firstSeen": "2026-12-18T07:15:57.861Z"
+		},
 		"anthropic/5492007008": {
 			"company": "anthropic",
 			"id": "5492007008",
@@ -4821,7 +4821,7 @@
 			"id": "5506708008",
 			"title": "GTM Strategy & Ops, Frontier - Market Intelligence",
 			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "San Francisco, CA",
 			"pay": "$270K – $310K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
 			"firstSeen": "2026-12-14T21:00:15.410Z"
@@ -5159,7 +5159,7 @@
 		"anthropic/5512234008": {
 			"company": "anthropic",
 			"id": "5512234008",
-			"title": "SOX and Internal Audit, Order-to-Cash",
+			"title": "SOX, Order-to-Cash",
 			"team": "Finance",
 			"location": "San Francisco, CA",
 			"pay": "$190K – $235K",
@@ -6485,6 +6485,16 @@
 			"pay": "$200K – $260K",
 			"url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559",
 			"firstSeen": "2026-12-10T07:07:39.217Z"
+		},
+		"openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658": {
+			"company": "openai",
+			"id": "36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
+			"title": "Senior Counsel, AI Product",
+			"team": "Legal",
+			"location": "Washington, DC | San Francisco",
+			"pay": "$330K – $366K",
+			"url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
+			"firstSeen": "2026-12-18T07:15:57.861Z"
 		},
 		"openai/37ee9010-079f-4932-9fc9-45cd9372b6dd": {
 			"company": "openai",
@@ -7915,16 +7925,6 @@
 			"pay": "$266K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/77bc0b3a-35c1-4ecf-99c7-1b3b19d959ca",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/77cb72c4-04ad-448e-bc1f-836c314f13e8": {
-			"company": "openai",
-			"id": "77cb72c4-04ad-448e-bc1f-836c314f13e8",
-			"title": "Quantitative Intelligence Analyst, Agentic Risks",
-			"team": "Intelligence & Investigations",
-			"location": "San Francisco | New York City | Seattle | Washington, DC",
-			"pay": "$198K – $320K",
-			"url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
-			"firstSeen": "2026-12-03T19:04:50.846Z"
 		},
 		"openai/7809102e-e82a-4678-bf7c-221de8acc0d6": {
 			"company": "openai",
@@ -10436,6 +10436,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/e74c8ec3-3317-4fea-bb66-703dc2d55a51",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/e7562d50-063b-498e-a834-a8ff067e3b3e": {
+			"company": "openai",
+			"id": "e7562d50-063b-498e-a834-a8ff067e3b3e",
+			"title": "Workday Integrations Engineer",
+			"team": "People",
+			"location": "San Francisco",
+			"pay": "$270K – $300K",
+			"url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e",
+			"firstSeen": "2026-12-18T07:15:57.861Z"
+		},
 		"openai/e86c5c00-30b7-4f96-a757-bf85629902b9": {
 			"company": "openai",
 			"id": "e86c5c00-30b7-4f96-a757-bf85629902b9",
@@ -11299,15 +11309,6 @@
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/8d9a8793-f914-4327-9393-7851ec18cc66",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
-		},
-		"thinkingmachines/8db05c24-7751-4923-a6d7-05bbfcebf069": {
-			"company": "thinkingmachines",
-			"id": "8db05c24-7751-4923-a6d7-05bbfcebf069",
-			"title": "Technical Program Manager, Supercomputing",
-			"team": "Core Engineering",
-			"location": "San Francisco",
-			"url": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"thinkingmachines/93855db2-9a80-421d-9e80-ace9eca24650": {
 			"company": "thinkingmachines",

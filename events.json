@@ -10411,5 +10411,92 @@
 		"team": "Forward Deployed Engineering",
 		"url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b",
 		"openDays": 3
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5506708008",
+		"title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"San Francisco, CA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5491596008",
+		"title": "Incentive Operations Manager",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008"
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5512234008",
+		"title": "SOX, Order-to-Cash",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
+		"changes": {
+			"title": [
+				"SOX and Internal Audit, Order-to-Cash",
+				"SOX, Order-to-Cash"
+			]
+		}
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5424111008",
+		"title": "Recruiting Analytics Data Engineer",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
+		"title": "Senior Counsel, AI Product",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658"
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "e7562d50-063b-498e-a834-a8ff067e3b3e",
+		"title": "Workday Integrations Engineer",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e"
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "77cb72c4-04ad-448e-bc1f-836c314f13e8",
+		"title": "Quantitative Intelligence Analyst, Agentic Risks",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
+		"openDays": 15
+	},
+	{
+		"at": "2026-12-18T07:15:57.861Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "8db05c24-7751-4923-a6d7-05bbfcebf069",
+		"title": "Technical Program Manager, Supercomputing",
+		"team": "Core Engineering",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/8db05c24-7751-4923-a6d7-05bbfcebf069",
+		"openDays": 29
 	}
 ]
