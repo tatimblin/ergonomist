@@ -10324,5 +10324,92 @@
 		"team": "Operations",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/e20f69ca-fb50-4dff-9e7a-33344d110822",
 		"openDays": 16
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5513317008",
+		"title": "Program Manager, Security GRC",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008"
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5390952008",
+		"title": "GTM Strategy & Operations, Frontier",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5390952008",
+		"openDays": 28
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5497737008",
+		"title": "Workforce Transformation Program Manager",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
+		"openDays": 14
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "1feb4383-2671-43f1-8ab6-6b06e63104ef",
+		"title": "Deployment Lead, Cyber",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef"
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
+		"title": "Deployment Lead, Physical Engineering",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a"
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "206bd77f-fdc1-438e-bb04-f226fa060637",
+		"title": "Partner Director, NTT Data Global",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/206bd77f-fdc1-438e-bb04-f226fa060637",
+		"openDays": 28
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "29410903-8d6f-45d1-8434-5067ed3213d8",
+		"title": "Deployment Lead, Physical Engineering",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/29410903-8d6f-45d1-8434-5067ed3213d8",
+		"openDays": 3
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "393b88d7-1fbc-466a-9108-a7c1bafeb8d8",
+		"title": "Systems Test Engineer, End-to-End Validation | Consumer Devices",
+		"team": "Consumer Devices",
+		"url": "https://jobs.ashbyhq.com/openai/393b88d7-1fbc-466a-9108-a7c1bafeb8d8",
+		"openDays": 28
+	},
+	{
+		"at": "2026-12-18T01:00:09.422Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+		"title": "Deployment Lead, Cyber",
+		"team": "Forward Deployed Engineering",
+		"url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+		"openDays": 3
 	}
 ]
