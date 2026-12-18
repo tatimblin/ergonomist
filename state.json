@@ -2448,6 +2448,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5433814008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5433952008": {
+			"company": "anthropic",
+			"id": "5433952008",
+			"title": "Senior Compliance Program Manager, Political Law",
+			"team": "Legal",
+			"location": "San Francisco, CA | New York City, NY | Washington, DC",
+			"pay": "$255K – $270K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5433952008",
+			"firstSeen": "2026-12-18T21:18:52.945Z"
+		},
 		"anthropic/5434145008": {
 			"company": "anthropic",
 			"id": "5434145008",
@@ -3676,6 +3686,16 @@
 			"pay": "$295K – $345K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008",
 			"firstSeen": "2026-12-10T01:00:13.946Z"
+		},
+		"anthropic/5480866008": {
+			"company": "anthropic",
+			"id": "5480866008",
+			"title": "Engineering Manager, Access Programs",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008",
+			"firstSeen": "2026-12-18T21:18:52.945Z"
 		},
 		"anthropic/5481096008": {
 			"company": "anthropic",
@@ -6346,6 +6366,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd": {
+			"company": "openai",
+			"id": "2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
+			"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+			"team": "User Operations",
+			"location": "San Francisco",
+			"pay": "$180K – $260K",
+			"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
+			"firstSeen": "2026-12-18T21:18:52.945Z"
+		},
 		"openai/2f00791f-b026-4138-91ad-f5e75929dc7b": {
 			"company": "openai",
 			"id": "2f00791f-b026-4138-91ad-f5e75929dc7b",
@@ -7785,6 +7815,16 @@
 			"pay": "$266K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62",
 			"firstSeen": "2026-12-14T17:00:15.995Z"
+		},
+		"openai/70042d81-4db6-4c5c-bdb2-76c133ee2917": {
+			"company": "openai",
+			"id": "70042d81-4db6-4c5c-bdb2-76c133ee2917",
+			"title": "Machine Learning Engineer, Growth",
+			"team": "Applied AI",
+			"location": "San Francisco",
+			"pay": "$381K – $423K",
+			"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+			"firstSeen": "2026-12-18T21:18:52.945Z"
 		},
 		"openai/708121e8-51ac-4a24-a2ff-bd9889ba5486": {
 			"company": "openai",
@@ -9419,7 +9459,7 @@
 		"openai/bbf8d3b8-2f8f-49f8-9f35-73c7847647f7": {
 			"company": "openai",
 			"id": "bbf8d3b8-2f8f-49f8-9f35-73c7847647f7",
-			"title": "Product Engagement Manager, User Operations",
+			"title": "Head of Product Engagement, User Ops",
 			"team": "User Operations",
 			"location": "San Francisco",
 			"pay": "$279K – $310K",
@@ -9729,7 +9769,7 @@
 		"openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e": {
 			"company": "openai",
 			"id": "c7f26e3d-7345-44a6-8e5a-3599679bfe9e",
-			"title": "Support Operations Manager",
+			"title": "Head of Vendor Operations and Workforce Management",
 			"team": "User Operations",
 			"location": "San Francisco",
 			"pay": "$279K – $310K",
@@ -10419,7 +10459,7 @@
 		"openai/e1b8fd3a-315c-4480-9105-98228093d429": {
 			"company": "openai",
 			"id": "e1b8fd3a-315c-4480-9105-98228093d429",
-			"title": "Technical Systems Program Manager, User Operations",
+			"title": "Technical Systems PgM, Support",
 			"team": "User Operations",
 			"location": "San Francisco",
 			"pay": "$216K – $240K",
