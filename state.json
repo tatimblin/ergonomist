@@ -4241,7 +4241,7 @@
 			"id": "5499863008",
 			"title": "Policy Development, Technical AI Governance",
 			"team": "Public Policy",
-			"location": "New York City, NY; San Francisco, CA",
+			"location": "New York City, NY; San Francisco, CA; Washington, DC",
 			"pay": "$265K – $295K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
 			"firstSeen": "2026-12-16T21:00:15.853Z"
@@ -5025,6 +5025,26 @@
 			"pay": "$300K – $320K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008",
 			"firstSeen": "2026-12-16T01:00:11.640Z"
+		},
+		"anthropic/5510545008": {
+			"company": "anthropic",
+			"id": "5510545008",
+			"title": "Infrastructure Capex Accounting",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$160K – $190K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
+		},
+		"anthropic/5510700008": {
+			"company": "anthropic",
+			"id": "5510700008",
+			"title": "Infrastructure Supply Chain Accounting",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$190K – $230K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
 		},
 		"anthropic/5510744008": {
 			"company": "anthropic",
@@ -6216,6 +6236,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/2986efa0-6d1c-4a1f-a629-13ad86559e24",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/2b03dcd0-e75e-4212-ab2e-f00e024049af": {
+			"company": "openai",
+			"id": "2b03dcd0-e75e-4212-ab2e-f00e024049af",
+			"title": "Strategic Sourcing Manager – ASICs",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$226K – $300K",
+			"url": "https://jobs.ashbyhq.com/openai/2b03dcd0-e75e-4212-ab2e-f00e024049af",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
+		},
 		"openai/2b5e8e15-7952-4170-a927-2ad68e318ed6": {
 			"company": "openai",
 			"id": "2b5e8e15-7952-4170-a927-2ad68e318ed6",
@@ -7266,6 +7296,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
 			"firstSeen": "2026-12-11T21:00:26.247Z"
 		},
+		"openai/5bc13791-4083-4ad9-98a3-db868876ddec": {
+			"company": "openai",
+			"id": "5bc13791-4083-4ad9-98a3-db868876ddec",
+			"title": "Technical Program Manager, AI for Chip Design",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$207K – $335K",
+			"url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
+		},
 		"openai/5c3a17db-62f1-4145-93b0-2f207d4d4af8": {
 			"company": "openai",
 			"id": "5c3a17db-62f1-4145-93b0-2f207d4d4af8",
@@ -7435,6 +7475,16 @@
 			"pay": "$401K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/607078a7-0b16-4615-8d5b-55c89853d3ff",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
+		},
+		"openai/60b4b0f0-c5f1-48af-ad9b-716f2b5ce040": {
+			"company": "openai",
+			"id": "60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
+			"title": "Construction Manager, Compute",
+			"team": "Scaling",
+			"location": "San Francisco | Seattle | US - Remote",
+			"pay": "$164K – $208K",
+			"url": "https://jobs.ashbyhq.com/openai/60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
 		},
 		"openai/60f8bcbc-3ca5-42f4-a73b-e864a6340a16": {
 			"company": "openai",
@@ -7959,7 +8009,7 @@
 		"openai/795dbbc9-998d-4c9e-885a-5598553a186c": {
 			"company": "openai",
 			"id": "795dbbc9-998d-4c9e-885a-5598553a186c",
-			"title": "Data Scientist, Forward Deployed Engineering",
+			"title": "Founding Data Scientist Lead, Forward Deployed Engineering",
 			"team": "Data Science",
 			"location": "San Francisco",
 			"pay": "$347K – $445K",
@@ -8546,6 +8596,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/970e547c-5eda-4ab3-8a4d-c080a18eb4ac",
 			"firstSeen": "2026-11-20T21:00:13.364Z"
 		},
+		"openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8": {
+			"company": "openai",
+			"id": "97295baa-ca7e-4650-bffb-cf18bd74b9a8",
+			"title": "Strategic Sourcing Manager – EDA, Third-Party IP, and Emulation",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$226K – $300K",
+			"url": "https://jobs.ashbyhq.com/openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
+		},
 		"openai/9747412d-a23d-48ba-bddd-ad1247c360f5": {
 			"company": "openai",
 			"id": "9747412d-a23d-48ba-bddd-ad1247c360f5",
@@ -8885,6 +8945,16 @@
 			"pay": "$230K – $294K",
 			"url": "https://jobs.ashbyhq.com/openai/a23a49a6-0c20-4cb3-8ffd-4881f5914474",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
+			"company": "openai",
+			"id": "a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+			"title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$207K – $335K",
+			"url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
 		},
 		"openai/a46ffc60-39c6-4b1e-bd0f-9c33a8b06703": {
 			"company": "openai",
@@ -9925,6 +9995,16 @@
 			"pay": "$401K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
 			"firstSeen": "2026-12-05T00:12:36.738Z"
+		},
+		"openai/d40e865d-d400-4ff6-a0d1-4b621689723a": {
+			"company": "openai",
+			"id": "d40e865d-d400-4ff6-a0d1-4b621689723a",
+			"title": "Analog Design Engineer, AI for Chip Design",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$287K – $485K",
+			"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+			"firstSeen": "2026-12-18T17:00:17.943Z"
 		},
 		"openai/d4780eac-03ad-4dae-861f-99af22b4287e": {
 			"company": "openai",
