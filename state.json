@@ -2738,6 +2738,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008",
 			"firstSeen": "2026-12-01T17:00:17.737Z"
 		},
+		"anthropic/5446014008": {
+			"company": "anthropic",
+			"id": "5446014008",
+			"title": "Associate Applied AI, Rotational Program",
+			"team": "Applied AI",
+			"location": "San Francisco, CA",
+			"pay": "$190K – $190K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
 		"anthropic/5446029008": {
 			"company": "anthropic",
 			"id": "5446029008",
@@ -3315,16 +3325,6 @@
 			"location": "Boston, MA; San Francisco, CA | New York City, NY",
 			"pay": "$450K – $700K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5464926008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5465637008": {
-			"company": "anthropic",
-			"id": "5465637008",
-			"title": "Web Strategy Lead",
-			"team": "Marketing & Brand",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$320K – $400K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5465637008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5465639008": {
@@ -3923,7 +3923,7 @@
 			"title": "Incentive Operations Manager",
 			"team": "Sales",
 			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$210K – $270K",
+			"pay": "$165K – $210K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
 			"firstSeen": "2026-12-18T07:15:57.861Z"
 		},
@@ -4636,16 +4636,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504226008",
 			"firstSeen": "2026-12-09T01:00:14.054Z"
 		},
-		"anthropic/5504262008": {
-			"company": "anthropic",
-			"id": "5504262008",
-			"title": "Partner Enablement Manager GSI",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$270K – $310K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
-			"firstSeen": "2026-12-08T01:00:16.295Z"
-		},
 		"anthropic/5504358008": {
 			"company": "anthropic",
 			"id": "5504358008",
@@ -5236,6 +5226,36 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
 			"firstSeen": "2026-12-17T21:00:14.031Z"
 		},
+		"anthropic/5514376008": {
+			"company": "anthropic",
+			"id": "5514376008",
+			"title": "Contracts Manager",
+			"team": "Legal",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+			"pay": "$140K – $180K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
+		"anthropic/5514565008": {
+			"company": "anthropic",
+			"id": "5514565008",
+			"title": "Research Operations, Security Labs",
+			"team": "AI Research & Engineering",
+			"location": "San Francisco, CA",
+			"pay": "$210K – $260K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
+		"anthropic/5515203008": {
+			"company": "anthropic",
+			"id": "5515203008",
+			"title": "Applied AI Architect, Cyber Partnerships",
+			"team": "Applied AI",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$240K – $380K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -5265,16 +5285,6 @@
 			"pay": "$198K – $320K",
 			"url": "https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b",
 			"firstSeen": "2026-12-04T21:00:15.500Z"
-		},
-		"openai/01a6da0a-ae9c-43c2-8134-56109ea3d439": {
-			"company": "openai",
-			"id": "01a6da0a-ae9c-43c2-8134-56109ea3d439",
-			"title": "Senior Counsel, Commercial (Infrastructure)",
-			"team": "Legal",
-			"location": "San Francisco",
-			"pay": "$330K – $366K",
-			"url": "https://jobs.ashbyhq.com/openai/01a6da0a-ae9c-43c2-8134-56109ea3d439",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/020b2aae-8be0-408c-ab49-20eefa8541af": {
 			"company": "openai",
@@ -6316,6 +6326,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/2d286e1b-1d57-4ef9-a121-4e781c5b3896",
 			"firstSeen": "2026-11-19T23:03:39.087Z"
 		},
+		"openai/2d54a2c3-3fc5-4492-bfe3-724357977379": {
+			"company": "openai",
+			"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
+			"title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+			"team": "Security",
+			"location": "San Francisco",
+			"pay": "$158K – $175K",
+			"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
 		"openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4": {
 			"company": "openai",
 			"id": "2d7f1028-ce9b-49c7-acc8-782714ca1cf4",
@@ -6585,6 +6605,16 @@
 			"pay": "$347K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/3942de32-739a-409a-841c-828af04bad83": {
+			"company": "openai",
+			"id": "3942de32-739a-409a-841c-828af04bad83",
+			"title": "Content Designer",
+			"team": "Product Design",
+			"location": "San Francisco",
+			"pay": "$287K – $318K",
+			"url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
 		},
 		"openai/39e06ef9-5e62-425d-81e2-e8690188011f": {
 			"company": "openai",
@@ -8716,16 +8746,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88",
 			"firstSeen": "2026-12-01T01:00:13.463Z"
 		},
-		"openai/99f823a1-66ec-44bd-ba30-d3645aa49d74": {
-			"company": "openai",
-			"id": "99f823a1-66ec-44bd-ba30-d3645aa49d74",
-			"title": "AI Support Engineer - San Francisco (Weekend Shift)",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$180K – $260K",
-			"url": "https://jobs.ashbyhq.com/openai/99f823a1-66ec-44bd-ba30-d3645aa49d74",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/9a57d693-24ad-4457-a408-50617551ea5e": {
 			"company": "openai",
 			"id": "9a57d693-24ad-4457-a408-50617551ea5e",
@@ -8945,6 +8965,16 @@
 			"pay": "$230K – $294K",
 			"url": "https://jobs.ashbyhq.com/openai/a23a49a6-0c20-4cb3-8ffd-4881f5914474",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/a2e1c212-4512-4261-a653-73c22e38eea9": {
+			"company": "openai",
+			"id": "a2e1c212-4512-4261-a653-73c22e38eea9",
+			"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+			"team": "Go To Market",
+			"location": "San Francisco",
+			"pay": "$234K – $335K",
+			"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
+			"firstSeen": "2026-12-18T21:00:22.028Z"
 		},
 		"openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
 			"company": "openai",
@@ -9289,7 +9319,7 @@
 		"openai/b82699a2-5819-4276-a402-fd88f56f9246": {
 			"company": "openai",
 			"id": "b82699a2-5819-4276-a402-fd88f56f9246",
-			"title": "Lead Data Scientist, Cloud Distribution & Growth",
+			"title": "Founding Data Science Lead, Cloud Distribution and Growth",
 			"team": "Data Science",
 			"location": "San Francisco | Seattle",
 			"pay": "$347K – $445K",
@@ -10739,7 +10769,7 @@
 		"openai/ef488192-5cf6-4935-a7cf-9fda0c246638": {
 			"company": "openai",
 			"id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
-			"title": "Abuse Investigator (Violent Activities)",
+			"title": "Threat Investigator (Violent Activities)",
 			"team": "Intelligence & Investigations",
 			"location": "New York City | San Francisco",
 			"pay": "$198K – $320K",
@@ -11126,15 +11156,6 @@
 			"team": "Security",
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/162cac0f-7861-413f-8ffb-2df1823be067",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"thinkingmachines/1b503b26-dd56-4496-8f74-2c8abb3b7e4b": {
-			"company": "thinkingmachines",
-			"id": "1b503b26-dd56-4496-8f74-2c8abb3b7e4b",
-			"title": "Research Product Manager",
-			"team": "Product Management",
-			"location": "San Francisco",
-			"url": "https://jobs.ashbyhq.com/ThinkingMachines/1b503b26-dd56-4496-8f74-2c8abb3b7e4b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"thinkingmachines/24f4c1e0-12bc-4f6c-ae7a-637ecd6bd56c": {

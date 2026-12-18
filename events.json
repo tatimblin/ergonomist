@@ -10600,5 +10600,163 @@
 		"title": "Technical Program Manager, AI for Chip Design",
 		"team": "Scaling",
 		"url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5515203008",
+		"title": "Applied AI Architect, Cyber Partnerships",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5446014008",
+		"title": "Associate Applied AI, Rotational Program",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5514376008",
+		"title": "Contracts Manager",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5491596008",
+		"title": "Incentive Operations Manager",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
+		"changes": {
+			"pay": [
+				"$210K – $270K",
+				"$165K – $210K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5514565008",
+		"title": "Research Operations, Security Labs",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5465637008",
+		"title": "Web Strategy Lead",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5465637008",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5504262008",
+		"title": "Partner Enablement Manager GSI",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
+		"openDays": 11
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "2d54a2c3-3fc5-4492-bfe3-724357977379",
+		"title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+		"team": "Security",
+		"url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "3942de32-739a-409a-841c-828af04bad83",
+		"title": "Content Designer",
+		"team": "Product Design",
+		"url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "b82699a2-5819-4276-a402-fd88f56f9246",
+		"title": "Founding Data Science Lead, Cloud Distribution and Growth",
+		"team": "Data Science",
+		"url": "https://jobs.ashbyhq.com/openai/b82699a2-5819-4276-a402-fd88f56f9246",
+		"changes": {
+			"title": [
+				"Lead Data Scientist, Cloud Distribution & Growth",
+				"Founding Data Science Lead, Cloud Distribution and Growth"
+			]
+		}
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
+		"title": "Threat Investigator (Violent Activities)",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
+		"changes": {
+			"title": [
+				"Abuse Investigator (Violent Activities)",
+				"Threat Investigator (Violent Activities)"
+			]
+		}
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "a2e1c212-4512-4261-a653-73c22e38eea9",
+		"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9"
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "01a6da0a-ae9c-43c2-8134-56109ea3d439",
+		"title": "Senior Counsel, Commercial (Infrastructure)",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/01a6da0a-ae9c-43c2-8134-56109ea3d439",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "99f823a1-66ec-44bd-ba30-d3645aa49d74",
+		"title": "AI Support Engineer - San Francisco (Weekend Shift)",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/99f823a1-66ec-44bd-ba30-d3645aa49d74",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-18T21:00:22.028Z",
+		"type": "closed",
+		"company": "thinkingmachines",
+		"id": "1b503b26-dd56-4496-8f74-2c8abb3b7e4b",
+		"title": "Research Product Manager",
+		"team": "Product Management",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/1b503b26-dd56-4496-8f74-2c8abb3b7e4b",
+		"openDays": 29
 	}
 ]
