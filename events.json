@@ -10839,5 +10839,161 @@
 		"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 		"team": "User Operations",
 		"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd"
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5480866008",
+		"title": "Engineering Manager, Access Programs",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008",
+		"changes": {
+			"location": [
+				"San Francisco, CA | New York City, NY",
+				"New York City, NY; San Francisco, CA; Seattle, WA"
+			]
+		}
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5514347008",
+		"title": "Financial Controls & Governance, Corporate Controllership",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5514362008",
+		"title": "Order Management Lead",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5512234008",
+		"title": "SOX, Order-to-Cash",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
+		"changes": {
+			"pay": [
+				"$190K – $235K",
+				"$235K – $310K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5082402008",
+		"title": "Senior Partner Account Manager –Global Systems Integrator Alliances",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5082402008",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5473216008",
+		"title": "Scaled Account Manager, Beneficial Deployments",
+		"team": "Sales",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5473216008",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "fb8d253c-b0e9-48c3-870e-2c8e2d655a0d",
+		"title": "OFCI Demand & Supply Planner",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/fb8d253c-b0e9-48c3-870e-2c8e2d655a0d",
+		"changes": {
+			"title": [
+				"Owner-Furnished Equipment (OFE) Demand Planner",
+				"OFCI Demand & Supply Planner"
+			]
+		}
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "changed",
+		"company": "openai",
+		"id": "e1b8fd3a-315c-4480-9105-98228093d429",
+		"title": "Technical Systems Program Manager, Support",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+		"changes": {
+			"title": [
+				"Technical Systems PgM, Support",
+				"Technical Systems Program Manager, Support"
+			]
+		}
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "042f6744-51b0-49fa-b24f-c3c796f54dee",
+		"title": "Executive Recruiter, AMER",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee"
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "7f34040e-6963-42bc-be3b-c022e6e205b5",
+		"title": "Sustaining Test Engineer",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5"
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "35e650c8-f5a1-470e-82e0-f5366afddfc8",
+		"title": "Client Partner, Ads Solutions - Telco",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/35e650c8-f5a1-470e-82e0-f5366afddfc8",
+		"openDays": 2
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "366523fa-d193-468d-8126-71c207694559",
+		"title": "Talent Operations Automation Lead",
+		"team": "People",
+		"url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559",
+		"openDays": 9
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "5f6685ad-2fba-4e60-8982-fa142b33e194",
+		"title": "Frontend Software Engineer, Codex App",
+		"team": "Applied AI",
+		"url": "https://jobs.ashbyhq.com/openai/5f6685ad-2fba-4e60-8982-fa142b33e194",
+		"openDays": 29
+	},
+	{
+		"at": "2026-12-19T00:54:08.465Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "654f8dde-2ccb-4349-aeb7-40f454f28cce",
+		"title": "User Education Lead",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/654f8dde-2ccb-4349-aeb7-40f454f28cce",
+		"openDays": 29
 	}
 ]

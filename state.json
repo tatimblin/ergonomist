@@ -551,16 +551,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5082402008": {
-			"company": "anthropic",
-			"id": "5082402008",
-			"title": "Senior Partner Account Manager –Global Systems Integrator Alliances",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$300K – $365K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5082402008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5082455008": {
 			"company": "anthropic",
 			"id": "5082455008",
@@ -3537,16 +3527,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5473198008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5473216008": {
-			"company": "anthropic",
-			"id": "5473216008",
-			"title": "Scaled Account Manager, Beneficial Deployments",
-			"team": "Sales",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$223K – $290K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5473216008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5475240008": {
 			"company": "anthropic",
 			"id": "5475240008",
@@ -3692,7 +3672,7 @@
 			"id": "5480866008",
 			"title": "Engineering Manager, Access Programs",
 			"team": "Safeguards (Trust & Safety)",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
 			"pay": "$405K – $485K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008",
 			"firstSeen": "2026-12-18T21:18:52.945Z"
@@ -5192,7 +5172,7 @@
 			"title": "SOX, Order-to-Cash",
 			"team": "Finance",
 			"location": "San Francisco, CA",
-			"pay": "$190K – $235K",
+			"pay": "$235K – $310K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
 			"firstSeen": "2026-12-16T21:00:15.853Z"
 		},
@@ -5245,6 +5225,26 @@
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
 			"firstSeen": "2026-12-17T21:00:14.031Z"
+		},
+		"anthropic/5514347008": {
+			"company": "anthropic",
+			"id": "5514347008",
+			"title": "Financial Controls & Governance, Corporate Controllership",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$310K – $385K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
+			"firstSeen": "2026-12-19T00:54:08.465Z"
+		},
+		"anthropic/5514362008": {
+			"company": "anthropic",
+			"id": "5514362008",
+			"title": "Order Management Lead",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$190K – $230K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008",
+			"firstSeen": "2026-12-19T00:54:08.465Z"
 		},
 		"anthropic/5514376008": {
 			"company": "anthropic",
@@ -5365,6 +5365,16 @@
 			"pay": "$207K – $230K",
 			"url": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/042f6744-51b0-49fa-b24f-c3c796f54dee": {
+			"company": "openai",
+			"id": "042f6744-51b0-49fa-b24f-c3c796f54dee",
+			"title": "Executive Recruiter, AMER",
+			"team": "People",
+			"location": "San Francisco",
+			"pay": "$216K – $295K",
+			"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
+			"firstSeen": "2026-12-19T00:54:08.465Z"
 		},
 		"openai/0503a31f-5550-44e8-bec3-99b493532000": {
 			"company": "openai",
@@ -6546,26 +6556,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/35e6355f-52fd-405e-b5b6-98b275666d39",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/35e650c8-f5a1-470e-82e0-f5366afddfc8": {
-			"company": "openai",
-			"id": "35e650c8-f5a1-470e-82e0-f5366afddfc8",
-			"title": "Client Partner, Ads Solutions - Telco",
-			"team": "Go To Market",
-			"location": "San Francisco | New York City",
-			"pay": "$239K – $273K",
-			"url": "https://jobs.ashbyhq.com/openai/35e650c8-f5a1-470e-82e0-f5366afddfc8",
-			"firstSeen": "2026-12-16T17:00:17.789Z"
-		},
-		"openai/366523fa-d193-468d-8126-71c207694559": {
-			"company": "openai",
-			"id": "366523fa-d193-468d-8126-71c207694559",
-			"title": "Talent Operations Automation Lead",
-			"team": "People",
-			"location": "San Francisco",
-			"pay": "$200K – $260K",
-			"url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559",
-			"firstSeen": "2026-12-10T07:07:39.217Z"
-		},
 		"openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658": {
 			"company": "openai",
 			"id": "36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
@@ -7486,16 +7476,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/5f3a3325-bc3c-4f92-8456-f22add6fe52b",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/5f6685ad-2fba-4e60-8982-fa142b33e194": {
-			"company": "openai",
-			"id": "5f6685ad-2fba-4e60-8982-fa142b33e194",
-			"title": "Frontend Software Engineer, Codex App",
-			"team": "Applied AI",
-			"location": "San Francisco",
-			"pay": "$230K – $385K",
-			"url": "https://jobs.ashbyhq.com/openai/5f6685ad-2fba-4e60-8982-fa142b33e194",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18": {
 			"company": "openai",
 			"id": "5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
@@ -7605,16 +7585,6 @@
 			"pay": "$284K – $315K",
 			"url": "https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0",
 			"firstSeen": "2026-12-11T08:40:47.195Z"
-		},
-		"openai/654f8dde-2ccb-4349-aeb7-40f454f28cce": {
-			"company": "openai",
-			"id": "654f8dde-2ccb-4349-aeb7-40f454f28cce",
-			"title": "User Education Lead",
-			"team": "Go To Market",
-			"location": "San Francisco",
-			"pay": "$207K – $230K",
-			"url": "https://jobs.ashbyhq.com/openai/654f8dde-2ccb-4349-aeb7-40f454f28cce",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/65780e7c-6cbd-4e01-a437-2142363d855d": {
 			"company": "openai",
@@ -8165,6 +8135,16 @@
 			"pay": "$295K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/7e198d81-34e0-48b6-b64e-a501a75f9d53",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/7f34040e-6963-42bc-be3b-c022e6e205b5": {
+			"company": "openai",
+			"id": "7f34040e-6963-42bc-be3b-c022e6e205b5",
+			"title": "Sustaining Test Engineer",
+			"team": "Scaling",
+			"location": "San Francisco",
+			"pay": "$261K – $290K",
+			"url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5",
+			"firstSeen": "2026-12-19T00:54:08.465Z"
 		},
 		"openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1": {
 			"company": "openai",
@@ -10459,7 +10439,7 @@
 		"openai/e1b8fd3a-315c-4480-9105-98228093d429": {
 			"company": "openai",
 			"id": "e1b8fd3a-315c-4480-9105-98228093d429",
-			"title": "Technical Systems PgM, Support",
+			"title": "Technical Systems Program Manager, Support",
 			"team": "User Operations",
 			"location": "San Francisco",
 			"pay": "$216K – $240K",
@@ -11049,7 +11029,7 @@
 		"openai/fb8d253c-b0e9-48c3-870e-2c8e2d655a0d": {
 			"company": "openai",
 			"id": "fb8d253c-b0e9-48c3-870e-2c8e2d655a0d",
-			"title": "Owner-Furnished Equipment (OFE) Demand Planner",
+			"title": "OFCI Demand & Supply Planner",
 			"team": "Scaling",
 			"location": "San Francisco",
 			"pay": "$226K – $285K",
