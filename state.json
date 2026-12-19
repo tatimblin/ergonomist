@@ -5256,15 +5256,15 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008",
 			"firstSeen": "2026-12-18T21:00:22.028Z"
 		},
-		"anthropic/5514565008": {
+		"anthropic/5514560008": {
 			"company": "anthropic",
-			"id": "5514565008",
+			"id": "5514560008",
 			"title": "Research Operations, Security Labs",
 			"team": "AI Research & Engineering",
 			"location": "San Francisco, CA",
 			"pay": "$210K – $260K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
-			"firstSeen": "2026-12-18T21:00:22.028Z"
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008",
+			"firstSeen": "2026-12-19T06:59:55.713Z"
 		},
 		"anthropic/5515203008": {
 			"company": "anthropic",
@@ -5275,6 +5275,16 @@
 			"pay": "$240K – $380K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
 			"firstSeen": "2026-12-18T21:00:22.028Z"
+		},
+		"anthropic/5515668008": {
+			"company": "anthropic",
+			"id": "5515668008",
+			"title": "Staff+ Hypervisor Engineer, Security Labs",
+			"team": "Security",
+			"location": "San Francisco, CA",
+			"pay": "$405K – $485K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
+			"firstSeen": "2026-12-19T06:59:55.713Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -8454,16 +8464,6 @@
 			"location": "San Francisco",
 			"pay": "$265K – $380K",
 			"url": "https://jobs.ashbyhq.com/openai/90c711dc-5f50-46e3-a5ab-82359a56d683",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2": {
-			"company": "openai",
-			"id": "90cf64cc-4276-433f-bdf0-7cf69309bbd2",
-			"title": "Partner Director, PwC",
-			"team": "Go To Market",
-			"location": "San Francisco | New York City | Seattle",
-			"pay": "$380K – $420K",
-			"url": "https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/91653d95-27fc-44bd-bbb3-7078fd6a5718": {

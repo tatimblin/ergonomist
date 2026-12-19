@@ -10995,5 +10995,43 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/654f8dde-2ccb-4349-aeb7-40f454f28cce",
 		"openDays": 29
+	},
+	{
+		"at": "2026-12-19T06:59:55.713Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5514560008",
+		"title": "Research Operations, Security Labs",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
+	},
+	{
+		"at": "2026-12-19T06:59:55.713Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5515668008",
+		"title": "Staff+ Hypervisor Engineer, Security Labs",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
+	},
+	{
+		"at": "2026-12-19T06:59:55.713Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5514565008",
+		"title": "Research Operations, Security Labs",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
+		"openDays": 0
+	},
+	{
+		"at": "2026-12-19T06:59:55.713Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "90cf64cc-4276-433f-bdf0-7cf69309bbd2",
+		"title": "Partner Director, PwC",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2",
+		"openDays": 30
 	}
 ]
