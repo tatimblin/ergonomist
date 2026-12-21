@@ -1328,6 +1328,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5342935008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"anthropic/5345085008": {
+			"company": "anthropic",
+			"id": "5345085008",
+			"title": "Applied AI Architect, Healthcare & Life Sciences",
+			"team": "Sales",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+			"pay": "$240K – $315K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+			"firstSeen": "2026-12-21T23:49:27.779Z"
+		},
 		"anthropic/5357739008": {
 			"company": "anthropic",
 			"id": "5357739008",
@@ -2848,16 +2858,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5451889008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5451912008": {
-			"company": "anthropic",
-			"id": "5451912008",
-			"title": "Director, Order-to-Cash Assurance",
-			"team": "Finance",
-			"location": "San Francisco, CA | Seattle, WA",
-			"pay": "$230K – $300K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5451912008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5453262008": {
 			"company": "anthropic",
 			"id": "5453262008",
@@ -3247,16 +3247,6 @@
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5462987008": {
-			"company": "anthropic",
-			"id": "5462987008",
-			"title": "Lead, Talent Development & Enablement",
-			"team": "People",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$240K – $295K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
-			"firstSeen": "2026-12-17T07:48:06.137Z"
 		},
 		"anthropic/5463197008": {
 			"company": "anthropic",
@@ -5156,6 +5146,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
 			"firstSeen": "2026-12-18T01:00:09.422Z"
 		},
+		"anthropic/5513336008": {
+			"company": "anthropic",
+			"id": "5513336008",
+			"title": "Product Operations Manager, Safeguards",
+			"team": "Product Management, Support, & Operations",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$260K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008",
+			"firstSeen": "2026-12-21T23:49:27.779Z"
+		},
 		"anthropic/5513899008": {
 			"company": "anthropic",
 			"id": "5513899008",
@@ -5246,6 +5246,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515236008",
 			"firstSeen": "2026-12-21T21:00:17.945Z"
 		},
+		"anthropic/5515416008": {
+			"company": "anthropic",
+			"id": "5515416008",
+			"title": "Product Support Specialist",
+			"team": "Product Management, Support, & Operations",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$131K – $210K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008",
+			"firstSeen": "2026-12-21T23:49:27.779Z"
+		},
 		"anthropic/5515594008": {
 			"company": "anthropic",
 			"id": "5515594008",
@@ -5275,6 +5285,16 @@
 			"pay": "$210K – $270K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
 			"firstSeen": "2026-12-21T17:00:21.494Z"
+		},
+		"anthropic/5515831008": {
+			"company": "anthropic",
+			"id": "5515831008",
+			"title": "Privacy Governance Lead",
+			"team": "Legal",
+			"location": "San Francisco, CA",
+			"pay": "$270K – $345K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515831008",
+			"firstSeen": "2026-12-21T23:49:27.779Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -5632,7 +5652,7 @@
 			"title": "Senior Manager, Technology Sourcing",
 			"team": "Finance",
 			"location": "San Francisco",
-			"pay": "$185K – $260K",
+			"pay": "$234K – $260K",
 			"url": "https://jobs.ashbyhq.com/openai/0fca3b36-8aaa-491a-be87-09efacfeca5e",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
@@ -6615,16 +6635,6 @@
 			"pay": "$347K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/3942de32-739a-409a-841c-828af04bad83": {
-			"company": "openai",
-			"id": "3942de32-739a-409a-841c-828af04bad83",
-			"title": "Content Designer",
-			"team": "Product Design",
-			"location": "San Francisco",
-			"pay": "$287K – $318K",
-			"url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
-			"firstSeen": "2026-12-18T21:00:22.028Z"
 		},
 		"openai/39e06ef9-5e62-425d-81e2-e8690188011f": {
 			"company": "openai",
