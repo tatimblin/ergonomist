@@ -1,8 +1,4 @@
 {
-	"week:2026-11-16": {
-		"hash": "1kkqaa7",
-		"line": "Labs hire for various roles"
-	},
 	"week:2026-11-23": {
 		"hash": "szuqv5",
 		"line": "Labs hiring sales staff"
@@ -11,17 +7,9 @@
 		"hash": "159f38i",
 		"line": "Labs hire for sales partnerships roles"
 	},
-	"day:2026-12-12": {
-		"hash": "vrpwvh",
-		"line": "Labs hire for security and safety roles"
-	},
 	"week:2026-12-07": {
-		"hash": "146lgb6",
-		"line": "Labs hire for various roles"
-	},
-	"day:2026-12-14": {
-		"hash": "nsnnar",
-		"line": "Labs hire for sales and partnerships roles"
+		"hash": "k2bwf9",
+		"line": "Labs hiring for various roles"
 	},
 	"day:2026-12-15": {
 		"hash": "1nyv9v3",
@@ -34,5 +22,13 @@
 	"day:2026-12-17": {
 		"hash": "4t54fo",
 		"line": ",OpenAI hires for sales roles"
+	},
+	"day:2026-12-18": {
+		"hash": "1kd2j1a",
+		"line": "Labs hire for various roles"
+	},
+	"week:2026-12-14": {
+		"hash": "nsnnar",
+		"line": ">OpenAI hires for sales roles"
 	}
 }
