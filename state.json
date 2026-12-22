@@ -2728,16 +2728,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446029008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5446069008": {
-			"company": "anthropic",
-			"id": "5446069008",
-			"title": "Vendor Admin Lead",
-			"team": "Finance",
-			"location": "San Francisco, CA",
-			"pay": "$190K – $230K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446069008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5446607008": {
 			"company": "anthropic",
 			"id": "5446607008",
@@ -5344,6 +5334,16 @@
 			"pay": "$260K – $325K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008",
 			"firstSeen": "2026-12-22T01:00:42.547Z"
+		},
+		"anthropic/5517985008": {
+			"company": "anthropic",
+			"id": "5517985008",
+			"title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+			"team": "Legal",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+			"pay": "$335K – $400K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+			"firstSeen": "2026-12-22T22:27:44.838Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
