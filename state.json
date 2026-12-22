@@ -5296,6 +5296,26 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515831008",
 			"firstSeen": "2026-12-21T23:49:27.779Z"
 		},
+		"anthropic/5515849008": {
+			"company": "anthropic",
+			"id": "5515849008",
+			"title": "Lead Privacy Counsel",
+			"team": "Legal",
+			"location": "New York City, NY; San Francisco, CA",
+			"pay": "$400K – $460K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
+			"firstSeen": "2026-12-22T01:00:42.547Z"
+		},
+		"anthropic/5517700008": {
+			"company": "anthropic",
+			"id": "5517700008",
+			"title": "Community Platform & Analytics Architect",
+			"team": "Marketing & Brand",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$260K – $325K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008",
+			"firstSeen": "2026-12-22T01:00:42.547Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -5445,6 +5465,16 @@
 			"pay": "$230K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/071802bc-4af9-467b-8c64-b111db58eb12": {
+			"company": "openai",
+			"id": "071802bc-4af9-467b-8c64-b111db58eb12",
+			"title": "GTM Strategy & Operations, Commercial",
+			"team": "Go To Market",
+			"location": "San Francisco | New York City",
+			"pay": "$239K – $265K",
+			"url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
+			"firstSeen": "2026-12-22T01:00:42.547Z"
 		},
 		"openai/082f4d82-499f-4150-892f-0b0d1105fffe": {
 			"company": "openai",
@@ -5814,16 +5844,6 @@
 			"location": "San Francisco | Seattle",
 			"pay": "$347K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/19fc3e36-3bf3-4a7c-b65f-498d89220436",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/1a607736-8631-4fd9-a1a9-f790318d12d2": {
-			"company": "openai",
-			"id": "1a607736-8631-4fd9-a1a9-f790318d12d2",
-			"title": "Senior Counsel, Litigation (Safety)",
-			"team": "Legal",
-			"location": "San Francisco",
-			"pay": "$330K – $366K",
-			"url": "https://jobs.ashbyhq.com/openai/1a607736-8631-4fd9-a1a9-f790318d12d2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/1a979fd4-1bce-484e-a416-aed2810677a6": {

@@ -11466,5 +11466,42 @@
 		"team": "Product Design",
 		"url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
 		"openDays": 3
+	},
+	{
+		"at": "2026-12-22T01:00:42.547Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5517700008",
+		"title": "Community Platform & Analytics Architect",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
+	},
+	{
+		"at": "2026-12-22T01:00:42.547Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5515849008",
+		"title": "Lead Privacy Counsel",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008"
+	},
+	{
+		"at": "2026-12-22T01:00:42.547Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "071802bc-4af9-467b-8c64-b111db58eb12",
+		"title": "GTM Strategy & Operations, Commercial",
+		"team": "Go To Market",
+		"url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12"
+	},
+	{
+		"at": "2026-12-22T01:00:42.547Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "1a607736-8631-4fd9-a1a9-f790318d12d2",
+		"title": "Senior Counsel, Litigation (Safety)",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/openai/1a607736-8631-4fd9-a1a9-f790318d12d2",
+		"openDays": 32
 	}
 ]
