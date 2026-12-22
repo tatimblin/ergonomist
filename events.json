@@ -11768,5 +11768,120 @@
 		"team": "Finance",
 		"url": "https://jobs.ashbyhq.com/openai/e183d73c-4eeb-4b75-9b69-435591bb535a",
 		"openDays": 33
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5472099008",
+		"title": "Applied AI Architect, Financial Institutions (FSI)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008"
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5503250008",
+		"title": "Community Marketing Manager",
+		"team": "Marketing & Brand",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
+		"changes": {
+			"pay": [
+				"$260K – $325K",
+				"$200K – $260K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5516268008",
+		"title": "IT General Controls Lead, Finance Technology",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008"
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5515849008",
+		"title": "Lead Privacy Counsel",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
+		"changes": {
+			"pay": [
+				"$335K – $400K",
+				"$400K – $400K"
+			]
+		}
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5517542008",
+		"title": "US Public Sector Compliance, Security GRC",
+		"team": "Security",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008"
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5508454008",
+		"title": "Worker Operations Manager, Human Data",
+		"team": "Product Management, Support, & Operations",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008"
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5274117008",
+		"title": "Legal Program Manager, Compute & Infrastructure",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5274117008",
+		"openDays": 33
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5364804008",
+		"title": "Machine Learning Infrastructure Engineer, Safeguards Research",
+		"team": "AI Research & Engineering",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
+		"openDays": 33
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5454673008",
+		"title": "Applied AI Engineer, Startups (Physical AI)",
+		"team": "Applied AI",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
+		"openDays": 33
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "opened",
+		"company": "openai",
+		"id": "44bea54b-dcf0-4176-85c6-29e739c711f3",
+		"title": "Research Program Manager & Partnerships, RL Capabilities",
+		"team": "Research",
+		"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3"
+	},
+	{
+		"at": "2026-12-22T21:00:18.112Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
+		"title": "Threat Investigator (Violent Activities)",
+		"team": "Intelligence & Investigations",
+		"url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
+		"openDays": 14
 	}
 ]

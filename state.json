@@ -1088,16 +1088,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5265365008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5274117008": {
-			"company": "anthropic",
-			"id": "5274117008",
-			"title": "Legal Program Manager, Compute & Infrastructure",
-			"team": "Legal",
-			"location": "San Francisco, CA | Seattle, WA",
-			"pay": "$180K – $225K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5274117008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5275765008": {
 			"company": "anthropic",
 			"id": "5275765008",
@@ -1436,16 +1426,6 @@
 			"location": "San Francisco, CA | New York City, NY | Seattle, WA",
 			"pay": "$320K – $405K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5363469008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"anthropic/5364804008": {
-			"company": "anthropic",
-			"id": "5364804008",
-			"title": "Machine Learning Infrastructure Engineer, Safeguards Research",
-			"team": "AI Research & Engineering",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$350K – $500K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"anthropic/5366882008": {
@@ -2928,16 +2908,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454474008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5454673008": {
-			"company": "anthropic",
-			"id": "5454673008",
-			"title": "Applied AI Engineer, Startups (Physical AI)",
-			"team": "Applied AI",
-			"location": "San Francisco, CA",
-			"pay": "$280K – $320K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5454882008": {
 			"company": "anthropic",
 			"id": "5454882008",
@@ -3476,6 +3446,16 @@
 			"pay": "$240K – $295K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5471962008",
 			"firstSeen": "2026-12-02T21:00:18.722Z"
+		},
+		"anthropic/5472099008": {
+			"company": "anthropic",
+			"id": "5472099008",
+			"title": "Applied AI Architect, Financial Institutions (FSI)",
+			"team": "Applied AI",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+			"pay": "$240K – $315K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
+			"firstSeen": "2026-12-22T21:00:18.112Z"
 		},
 		"anthropic/5472201008": {
 			"company": "anthropic",
@@ -4502,7 +4482,7 @@
 			"title": "Community Marketing Manager",
 			"team": "Marketing & Brand",
 			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$260K – $325K",
+			"pay": "$200K – $260K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
 			"firstSeen": "2026-12-07T17:00:17.117Z"
 		},
@@ -4875,6 +4855,16 @@
 			"pay": "$270K – $315K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
 			"firstSeen": "2026-12-12T01:00:12.761Z"
+		},
+		"anthropic/5508454008": {
+			"company": "anthropic",
+			"id": "5508454008",
+			"title": "Worker Operations Manager, Human Data",
+			"team": "Product Management, Support, & Operations",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$270K – $365K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
+			"firstSeen": "2026-12-22T21:00:18.112Z"
 		},
 		"anthropic/5508906008": {
 			"company": "anthropic",
@@ -5322,9 +5312,28 @@
 			"title": "Lead Privacy Counsel",
 			"team": "Legal",
 			"location": "San Francisco, CA",
-			"pay": "$335K – $400K",
+			"pay": "$400K – $400K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
 			"firstSeen": "2026-12-22T01:00:42.547Z"
+		},
+		"anthropic/5516268008": {
+			"company": "anthropic",
+			"id": "5516268008",
+			"title": "IT General Controls Lead, Finance Technology",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008",
+			"firstSeen": "2026-12-22T21:00:18.112Z"
+		},
+		"anthropic/5517542008": {
+			"company": "anthropic",
+			"id": "5517542008",
+			"title": "US Public Sector Compliance, Security GRC",
+			"team": "Security",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$255K – $270K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
+			"firstSeen": "2026-12-22T21:00:18.112Z"
 		},
 		"anthropic/5517700008": {
 			"company": "anthropic",
@@ -6895,6 +6904,16 @@
 			"pay": "$295K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80",
 			"firstSeen": "2026-12-03T17:00:15.165Z"
+		},
+		"openai/44bea54b-dcf0-4176-85c6-29e739c711f3": {
+			"company": "openai",
+			"id": "44bea54b-dcf0-4176-85c6-29e739c711f3",
+			"title": "Research Program Manager & Partnerships, RL Capabilities",
+			"team": "Research",
+			"location": "San Francisco",
+			"pay": "$207K – $352K",
+			"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
+			"firstSeen": "2026-12-22T21:00:18.112Z"
 		},
 		"openai/46cd942e-2ec4-4998-b4e5-67811f16dafb": {
 			"company": "openai",
@@ -10705,16 +10724,6 @@
 			"pay": "$189K – $280K",
 			"url": "https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a",
 			"firstSeen": "2026-11-24T21:00:12.706Z"
-		},
-		"openai/ef488192-5cf6-4935-a7cf-9fda0c246638": {
-			"company": "openai",
-			"id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
-			"title": "Threat Investigator (Violent Activities)",
-			"team": "Intelligence & Investigations",
-			"location": "New York City | San Francisco",
-			"pay": "$198K – $320K",
-			"url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
-			"firstSeen": "2026-12-09T02:54:55.064Z"
 		},
 		"openai/efae0a22-24d6-4562-834c-1110c5e7677b": {
 			"company": "openai",
