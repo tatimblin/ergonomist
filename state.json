@@ -5216,6 +5216,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008",
 			"firstSeen": "2026-12-19T06:59:55.713Z"
 		},
+		"anthropic/5514581008": {
+			"company": "anthropic",
+			"id": "5514581008",
+			"title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+			"firstSeen": "2026-12-22T07:59:07.813Z"
+		},
 		"anthropic/5515203008": {
 			"company": "anthropic",
 			"id": "5515203008",
@@ -5231,7 +5241,7 @@
 			"id": "5515221008",
 			"title": "Sanctions Operations Analyst",
 			"team": "Legal",
-			"location": "San Francisco, CA | New York City, NY",
+			"location": "New York City, NY; San Francisco, CA; Washington, DC",
 			"pay": "$170K – $240K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008",
 			"firstSeen": "2026-12-21T21:00:17.945Z"
@@ -5245,6 +5255,16 @@
 			"pay": "$255K – $270K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515236008",
 			"firstSeen": "2026-12-21T21:00:17.945Z"
+		},
+		"anthropic/5515268008": {
+			"company": "anthropic",
+			"id": "5515268008",
+			"title": "Staff+ Security Engineer, Strategic Initiatives",
+			"team": "Security",
+			"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+			"pay": "$485K – $625K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
+			"firstSeen": "2026-12-22T07:59:07.813Z"
 		},
 		"anthropic/5515416008": {
 			"company": "anthropic",
@@ -5475,16 +5495,6 @@
 			"pay": "$239K – $265K",
 			"url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
 			"firstSeen": "2026-12-22T01:00:42.547Z"
-		},
-		"openai/082f4d82-499f-4150-892f-0b0d1105fffe": {
-			"company": "openai",
-			"id": "082f4d82-499f-4150-892f-0b0d1105fffe",
-			"title": "Data Scientist, FinEng",
-			"team": "Data Science",
-			"location": "San Francisco",
-			"pay": "$293K – $515K",
-			"url": "https://jobs.ashbyhq.com/openai/082f4d82-499f-4150-892f-0b0d1105fffe",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/08e8d03a-df94-46af-8664-cd9aab1af445": {
 			"company": "openai",
@@ -5926,16 +5936,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/1dcee8e6-4543-4d01-bc0e-a230bd54b263",
 			"firstSeen": "2026-11-23T21:00:16.807Z"
 		},
-		"openai/1dddc3d3-00d5-4b19-a321-a8d00720f543": {
-			"company": "openai",
-			"id": "1dddc3d3-00d5-4b19-a321-a8d00720f543",
-			"title": "Community Programs Manager, Champion Network",
-			"team": "Go To Market",
-			"location": "San Francisco | New York City",
-			"pay": "$200K – $240K",
-			"url": "https://jobs.ashbyhq.com/openai/1dddc3d3-00d5-4b19-a321-a8d00720f543",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"openai/1e45143e-df24-470c-b3e7-68b7da5330b0": {
 			"company": "openai",
 			"id": "1e45143e-df24-470c-b3e7-68b7da5330b0",
@@ -6015,6 +6015,16 @@
 			"pay": "$230K – $385K",
 			"url": "https://jobs.ashbyhq.com/openai/1f99d5d3-4512-4247-aaba-3133a3dabf5a",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/1f9c3666-82c8-45a7-8d4b-633a265ce996": {
+			"company": "openai",
+			"id": "1f9c3666-82c8-45a7-8d4b-633a265ce996",
+			"title": "Data Scientist, Identity",
+			"team": "Data Science",
+			"location": "San Francisco",
+			"pay": "$293K – $515K",
+			"url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
+			"firstSeen": "2026-12-22T07:59:07.813Z"
 		},
 		"openai/1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7": {
 			"company": "openai",
@@ -6255,16 +6265,6 @@
 			"pay": "$239K – $265K",
 			"url": "https://jobs.ashbyhq.com/openai/274f9be7-5601-469b-83c6-ea16240bdbd0",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/285e9354-964d-4fb0-b186-43c13fa5f47a": {
-			"company": "openai",
-			"id": "285e9354-964d-4fb0-b186-43c13fa5f47a",
-			"title": "Compensation Strategy Lead, Total Rewards",
-			"team": "People",
-			"location": "San Francisco",
-			"pay": "$347K – $385K",
-			"url": "https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a",
-			"firstSeen": "2026-12-12T01:00:12.761Z"
 		},
 		"openai/2893060b-3795-4780-b538-48bb7d52254b": {
 			"company": "openai",
@@ -8346,6 +8346,16 @@
 			"url": "https://jobs.ashbyhq.com/openai/8b237859-7e49-4e46-8850-575b78f76aee",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
+		"openai/8c528169-a243-4145-9611-b1455fa269ac": {
+			"company": "openai",
+			"id": "8c528169-a243-4145-9611-b1455fa269ac",
+			"title": "Sales Manager, Mid-Market",
+			"team": "Go To Market",
+			"location": "San Francisco",
+			"pay": "$400K – $400K",
+			"url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac",
+			"firstSeen": "2026-12-22T07:59:07.813Z"
+		},
 		"openai/8caa3654-aa0e-48f3-a231-5e9dc276253d": {
 			"company": "openai",
 			"id": "8caa3654-aa0e-48f3-a231-5e9dc276253d",
@@ -9721,7 +9731,7 @@
 			"id": "c8f41c4f-427b-4dee-a89f-6599126d0bad",
 			"title": "Client Partner, Ads Solutions - Technology",
 			"team": "Go To Market",
-			"location": "San Francisco | New York City",
+			"location": "San Francisco",
 			"pay": "$239K – $273K",
 			"url": "https://jobs.ashbyhq.com/openai/c8f41c4f-427b-4dee-a89f-6599126d0bad",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
@@ -10804,16 +10814,6 @@
 			"location": "San Francisco",
 			"pay": "$230K – $325K",
 			"url": "https://jobs.ashbyhq.com/openai/f430a2e7-78a8-40bc-8501-b7ff191ecad6",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/f4720507-3c44-4162-af21-206ac3a78007": {
-			"company": "openai",
-			"id": "f4720507-3c44-4162-af21-206ac3a78007",
-			"title": "Compensation Business Partner, GTM",
-			"team": "People",
-			"location": "San Francisco | New York City | Seattle | Washington, DC",
-			"pay": "$180K – $260K",
-			"url": "https://jobs.ashbyhq.com/openai/f4720507-3c44-4162-af21-206ac3a78007",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/f4e8a433-ae96-44ac-a7f9-97070335395f": {
