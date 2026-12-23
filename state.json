@@ -5375,6 +5375,26 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
 			"firstSeen": "2026-12-23T07:53:24.031Z"
 		},
+		"anthropic/5519123008": {
+			"company": "anthropic",
+			"id": "5519123008",
+			"title": "Procurement Operations Business Partner, Life Sciences",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$190K – $235K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
+			"firstSeen": "2026-12-23T22:13:27.513Z"
+		},
+		"anthropic/5519125008": {
+			"company": "anthropic",
+			"id": "5519125008",
+			"title": "Procurement Operations Business Partner, R&D Hardware",
+			"team": "Finance",
+			"location": "San Francisco, CA; Seattle, WA",
+			"pay": "$190K – $235K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
+			"firstSeen": "2026-12-23T22:13:27.513Z"
+		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
 			"id": "00207abc-49b7-465c-a219-f7c1140f8047",
@@ -5835,16 +5855,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/144b12f3-5821-4727-a266-b5ed9ff46fd2",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/1566f1cb-dd46-4753-a8e3-7890c55882a3": {
-			"company": "openai",
-			"id": "1566f1cb-dd46-4753-a8e3-7890c55882a3",
-			"title": "B2B Partnerships, Business Development",
-			"team": "Product Partnerships",
-			"location": "San Francisco | New York City",
-			"pay": "$221K – $295K",
-			"url": "https://jobs.ashbyhq.com/openai/1566f1cb-dd46-4753-a8e3-7890c55882a3",
-			"firstSeen": "2026-11-20T09:12:56.597Z"
-		},
 		"openai/167e2ee5-7280-4153-9490-5e7a8372e1dc": {
 			"company": "openai",
 			"id": "167e2ee5-7280-4153-9490-5e7a8372e1dc",
@@ -6243,16 +6253,6 @@
 			"location": "San Francisco",
 			"pay": "$401K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/241154df-ab1a-4dfa-8b18-66e087d1e636",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/24d1efa7-2b6d-4f5c-873f-362843ca3395": {
-			"company": "openai",
-			"id": "24d1efa7-2b6d-4f5c-873f-362843ca3395",
-			"title": "Certification Architect",
-			"team": "Go To Market",
-			"location": "San Francisco",
-			"pay": "$266K – $295K",
-			"url": "https://jobs.ashbyhq.com/openai/24d1efa7-2b6d-4f5c-873f-362843ca3395",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
 		"openai/24f3c017-d844-4df1-bc52-71f95b6e731d": {
@@ -8044,6 +8044,16 @@
 			"pay": "$230K – $490K",
 			"url": "https://jobs.ashbyhq.com/openai/7809102e-e82a-4678-bf7c-221de8acc0d6",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
+		},
+		"openai/782b0e3d-7ad3-46c9-98e2-d12af7710083": {
+			"company": "openai",
+			"id": "782b0e3d-7ad3-46c9-98e2-d12af7710083",
+			"title": "Technical Intelligence Analyst, Data",
+			"team": "Intelligence & Investigations",
+			"location": "San Francisco | New York City",
+			"pay": "$153K – $170K",
+			"url": "https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083",
+			"firstSeen": "2026-12-23T22:13:27.513Z"
 		},
 		"openai/783704d7-5afa-45aa-899b-1d6799f73004": {
 			"company": "openai",
