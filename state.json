@@ -2368,16 +2368,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432000008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5432425008": {
-			"company": "anthropic",
-			"id": "5432425008",
-			"title": "Risk & Insurance Specialist",
-			"team": "Finance",
-			"location": "San Francisco, CA",
-			"pay": "$180K – $235K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432425008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5432995008": {
 			"company": "anthropic",
 			"id": "5432995008",
@@ -5344,6 +5334,56 @@
 			"pay": "$335K – $400K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
 			"firstSeen": "2026-12-22T22:27:44.838Z"
+		},
+		"anthropic/5518005008": {
+			"company": "anthropic",
+			"id": "5518005008",
+			"title": "Technical Incident Manager, Safeguards",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
+		},
+		"anthropic/5518008008": {
+			"company": "anthropic",
+			"id": "5518008008",
+			"title": "Safeguards Enforcement Analyst, Cryptography",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
+		},
+		"anthropic/5518016008": {
+			"company": "anthropic",
+			"id": "5518016008",
+			"title": "Safeguards Enforcement Analyst, Health",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
+		},
+		"anthropic/5518018008": {
+			"company": "anthropic",
+			"id": "5518018008",
+			"title": "Safeguards Enforcement Analyst, Child Safety",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
+		},
+		"anthropic/5518026008": {
+			"company": "anthropic",
+			"id": "5518026008",
+			"title": "Safeguards Enforcement Analyst, Account Abuse",
+			"team": "Safeguards (Trust & Safety)",
+			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+			"pay": "$245K – $285K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -9535,16 +9575,6 @@
 			"url": "https://jobs.ashbyhq.com/openai/c0c70d7e-c450-4ca4-842a-dbc5e643c048",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"openai/c114b3b0-6b33-4027-b6a3-6d4ef39a1b25": {
-			"company": "openai",
-			"id": "c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
-			"title": "Global Safety Investigations Specialist",
-			"team": "User Operations",
-			"location": "San Francisco",
-			"pay": "$189K – $210K",
-			"url": "https://jobs.ashbyhq.com/openai/c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
-			"firstSeen": "2026-12-17T21:00:14.031Z"
-		},
 		"openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a": {
 			"company": "openai",
 			"id": "c1316397-25bb-4add-9e9d-0e3ea8ba929a",
@@ -11276,6 +11306,15 @@
 			"location": "San Francisco",
 			"url": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
 			"firstSeen": "2026-12-03T19:04:50.846Z"
+		},
+		"thinkingmachines/684a5cea-9cad-41ba-a46a-90270fe45009": {
+			"company": "thinkingmachines",
+			"id": "684a5cea-9cad-41ba-a46a-90270fe45009",
+			"title": "Corporate Counsel",
+			"team": "Legal",
+			"location": "San Francisco",
+			"url": "https://jobs.ashbyhq.com/ThinkingMachines/684a5cea-9cad-41ba-a46a-90270fe45009",
+			"firstSeen": "2026-12-23T01:00:35.749Z"
 		},
 		"thinkingmachines/71c91050-688e-45e9-b98e-891b82d693e8": {
 			"company": "thinkingmachines",

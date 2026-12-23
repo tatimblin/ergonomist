@@ -11902,5 +11902,79 @@
 		"team": "Finance",
 		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446069008",
 		"openDays": 33
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518026008",
+		"title": "Safeguards Enforcement Analyst, Account Abuse",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008"
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518018008",
+		"title": "Safeguards Enforcement Analyst, Child Safety",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008"
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518008008",
+		"title": "Safeguards Enforcement Analyst, Cryptography",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008"
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518016008",
+		"title": "Safeguards Enforcement Analyst, Health",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008"
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518005008",
+		"title": "Technical Incident Manager, Safeguards",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5432425008",
+		"title": "Risk & Insurance Specialist",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5432425008",
+		"openDays": 33
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
+		"title": "Global Safety Investigations Specialist",
+		"team": "User Operations",
+		"url": "https://jobs.ashbyhq.com/openai/c114b3b0-6b33-4027-b6a3-6d4ef39a1b25",
+		"openDays": 5
+	},
+	{
+		"at": "2026-12-23T01:00:35.749Z",
+		"type": "opened",
+		"company": "thinkingmachines",
+		"id": "684a5cea-9cad-41ba-a46a-90270fe45009",
+		"title": "Corporate Counsel",
+		"team": "Legal",
+		"url": "https://jobs.ashbyhq.com/ThinkingMachines/684a5cea-9cad-41ba-a46a-90270fe45009"
 	}
 ]
