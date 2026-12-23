@@ -11976,5 +11976,59 @@
 		"title": "Corporate Counsel",
 		"team": "Legal",
 		"url": "https://jobs.ashbyhq.com/ThinkingMachines/684a5cea-9cad-41ba-a46a-90270fe45009"
+	},
+	{
+		"at": "2026-12-23T07:53:24.031Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5518785008",
+		"title": "Head of Strategy & Operations, Hiring Programs",
+		"team": "People",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008"
+	},
+	{
+		"at": "2026-12-23T07:53:24.031Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5514581008",
+		"title": "Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+		"changes": {
+			"title": [
+				"Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+				"Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms"
+			]
+		}
+	},
+	{
+		"at": "2026-12-23T07:53:24.031Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5462893008",
+		"title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008",
+		"changes": {
+			"title": [
+				"Enforcement Analyst, Agentic Alignment",
+				"Technical Safeguards Enforcement Analyst, Agentic Alignment"
+			]
+		}
+	},
+	{
+		"at": "2026-12-23T07:53:24.031Z",
+		"type": "changed",
+		"company": "anthropic",
+		"id": "5311159008",
+		"title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
+		"team": "Safeguards (Trust & Safety)",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
+		"changes": {
+			"title": [
+				"Safeguards Enforcement Analyst, Cyber Harm",
+				"Technical Safeguards Enforcement Analyst, Cyber Harm"
+			]
+		}
 	}
 ]

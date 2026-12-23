@@ -1261,7 +1261,7 @@
 		"anthropic/5311159008": {
 			"company": "anthropic",
 			"id": "5311159008",
-			"title": "Safeguards Enforcement Analyst, Cyber Harm",
+			"title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
 			"team": "Safeguards (Trust & Safety)",
 			"location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
 			"pay": "$245K – $285K",
@@ -3171,7 +3171,7 @@
 		"anthropic/5462893008": {
 			"company": "anthropic",
 			"id": "5462893008",
-			"title": "Enforcement Analyst, Agentic Alignment",
+			"title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
 			"team": "Safeguards (Trust & Safety)",
 			"location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
 			"pay": "$245K – $285K",
@@ -5189,7 +5189,7 @@
 		"anthropic/5514581008": {
 			"company": "anthropic",
 			"id": "5514581008",
-			"title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+			"title": "Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms",
 			"team": "Safeguards (Trust & Safety)",
 			"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
 			"pay": "$245K – $285K",
@@ -5384,6 +5384,16 @@
 			"pay": "$245K – $285K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
 			"firstSeen": "2026-12-23T01:00:35.749Z"
+		},
+		"anthropic/5518785008": {
+			"company": "anthropic",
+			"id": "5518785008",
+			"title": "Head of Strategy & Operations, Hiring Programs",
+			"team": "People",
+			"location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+			"pay": "$300K – $390K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+			"firstSeen": "2026-12-23T07:53:24.031Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
