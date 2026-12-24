@@ -12243,5 +12243,15 @@
 				"$270K – $270K"
 			]
 		}
+	},
+	{
+		"at": "2026-12-24T17:00:18.469Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "91cf75be-a3c6-4f39-9623-f72186fd8553",
+		"title": "Commissioning Project Lead, Data Center Delivery",
+		"team": "Scaling",
+		"url": "https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553",
+		"openDays": 35
 	}
 ]
