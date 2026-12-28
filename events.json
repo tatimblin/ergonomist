@@ -12322,5 +12322,63 @@
 		"team": "Go To Market",
 		"url": "https://jobs.ashbyhq.com/openai/fbb68247-eb54-4ad1-94b4-26e0dc24fd23",
 		"openDays": 35
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5519901008",
+		"title": "Compute & Infrastructure Counsel, Hardware",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "opened",
+		"company": "anthropic",
+		"id": "5516474008",
+		"title": "Legal Program Manager, AI Model Development",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008"
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5445577008",
+		"title": "Communications Manager, Safeguards",
+		"team": "Communications",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445577008",
+		"openDays": 39
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5507727008",
+		"title": "Discovery Operations Analyst",
+		"team": "Legal",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+		"openDays": 17
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "closed",
+		"company": "anthropic",
+		"id": "5508322008",
+		"title": "Program Manager, Corporate Accounting",
+		"team": "Finance",
+		"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
+		"openDays": 17
+	},
+	{
+		"at": "2026-12-28T17:00:21.488Z",
+		"type": "closed",
+		"company": "openai",
+		"id": "e4ae48d1-e212-4ab2-a008-27b907e53271",
+		"title": "Partner Programs Lead",
+		"team": "Partnerships",
+		"url": "https://jobs.ashbyhq.com/openai/e4ae48d1-e212-4ab2-a008-27b907e53271",
+		"openDays": 11
 	}
 ]

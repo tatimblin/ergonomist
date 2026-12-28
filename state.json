@@ -2648,16 +2648,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445316008",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
 		},
-		"anthropic/5445577008": {
-			"company": "anthropic",
-			"id": "5445577008",
-			"title": "Communications Manager, Safeguards",
-			"team": "Communications",
-			"location": "San Francisco, CA | New York City, NY",
-			"pay": "$265K – $295K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5445577008",
-			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
 		"anthropic/5445625008": {
 			"company": "anthropic",
 			"id": "5445625008",
@@ -4756,16 +4746,6 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5507497008",
 			"firstSeen": "2026-12-11T08:40:47.195Z"
 		},
-		"anthropic/5507727008": {
-			"company": "anthropic",
-			"id": "5507727008",
-			"title": "Discovery Operations Analyst",
-			"team": "Legal",
-			"location": "New York City, NY; San Francisco, CA; Washington, DC",
-			"pay": "$140K – $180K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
-			"firstSeen": "2026-12-11T21:00:26.247Z"
-		},
 		"anthropic/5507996008": {
 			"company": "anthropic",
 			"id": "5507996008",
@@ -4795,16 +4775,6 @@
 			"pay": "$265K – $295K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008",
 			"firstSeen": "2026-12-11T08:40:47.195Z"
-		},
-		"anthropic/5508322008": {
-			"company": "anthropic",
-			"id": "5508322008",
-			"title": "Program Manager, Corporate Accounting",
-			"team": "Finance",
-			"location": "San Francisco, CA",
-			"pay": "$270K – $270K",
-			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
-			"firstSeen": "2026-12-12T01:00:12.761Z"
 		},
 		"anthropic/5508454008": {
 			"company": "anthropic",
@@ -5275,6 +5245,16 @@
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008",
 			"firstSeen": "2026-12-22T21:00:18.112Z"
 		},
+		"anthropic/5516474008": {
+			"company": "anthropic",
+			"id": "5516474008",
+			"title": "Legal Program Manager, AI Model Development",
+			"team": "Legal",
+			"location": "San Francisco, CA | New York City, NY",
+			"pay": "$180K – $225K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+			"firstSeen": "2026-12-28T17:00:21.488Z"
+		},
 		"anthropic/5517542008": {
 			"company": "anthropic",
 			"id": "5517542008",
@@ -5384,6 +5364,16 @@
 			"pay": "$190K – $235K",
 			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
 			"firstSeen": "2026-12-23T22:13:27.513Z"
+		},
+		"anthropic/5519901008": {
+			"company": "anthropic",
+			"id": "5519901008",
+			"title": "Compute & Infrastructure Counsel, Hardware",
+			"team": "Legal",
+			"location": "San Francisco, CA | New York City, NY; Seattle, WA",
+			"pay": "$265K – $335K",
+			"url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
+			"firstSeen": "2026-12-28T17:00:21.488Z"
 		},
 		"openai/00207abc-49b7-465c-a219-f7c1140f8047": {
 			"company": "openai",
@@ -10364,16 +10354,6 @@
 			"pay": "$266K – $445K",
 			"url": "https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9",
 			"firstSeen": "2026-11-19T15:45:42.740Z"
-		},
-		"openai/e4ae48d1-e212-4ab2-a008-27b907e53271": {
-			"company": "openai",
-			"id": "e4ae48d1-e212-4ab2-a008-27b907e53271",
-			"title": "Partner Programs Lead",
-			"team": "Partnerships",
-			"location": "San Francisco | New York City",
-			"pay": "$333K – $370K",
-			"url": "https://jobs.ashbyhq.com/openai/e4ae48d1-e212-4ab2-a008-27b907e53271",
-			"firstSeen": "2026-12-17T21:00:14.031Z"
 		},
 		"openai/e4d3b6d8-3db2-46aa-becf-0ca92f1a8799": {
 			"company": "openai",

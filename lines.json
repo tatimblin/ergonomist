@@ -1,8 +1,4 @@
 {
-	"week:2026-11-23": {
-		"hash": "xjhpsb",
-		"line": "People and operations at OpenAI"
-	},
 	"week:2026-11-30": {
 		"hash": "159f38i",
 		"line": "Labs hire for sales partnerships roles"
@@ -13,10 +9,6 @@
 	},
 	"week:2026-12-14": {
 		"hash": "11sspre",
-		"line": "Labs hiring sales teams"
-	},
-	"day:2026-12-21": {
-		"hash": "1hsryrn",
 		"line": "Labs hiring sales teams"
 	},
 	"day:2026-12-22": {
@@ -30,5 +22,9 @@
 	"day:2026-12-24": {
 		"hash": "1jk4o0n",
 		"line": "OpenAI sales roles closed"
+	},
+	"week:2026-12-21": {
+		"hash": "1hsryrn",
+		"line": "Labs hiring sales teams"
 	}
 }
